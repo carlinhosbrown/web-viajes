@@ -170,6 +170,9 @@ img {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
 }
+.destacada__precio {
+  text-align: right;
+}
 .destacada .precio {
   font-size: 1.6rem;
 }
@@ -229,6 +232,13 @@ img {
   font-size: 0.85rem;
   color: var(--gris);
   margin-left: 0.35rem;
+}
+
+.tarjeta__pareja {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--gris);
+  margin-top: 0.15rem;
 }
 
 .vacio {
@@ -376,6 +386,15 @@ img {
 }
 .cuenta tr.total .precio {
   font-size: 1.7rem;
+}
+.caja h3 {
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.25rem;
+}
+.caja h3:first-of-type {
+  margin-top: 0;
 }
 .caja .nota {
   font-size: 0.85rem;

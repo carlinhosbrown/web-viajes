@@ -1,6 +1,6 @@
 # Findeando
 
-Web de escapadas de fin de semana desde Madrid. Next.js 16 (App Router) + Supabase, exportada como web estática y publicada en Cloudflare Pages.
+Web de escapadas de fin de semana desde Madrid. Next.js 16 (App Router) + Supabase, exportada como web estática y publicada en Cloudflare.
 
 ## Arrancar en local
 
@@ -38,18 +38,18 @@ Cada escapada tiene un campo `foto` con la URL de Unsplash, el autor y un pie de
 
 Tus propias fotos siempre funcionarán mejor que las de banco: si viajas a alguno de los destinos, cámbialas.
 
-## Publicar en Cloudflare Pages
+## Publicar en Cloudflare
 
-`npm run build` genera la web completa en la carpeta `out/`. Cloudflare Pages la publica gratis y permite uso comercial.
+`npm run build` genera la web completa en la carpeta `out/`. El archivo `wrangler.jsonc` le dice a Cloudflare que solo tiene que servir esa carpeta; sin él, Cloudflare intenta configurar Next.js por su cuenta y el despliegue falla.
 
 1. Sube el proyecto a un repositorio de GitHub (puede ser privado).
-2. En Cloudflare: **Workers & Pages → Create → Pages → Connect to Git** y elige el repositorio.
-3. Configuración de compilación:
-   - Framework preset: **None**
+2. En Cloudflare: **Workers & Pages → Create → Import a repository** y elige el repositorio.
+3. Configuración:
+   - Project name: **findeando** (tiene que coincidir con `name` en `wrangler.jsonc`)
    - Build command: `npm run build`
-   - Build output directory: `out`
-4. En **Settings → Variables and secrets** añade las variables de `.env.example` que uses (Supabase, afiliados, `NEXT_PUBLIC_SITE_URL`). **No** añadas `SUPABASE_SERVICE_ROLE_KEY`: solo se usa en tu ordenador para el seed. La versión de Node la toma del archivo `.nvmrc` (22).
-5. **Custom domains → Set up a domain → findeando.es** (y `www.findeando.es`). Lo más sencillo es pasar el DNS del dominio a Cloudflare: te dará dos servidores de nombres para poner en tu registrador. Si lo haces, copia antes los registros MX y TXT del correo en el DNS de Cloudflare para no quedarte sin email.
+   - Deploy command: `npx wrangler deploy`
+4. En **Settings → Variables and secrets** (de compilación) añade las variables de `.env.example` que uses. **No** añadas `SUPABASE_SERVICE_ROLE_KEY`. La versión de Node la toma de `.nvmrc` (22).
+5. **Settings → Domains & Routes → Add → Custom domain → findeando.es** (y `www.findeando.es`). El dominio tiene que estar en Cloudflare: pasa el DNS a Cloudflare con los dos servidores de nombres que te da. Antes, copia en Cloudflare los registros MX y TXT del correo para no quedarte sin email.
 
 Desde ese momento, cada `git push` a la rama principal publica la web sola en un par de minutos.
 
@@ -57,7 +57,7 @@ Desde ese momento, cada `git push` a la rama principal publica la web sola en un
 
 Si añades escapadas desde el panel de Supabase, hay que volver a publicar para que salgan:
 
-1. En Cloudflare Pages: **Settings → Builds → Deploy hooks → Add deploy hook**. Copia la URL.
+1. En Cloudflare, en el proyecto: **Settings → Build → Deploy hooks → Add**. Copia la URL.
 2. En GitHub: **Settings → Secrets and variables → Actions → New repository secret**, con nombre `CF_DEPLOY_HOOK` y la URL como valor.
 
 El workflow `.github/workflows/reconstruir.yml` vuelve a publicar la web cada mañana. Si quieres que salga una escapada al momento, ve a la pestaña **Actions** de GitHub → *Reconstruir la web* → **Run workflow**.

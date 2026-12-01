@@ -14,19 +14,20 @@ export const escapadasSeed: Escapada[] = [
       autor: "Oleksandr",
       pie: "Piazza Maggiore y el Palazzo del Podestà",
     },
-    precio_total: 179.8,
+    precio_total: 223,
     gancho:
       "Aterrizas el viernes a tiempo para comer pasta fresca y vuelves el domingo después de merendar.",
     fecha_ida: "2027-01-15",
     fecha_vuelta: "2027-01-17",
     ida: { origen: "Madrid", destino: "Bolonia", salida: "07:50", llegada: "10:10", aerolinea: "Ryanair" },
     vuelta: { origen: "Bolonia", destino: "Madrid", salida: "18:10", llegada: "20:40", aerolinea: "Ryanair" },
-    precio_vuelos: 61,
+    precio_vuelos: 92,
     alojamiento: {
       nombre: "Suite Hotel Elite",
       tipo: "hotel",
-      habitacion: "Habitación",
-      precio: 118.8,
+      habitacion: "Habitación individual",
+      precio: 131,
+      precio_doble: 142,
       booking_path: null,
     },
     plan: {
@@ -36,7 +37,7 @@ export const escapadasSeed: Escapada[] = [
     },
     pregunta: "¿Qué pedirías primero, tagliatelle al ragù o tortellini in brodo?",
     hashtags: ["Findeando", "Bolonia", "EscapadasDesdeMadrid", "ViajesGastronómicos"],
-    consultado: "2026-11-30",
+    consultado: "2026-12-01",
   },
   {
     slug: "oviedo-febrero-2027",

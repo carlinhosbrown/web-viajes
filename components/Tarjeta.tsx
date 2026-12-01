@@ -1,9 +1,10 @@
 import Link from "next/link";
-import { fechaCorta, precio } from "@/lib/format";
+import { fechaCorta, precio, precioPareja } from "@/lib/format";
 import { urlFoto } from "@/lib/foto";
 import type { Escapada } from "@/lib/types";
 
 export function Tarjeta({ e }: { e: Escapada }) {
+  const pareja = precioPareja(e);
   return (
     <Link href={`/escapadas/${e.slug}`} className="tarjeta">
       {e.foto && (
@@ -24,6 +25,7 @@ export function Tarjeta({ e }: { e: Escapada }) {
       <span className="tarjeta__incluye">
         vuelo y {e.alojamiento.tipo === "hotel" ? "hotel" : "alojamiento"}
       </span>
+      {pareja && <span className="tarjeta__pareja">o {precio(pareja)} por persona en pareja</span>}
     </Link>
   );
 }

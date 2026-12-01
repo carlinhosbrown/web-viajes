@@ -1,0 +1,13 @@
+{
+  // Configuración para Cloudflare Workers (Workers Builds).
+  // La web es estática: `npm run build` genera /out y Cloudflare solo sirve esos archivos.
+  // "name" tiene que coincidir con el nombre del proyecto en el panel de Cloudflare.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "findeando",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

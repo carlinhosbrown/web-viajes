@@ -10,7 +10,9 @@ export type Alojamiento = {
   nombre: string;
   tipo: "hotel" | "alojamiento";
   habitacion: string;
-  precio: number; // por las dos noches
+  precio: number; // por las dos noches, para una persona
+  // Precio de la habitación doble (dos noches). Si existe, se muestra también el precio en pareja.
+  precio_doble?: number;
   nota?: string; // p. ej. "tarifa no reembolsable"
   // Ruta de la ficha en Booking: "es/picos-de-europa-santander".
   // Si es null, se enlaza a una búsqueda por nombre.
