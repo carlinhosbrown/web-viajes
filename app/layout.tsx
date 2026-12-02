@@ -26,6 +26,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es">
+      <head>
+         {/* Travelpayouts: verificación del sitio y conversión de enlaces en afiliados */}
+         <script async src="https://emrldtp.cc/NjEwNTMw.js?t=610530" data-cmp-ab="2" />
+      </head>
       <body>
         <Cabecera />
         <main>{children}</main>
