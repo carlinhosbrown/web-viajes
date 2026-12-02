@@ -1,6 +1,6 @@
 # Findeando
 
-Web de escapadas de fin de semana desde Madrid. Next.js 16 (App Router) + Supabase, exportada como web estática y publicada en Cloudflare.
+Web de escapadas de fin de semana desde Madrid. Next.js 16 (App Router) + Supabase, exportada como web estática y publicada en Cloudflare .
 
 ## Arrancar en local
 
