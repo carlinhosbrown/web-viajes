@@ -1,4 +1,4 @@
-import type { Escapada } from "./types";
+import type { Actividad, Escapada } from "./types";
 
 // Tu ID de afiliado de Booking (el "aid" que te da Booking, Awin o Travelpayouts).
 // Mientras esté vacío, los enlaces funcionan pero no generan comisión.
@@ -13,10 +13,10 @@ function withAffiliate(params: URLSearchParams, slug: string) {
   return params;
 }
 
-export function enlaceVuelos(e: Escapada) {
+export function enlaceVuelos(e: Escapada, adultos = 1) {
   const params = new URLSearchParams({
     type: "ROUNDTRIP",
-    adults: "1",
+    adults: String(adultos),
     cabinClass: "ECONOMY",
     from: "MAD.AIRPORT",
     to: `${e.iata}.AIRPORT`,
@@ -30,12 +30,12 @@ export function enlaceVuelos(e: Escapada) {
   return `https://flights.booking.com/flights/MAD.AIRPORT-${e.iata}.AIRPORT/?${params}`;
 }
 
-export function enlaceAlojamiento(e: Escapada) {
+export function enlaceAlojamiento(e: Escapada, adultos = 1) {
   const params = new URLSearchParams({
     checkin: e.fecha_ida,
     checkout: e.fecha_vuelta,
     no_rooms: "1",
-    group_adults: "1",
+    group_adults: String(adultos),
     selected_currency: "EUR",
   });
   withAffiliate(params, e.slug);
@@ -59,4 +59,12 @@ export function enlaceActividades(e: Escapada) {
     .replace(/\s+/g, "-");
   const base = `https://www.civitatis.com/es/${ciudad}/`;
   return CIVITATIS_AID ? `${base}?aid=${CIVITATIS_AID}` : base;
+}
+
+// Ficha concreta de una actividad (Civitatis u otra), con el ID de afiliado si es de Civitatis.
+export function enlaceActividad(a: Actividad) {
+  if (!CIVITATIS_AID || !a.url.includes("civitatis.com")) return a.url;
+  const u = new URL(a.url);
+  u.searchParams.set("aid", CIVITATIS_AID);
+  return u.toString();
 }

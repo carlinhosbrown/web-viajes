@@ -347,6 +347,37 @@ img {
   font-variant-numeric: tabular-nums;
 }
 
+.actividad {
+  border-left: 3px solid var(--rotulador);
+  padding-left: 1rem;
+  margin-bottom: 1.5rem;
+}
+.actividad h3 {
+  font-size: 1.2rem;
+  margin: 0 0 0.3rem;
+}
+.actividad p {
+  margin: 0 0 0.35rem;
+}
+.actividad__datos {
+  font-size: 0.95rem;
+  color: var(--gris);
+}
+.actividad__datos b {
+  color: var(--tinta);
+}
+.texto .secundario {
+  color: var(--gris);
+  margin: -0.5rem 0 1rem;
+}
+.notas {
+  padding-left: 1.2rem;
+  margin: 0;
+}
+.notas li {
+  margin-bottom: 0.4rem;
+}
+
 /* Caja de presupuesto */
 .caja {
   position: sticky;
@@ -395,6 +426,16 @@ img {
 }
 .caja h3:first-of-type {
   margin-top: 0;
+}
+.caja .solo {
+  font-size: 0.95rem;
+  margin: 0.25rem 0 0;
+}
+.acciones__solo {
+  font-size: 0.9rem;
+  color: var(--gris);
+  margin: 0.25rem 0 0;
+  text-align: center;
 }
 .caja .nota {
   font-size: 0.85rem;

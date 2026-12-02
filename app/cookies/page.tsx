@@ -7,8 +7,8 @@ export default function Cookies() {
     <div className="contenedor legal">
       <h1 className="ancha">Política de cookies</h1>
       <p>
-        Findeando no instala cookies propias ni de analítica o publicidad. Por eso no te mostramos ningún aviso al
-        entrar.
+        Findeando no instala cookies propias ni de analítica o publicidad. La web carga un script de Travelpayouts,
+        nuestra plataforma de afiliación, que sirve para atribuir las reservas que se hacen desde nuestros enlaces.
       </p>
       <h2 className="ancha">Al salir a otras webs</h2>
       <p>

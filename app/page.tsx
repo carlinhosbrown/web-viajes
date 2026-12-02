@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { Tarjeta } from "@/components/Tarjeta";
 import { proximasEscapadas } from "@/lib/escapadas";
-import { fraseFinde, mesDe, precio, precioPareja } from "@/lib/format";
+import { fraseFinde, mesDe, precio } from "@/lib/format";
+import { precioTitular } from "@/lib/presupuesto";
 import { urlFoto } from "@/lib/foto";
 import type { Escapada } from "@/lib/types";
 
@@ -45,14 +46,10 @@ export default async function Inicio() {
                 <small>La próxima. {fraseFinde(proxima.fecha_ida, proxima.fecha_vuelta)}</small>
                 <h2>{proxima.ciudad}</h2>
               </div>
-              {precioPareja(proxima) ? (
-                <span className="destacada__precio">
-                  <span className="precio">{precio(precioPareja(proxima)!)}</span>
-                  <small>por persona en pareja</small>
-                </span>
-              ) : (
-                <span className="precio">{precio(proxima.precio_total)}</span>
-              )}
+              <span className="destacada__precio">
+                <span className="precio">{precio(precioTitular(proxima).importe)}</span>
+                {precioTitular(proxima).enPareja && <small>por persona en pareja</small>}
+              </span>
             </div>
           </Link>
         )}

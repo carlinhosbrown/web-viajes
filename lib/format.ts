@@ -67,10 +67,3 @@ export function diaSemana(iso: string) {
   return new Intl.DateTimeFormat("es-ES", { weekday: "long", day: "numeric", timeZone: "UTC" }).format(fecha(iso));
 }
 
-import type { Escapada } from "./types";
-
-// Precio por persona viajando dos en habitación doble, o null si no hay dato.
-export function precioPareja(e: Escapada) {
-  if (!e.alojamiento.precio_doble) return null;
-  return Math.round((e.precio_vuelos + e.alojamiento.precio_doble / 2) * 100) / 100;
-}

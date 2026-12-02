@@ -35,3 +35,8 @@ create policy "Lectura pública de escapadas publicadas"
 
 -- Foto de portada de cada escapada: { "url": "...", "autor": "...", "pie": "..." }
 alter table public.escapadas add column if not exists foto jsonb;
+
+-- Excursiones y avisos (diciembre 2026). La habitación individual puede quedar sin precio.
+alter table public.escapadas add column if not exists actividades jsonb not null default '[]';
+alter table public.escapadas add column if not exists notas text[] not null default '{}';
+alter table public.escapadas alter column precio_total drop not null;
