@@ -3,6 +3,721 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=PMI&dateOut=2026-12-11&tpOriginIata=MAD&tpDestinationIata=PMI&tpStartDate=2026-12-11&dateIn=2026-12-13&tpEndDate=2026-12-13&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
+  {
+    slug: "palma-de-mallorca-2026-12-11",
+    ciudad: "Palma de Mallorca",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "PMI",
+    foto: null,
+    gancho: "Dos noches en Palma para recorrer el casco antiguo, la bahía y los patios de la ciudad.",
+    fecha_ida: "2026-12-11",
+    fecha_vuelta: "2026-12-13",
+    ida: {
+      origen: "Madrid",
+      destino: "Palma de Mallorca",
+      salida: "09:25",
+      llegada: "10:55",
+      aerolinea: "Ryanair (FR2051)"
+    },
+    vuelta: {
+      origen: "Palma de Mallorca",
+      destino: "Madrid",
+      salida: "22:05",
+      llegada: "23:35",
+      aerolinea: "Ryanair (FR403)"
+    },
+    precio_vuelos: 46.07,
+    alojamiento: {
+      nombre: "Hesperia Mallorca",
+      tipo: "hotel",
+      habitacion: "Habitación doble Confort",
+      precio: null,
+      precio_doble: 192.82,
+      nota: "Tarifa no reembolsable.",
+      booking_path: "es/hesperiaciutatdemallorca"
+    },
+    plan: {
+      viernes: "Pasea por el paseo marítimo y el barrio de Santa Catalina.",
+      sabado: "Recorre el casco antiguo, La Seu, el Parc de la Mar y el paseo del Born.",
+      domingo: "Según el horario del vuelo, da un último paseo por el centro antes de salir hacia el aeropuerto."
+    },
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas."
+    ],
+    pregunta: "¿Empezarías por La Seu o por Santa Catalina?",
+    hashtags: [
+      "Findeando",
+      "palmademallorca",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=IBZ&dateOut=2026-12-18&tpOriginIata=MAD&tpDestinationIata=IBZ&tpStartDate=2026-12-18&dateIn=2026-12-20&tpEndDate=2026-12-20&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
+  {
+    slug: "ibiza-2026-12-18",
+    ciudad: "Ibiza",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "IBZ",
+    foto: null,
+    gancho: "Un fin de semana para recorrer las murallas de Dalt Vila y caminar junto al mar.",
+    fecha_ida: "2026-12-18",
+    fecha_vuelta: "2026-12-20",
+    ida: {
+      origen: "Madrid",
+      destino: "Ibiza",
+      salida: "06:25",
+      llegada: "07:45",
+      aerolinea: "Ryanair (FR394)"
+    },
+    vuelta: {
+      origen: "Ibiza",
+      destino: "Madrid",
+      salida: "22:20",
+      llegada: "23:40",
+      aerolinea: "Ryanair (FR2067)"
+    },
+    precio_vuelos: 60.33,
+    alojamiento: {
+      nombre: "La Bartola Guesthouse",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con litera y baño compartido",
+      precio: null,
+      precio_doble: 101.12,
+      nota: "Cancelación gratuita hasta el 13 de diciembre, según Booking.com.",
+      booking_path: "es/colours-ibiza"
+    },
+    plan: {
+      viernes: "Pasea por el puerto y sube a Dalt Vila si llegas con luz.",
+      sabado: "Recorre el casco histórico y las murallas de Ibiza. Acércate a la bahía de Sant Antoni si te apetece cambiar de costa.",
+      domingo: "Pasea por el litoral antes de la vuelta a Madrid."
+    },
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas."
+    ],
+    pregunta: "¿Te quedas con Dalt Vila o con el paseo junto al mar?",
+    hashtags: [
+      "Findeando",
+      "ibiza",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=PMI&dateOut=2026-12-18&tpOriginIata=MAD&tpDestinationIata=PMI&tpStartDate=2026-12-18&dateIn=2026-12-20&tpEndDate=2026-12-20&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
+  {
+    slug: "palma-de-mallorca-2026-12-18",
+    ciudad: "Palma de Mallorca",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "PMI",
+    foto: null,
+    gancho: "Dos noches en Palma para recorrer el casco antiguo, la bahía y los patios de la ciudad.",
+    fecha_ida: "2026-12-18",
+    fecha_vuelta: "2026-12-20",
+    ida: {
+      origen: "Madrid",
+      destino: "Palma de Mallorca",
+      salida: "09:25",
+      llegada: "10:55",
+      aerolinea: "Ryanair (FR2051)"
+    },
+    vuelta: {
+      origen: "Palma de Mallorca",
+      destino: "Madrid",
+      salida: "10:15",
+      llegada: "11:45",
+      aerolinea: "Ryanair (FR2062)"
+    },
+    precio_vuelos: 36.98,
+    alojamiento: {
+      nombre: "Hotel Amic Colon",
+      tipo: "hotel",
+      habitacion: "Habitación doble o twin con baño privado",
+      precio: null,
+      precio_doble: 178.78,
+      nota: "Tarifa no reembolsable. El alojamiento indica una fianza reembolsable de 100 €.",
+      booking_path: "es/colon"
+    },
+    plan: {
+      viernes: "Pasea por el paseo marítimo y el barrio de Santa Catalina.",
+      sabado: "Recorre el casco antiguo, La Seu, el Parc de la Mar y el paseo del Born.",
+      domingo: "Según el horario del vuelo, da un último paseo por el centro antes de salir hacia el aeropuerto."
+    },
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas."
+    ],
+    pregunta: "¿Empezarías por La Seu o por Santa Catalina?",
+    hashtags: [
+      "Findeando",
+      "palmademallorca",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Kiwi.com: https://kiwi.com/u/dm9hcmmrj4
+  {
+    slug: "ibiza-2026-12-25",
+    ciudad: "Ibiza",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "IBZ",
+    foto: null,
+    gancho: "Un fin de semana para recorrer las murallas de Dalt Vila y caminar junto al mar.",
+    fecha_ida: "2026-12-25",
+    fecha_vuelta: "2026-12-27",
+    ida: {
+      origen: "Madrid",
+      destino: "Ibiza",
+      salida: "07:10",
+      llegada: "08:25",
+      aerolinea: "Iberia Express (I21691)"
+    },
+    vuelta: {
+      origen: "Ibiza",
+      destino: "Madrid",
+      salida: "22:20",
+      llegada: "23:40",
+      aerolinea: "Ryanair (FR2067)"
+    },
+    precio_vuelos: 58,
+    alojamiento: {
+      nombre: "La Bartola Guesthouse",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con litera y baño compartido",
+      precio: null,
+      precio_doble: 131.12,
+      nota: "Cancelación gratuita hasta el 20 de diciembre, según Booking.com.",
+      booking_path: "es/colours-ibiza"
+    },
+    plan: {
+      viernes: "Pasea por el puerto y sube a Dalt Vila si llegas con luz.",
+      sabado: "Recorre el casco histórico y las murallas de Ibiza. Acércate a la bahía de Sant Antoni si te apetece cambiar de costa.",
+      domingo: "Pasea por el litoral antes de la vuelta a Madrid."
+    },
+    notas: [
+      "Tarifa aérea consultada en Kiwi.com para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas."
+    ],
+    pregunta: "¿Te quedas con Dalt Vila o con el paseo junto al mar?",
+    hashtags: [
+      "Findeando",
+      "ibiza",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=IBZ&dateOut=2027-01-01&tpOriginIata=MAD&tpDestinationIata=IBZ&tpStartDate=2027-01-01&dateIn=2027-01-03&tpEndDate=2027-01-03&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
+  {
+    slug: "ibiza-2027-01-01",
+    ciudad: "Ibiza",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "IBZ",
+    foto: null,
+    gancho: "Un fin de semana para recorrer las murallas de Dalt Vila y caminar junto al mar.",
+    fecha_ida: "2027-01-01",
+    fecha_vuelta: "2027-01-03",
+    ida: {
+      origen: "Madrid",
+      destino: "Ibiza",
+      salida: "06:25",
+      llegada: "07:45",
+      aerolinea: "Ryanair (FR394)"
+    },
+    vuelta: {
+      origen: "Ibiza",
+      destino: "Madrid",
+      salida: "22:20",
+      llegada: "23:40",
+      aerolinea: "Ryanair (FR2067)"
+    },
+    precio_vuelos: 73.15,
+    alojamiento: {
+      nombre: "AzuLine Hostal Dinamarca",
+      tipo: "alojamiento",
+      habitacion: "Habitación triple privada para dos",
+      precio: null,
+      precio_doble: 180.27,
+      nota: "Tarifa no reembolsable. El alojamiento indica una fianza reembolsable de 100 €.",
+      booking_path: "es/hostal-dinamarca"
+    },
+    plan: {
+      viernes: "Pasea por el puerto y sube a Dalt Vila si llegas con luz.",
+      sabado: "Recorre el casco histórico y las murallas de Ibiza. Acércate a la bahía de Sant Antoni si te apetece cambiar de costa.",
+      domingo: "Pasea por el litoral antes de la vuelta a Madrid."
+    },
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas.",
+      "El alojamiento está en Sant Antoni de Portmany. El total exacto comprobado para dos es de 326,57 €."
+    ],
+    pregunta: "¿Te quedas con Dalt Vila o con el paseo junto al mar?",
+    hashtags: [
+      "Findeando",
+      "ibiza",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Booking.com: https://flights.booking.com/flights/MAD.AIRPORT-MAD.AIRPORT/?type=ROUNDTRIP&adults=2&cabinClass=ECONOMY&from=MAD.AIRPORT&to=OVD.AIRPORT&depart=2027-01-08&return=2027-01-10&sort=CHEAPEST&salesChannel=&aid=2438770&stops=0&travelPurpose=leisure&label=mcp_rid-2d52d94abff674e8
+  {
+    slug: "oviedo-2027-01-08",
+    ciudad: "Oviedo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "OVD",
+    foto: null,
+    gancho: "Dos noches para recorrer el casco antiguo, sentarte en una sidrería y ver el prerrománico asturiano.",
+    fecha_ida: "2027-01-08",
+    fecha_vuelta: "2027-01-10",
+    ida: {
+      origen: "Madrid",
+      destino: "Asturias",
+      salida: "09:55",
+      llegada: "11:10",
+      aerolinea: "Wizz Air Malta (W47472)"
+    },
+    vuelta: {
+      origen: "Asturias",
+      destino: "Madrid",
+      salida: "11:50",
+      llegada: "13:00",
+      aerolinea: "Wizz Air Malta (W47471)"
+    },
+    precio_vuelos: 48,
+    alojamiento: {
+      nombre: "Pensión Romero",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 93.6,
+      nota: "Cancelación gratuita hasta el 1 de enero, según Booking.com.",
+      booking_path: "es/hostal-romero-oviedo"
+    },
+    plan: {
+      viernes: "Pasea por el centro de Oviedo y cena en una sidrería.",
+      sabado: "Visita el casco histórico y el entorno de la catedral. Dedica la tarde al monte Naranco.",
+      domingo: "Desayuna cerca del alojamiento y deja margen para el traslado al aeropuerto de Asturias."
+    },
+    pregunta: "¿Prefieres el casco antiguo o el monte Naranco?",
+    hashtags: [
+      "Findeando",
+      "oviedo",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=PMI&dateOut=2027-01-08&tpOriginIata=MAD&tpDestinationIata=PMI&tpStartDate=2027-01-08&dateIn=2027-01-10&tpEndDate=2027-01-10&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
+  {
+    slug: "palma-de-mallorca-2027-01-08",
+    ciudad: "Palma de Mallorca",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "PMI",
+    foto: null,
+    gancho: "Dos noches en Palma para recorrer el casco antiguo, la bahía y los patios de la ciudad.",
+    fecha_ida: "2027-01-08",
+    fecha_vuelta: "2027-01-10",
+    ida: {
+      origen: "Madrid",
+      destino: "Palma de Mallorca",
+      salida: "12:55",
+      llegada: "14:25",
+      aerolinea: "Ryanair (FR2775)"
+    },
+    vuelta: {
+      origen: "Palma de Mallorca",
+      destino: "Madrid",
+      salida: "08:05",
+      llegada: "09:35",
+      aerolinea: "Ryanair (FR2064)"
+    },
+    precio_vuelos: 36.98,
+    alojamiento: {
+      nombre: "Hotel Amic Colon",
+      tipo: "hotel",
+      habitacion: "Habitación doble o twin con baño privado",
+      precio: null,
+      precio_doble: 172.96,
+      nota: "Tarifa no reembolsable. El alojamiento indica una fianza reembolsable de 100 €.",
+      booking_path: "es/colon"
+    },
+    plan: {
+      viernes: "Pasea por el paseo marítimo y el barrio de Santa Catalina.",
+      sabado: "Recorre el casco antiguo, La Seu, el Parc de la Mar y el paseo del Born.",
+      domingo: "Según el horario del vuelo, da un último paseo por el centro antes de salir hacia el aeropuerto."
+    },
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas."
+    ],
+    pregunta: "¿Empezarías por La Seu o por Santa Catalina?",
+    hashtags: [
+      "Findeando",
+      "palmademallorca",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Booking.com: https://flights.booking.com/flights/MAD.AIRPORT-MAD.AIRPORT/?type=ROUNDTRIP&adults=2&cabinClass=ECONOMY&from=MAD.AIRPORT&to=TNG.AIRPORT&depart=2027-01-15&return=2027-01-17&sort=CHEAPEST&salesChannel=&aid=2438770&stops=0&travelPurpose=leisure&label=mcp_rid-0812b13435e6f435
+  {
+    slug: "tanger-2027-01-15",
+    ciudad: "Tánger",
+    emoji: "🇲🇦",
+    pais: "Marruecos",
+    iata: "TNG",
+    foto: null,
+    gancho: "Un fin de semana entre la medina, la kasbah y el paseo marítimo de Tánger.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Tánger",
+      salida: "13:15",
+      llegada: "13:45",
+      aerolinea: "Ryanair (FR3876)"
+    },
+    vuelta: {
+      origen: "Tánger",
+      destino: "Madrid",
+      salida: "07:05",
+      llegada: "09:30",
+      aerolinea: "Ryanair (FR3877)"
+    },
+    precio_vuelos: 47.5,
+    alojamiento: {
+      nombre: "Nezha Hotel",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 52,
+      nota: "Cancelación gratuita hasta el 14 de enero, según Booking.com.",
+      booking_path: "ma/work-amp-stay"
+    },
+    plan: {
+      viernes: "Pasea por la medina y el Gran Zoco tras dejar el equipaje.",
+      sabado: "Recorre la kasbah y baja hacia la bahía para pasear junto al mar.",
+      domingo: "Sal temprano hacia el aeropuerto para el vuelo de regreso."
+    },
+    pregunta: "¿Empezarías por el Gran Zoco o por la kasbah?",
+    hashtags: [
+      "Findeando",
+      "tanger",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Booking.com: https://flights.booking.com/flights/MAD.AIRPORT-MAD.AIRPORT/?type=ROUNDTRIP&adults=2&cabinClass=ECONOMY&from=MAD.AIRPORT&to=OVD.AIRPORT&depart=2027-01-15&return=2027-01-17&sort=CHEAPEST&salesChannel=&aid=2438770&stops=0&travelPurpose=leisure&label=mcp_rid-b455abb3c28b3ced
+  {
+    slug: "oviedo-2027-01-15",
+    ciudad: "Oviedo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "OVD",
+    foto: null,
+    gancho: "Dos noches para recorrer el casco antiguo, sentarte en una sidrería y ver el prerrománico asturiano.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Asturias",
+      salida: "09:55",
+      llegada: "11:10",
+      aerolinea: "Wizz Air Malta (W47472)"
+    },
+    vuelta: {
+      origen: "Asturias",
+      destino: "Madrid",
+      salida: "11:50",
+      llegada: "13:00",
+      aerolinea: "Wizz Air Malta (W47471)"
+    },
+    precio_vuelos: 38.5,
+    alojamiento: {
+      nombre: "Hostal Álvarez",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 84,
+      nota: "Cancelación gratuita hasta el 8 de enero, según Booking.com.",
+      booking_path: "es/hostal-alvarez"
+    },
+    plan: {
+      viernes: "Pasea por el centro de Oviedo y cena en una sidrería.",
+      sabado: "Visita el casco histórico y el entorno de la catedral. Dedica la tarde al monte Naranco.",
+      domingo: "Desayuna cerca del alojamiento y deja margen para el traslado al aeropuerto de Asturias."
+    },
+    pregunta: "¿Prefieres el casco antiguo o el monte Naranco?",
+    hashtags: [
+      "Findeando",
+      "oviedo",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=IBZ&dateOut=2027-01-15&tpOriginIata=MAD&tpDestinationIata=IBZ&tpStartDate=2027-01-15&dateIn=2027-01-17&tpEndDate=2027-01-17&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
+  {
+    slug: "ibiza-2027-01-15",
+    ciudad: "Ibiza",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "IBZ",
+    foto: null,
+    gancho: "Un fin de semana para recorrer las murallas de Dalt Vila y caminar junto al mar.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Ibiza",
+      salida: "13:45",
+      llegada: "15:05",
+      aerolinea: "Ryanair (FR2066)"
+    },
+    vuelta: {
+      origen: "Ibiza",
+      destino: "Madrid",
+      salida: "22:20",
+      llegada: "23:40",
+      aerolinea: "Ryanair (FR2067)"
+    },
+    precio_vuelos: 38.61,
+    alojamiento: {
+      nombre: "La Bartola Guesthouse",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con litera y baño compartido",
+      precio: null,
+      precio_doble: 131.12,
+      nota: "Cancelación gratuita hasta el 10 de enero, según Booking.com.",
+      booking_path: "es/colours-ibiza"
+    },
+    plan: {
+      viernes: "Pasea por el puerto y sube a Dalt Vila si llegas con luz.",
+      sabado: "Recorre el casco histórico y las murallas de Ibiza. Acércate a la bahía de Sant Antoni si te apetece cambiar de costa.",
+      domingo: "Pasea por el litoral antes de la vuelta a Madrid."
+    },
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas."
+    ],
+    pregunta: "¿Te quedas con Dalt Vila o con el paseo junto al mar?",
+    hashtags: [
+      "Findeando",
+      "ibiza",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Booking.com: https://flights.booking.com/flights/MAD.AIRPORT-MAD.AIRPORT/?type=ROUNDTRIP&adults=2&cabinClass=ECONOMY&from=MAD.AIRPORT&to=TNG.AIRPORT&depart=2027-01-22&return=2027-01-24&sort=CHEAPEST&salesChannel=&aid=2438770&stops=0&travelPurpose=leisure&label=mcp_rid-7bcf0f0ccf9cfa36
+  {
+    slug: "tanger-2027-01-22",
+    ciudad: "Tánger",
+    emoji: "🇲🇦",
+    pais: "Marruecos",
+    iata: "TNG",
+    foto: null,
+    gancho: "Un fin de semana entre la medina, la kasbah y el paseo marítimo de Tánger.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Tánger",
+      salida: "06:45",
+      llegada: "07:15",
+      aerolinea: "Ryanair (FR7467)"
+    },
+    vuelta: {
+      origen: "Tánger",
+      destino: "Madrid",
+      salida: "07:05",
+      llegada: "09:30",
+      aerolinea: "Ryanair (FR3877)"
+    },
+    precio_vuelos: 47,
+    alojamiento: {
+      nombre: "Nezha Hotel",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 52,
+      nota: "Cancelación gratuita hasta el 21 de enero, según Booking.com.",
+      booking_path: "ma/work-amp-stay"
+    },
+    plan: {
+      viernes: "Pasea por la medina y el Gran Zoco tras dejar el equipaje.",
+      sabado: "Recorre la kasbah y baja hacia la bahía para pasear junto al mar.",
+      domingo: "Sal temprano hacia el aeropuerto para el vuelo de regreso."
+    },
+    pregunta: "¿Empezarías por el Gran Zoco o por la kasbah?",
+    hashtags: [
+      "Findeando",
+      "tanger",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=IBZ&dateOut=2027-01-22&tpOriginIata=MAD&tpDestinationIata=IBZ&tpStartDate=2027-01-22&dateIn=2027-01-24&tpEndDate=2027-01-24&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
+  {
+    slug: "ibiza-2027-01-22",
+    ciudad: "Ibiza",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "IBZ",
+    foto: null,
+    gancho: "Un fin de semana para recorrer las murallas de Dalt Vila y caminar junto al mar.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Ibiza",
+      salida: "13:45",
+      llegada: "15:05",
+      aerolinea: "Ryanair (FR2066)"
+    },
+    vuelta: {
+      origen: "Ibiza",
+      destino: "Madrid",
+      salida: "22:20",
+      llegada: "23:40",
+      aerolinea: "Ryanair (FR2067)"
+    },
+    precio_vuelos: 38.61,
+    alojamiento: {
+      nombre: "Hostal Marí",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 123.76,
+      nota: "Promoción pública de principios de 2027. Cancelación gratuita hasta el 19 de enero, según Booking.com.",
+      booking_path: "es/hostal-mari"
+    },
+    plan: {
+      viernes: "Pasea por el puerto y sube a Dalt Vila si llegas con luz.",
+      sabado: "Recorre el casco histórico y las murallas de Ibiza. Acércate a la bahía de Sant Antoni si te apetece cambiar de costa.",
+      domingo: "Pasea por el litoral antes de la vuelta a Madrid."
+    },
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas.",
+      "El alojamiento está en Sant Antoni de Portmany. Ten en cuenta el traslado desde el aeropuerto de Ibiza."
+    ],
+    pregunta: "¿Te quedas con Dalt Vila o con el paseo junto al mar?",
+    hashtags: [
+      "Findeando",
+      "ibiza",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Booking.com: https://flights.booking.com/flights/MAD.AIRPORT-MAD.AIRPORT/?type=ROUNDTRIP&adults=2&cabinClass=ECONOMY&from=MAD.AIRPORT&to=OVD.AIRPORT&depart=2027-01-29&return=2027-01-31&sort=CHEAPEST&salesChannel=&aid=2438770&stops=0&travelPurpose=leisure&label=mcp_rid-fa1d54a3116d5539
+  {
+    slug: "oviedo-2027-01-29",
+    ciudad: "Oviedo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "OVD",
+    foto: null,
+    gancho: "Dos noches para recorrer el casco antiguo, sentarte en una sidrería y ver el prerrománico asturiano.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Asturias",
+      salida: "17:30",
+      llegada: "18:35",
+      aerolinea: "Volotea (V73593)"
+    },
+    vuelta: {
+      origen: "Asturias",
+      destino: "Madrid",
+      salida: "11:50",
+      llegada: "13:00",
+      aerolinea: "Wizz Air Malta (W47471)"
+    },
+    precio_vuelos: 42.5,
+    alojamiento: {
+      nombre: "Hostal Álvarez",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 82,
+      nota: "Cancelación gratuita hasta el 22 de enero, según Booking.com.",
+      booking_path: "es/hostal-alvarez"
+    },
+    plan: {
+      viernes: "Pasea por el centro de Oviedo y cena en una sidrería.",
+      sabado: "Visita el casco histórico y el entorno de la catedral. Dedica la tarde al monte Naranco.",
+      domingo: "Desayuna cerca del alojamiento y deja margen para el traslado al aeropuerto de Asturias."
+    },
+    pregunta: "¿Prefieres el casco antiguo o el monte Naranco?",
+    hashtags: [
+      "Findeando",
+      "oviedo",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
+  // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=IBZ&dateOut=2027-01-29&tpOriginIata=MAD&tpDestinationIata=IBZ&tpStartDate=2027-01-29&dateIn=2027-01-31&tpEndDate=2027-01-31&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
+  {
+    slug: "ibiza-2027-01-29",
+    ciudad: "Ibiza",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "IBZ",
+    foto: null,
+    gancho: "Un fin de semana para recorrer las murallas de Dalt Vila y caminar junto al mar.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Ibiza",
+      salida: "13:45",
+      llegada: "15:05",
+      aerolinea: "Ryanair (FR2066)"
+    },
+    vuelta: {
+      origen: "Ibiza",
+      destino: "Madrid",
+      salida: "22:20",
+      llegada: "23:40",
+      aerolinea: "Ryanair (FR2067)"
+    },
+    precio_vuelos: 38.61,
+    alojamiento: {
+      nombre: "La Bartola Guesthouse",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con litera y baño compartido",
+      precio: null,
+      precio_doble: 131.12,
+      nota: "Cancelación gratuita hasta el 24 de enero, según Booking.com.",
+      booking_path: "es/colours-ibiza"
+    },
+    plan: {
+      viernes: "Pasea por el puerto y sube a Dalt Vila si llegas con luz.",
+      sabado: "Recorre el casco histórico y las murallas de Ibiza. Acércate a la bahía de Sant Antoni si te apetece cambiar de costa.",
+      domingo: "Pasea por el litoral antes de la vuelta a Madrid."
+    },
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas."
+    ],
+    pregunta: "¿Te quedas con Dalt Vila o con el paseo junto al mar?",
+    hashtags: [
+      "Findeando",
+      "ibiza",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-08"
+  },
+
   {
     slug: "bolonia-enero-2027",
     ciudad: "Bolonia",
