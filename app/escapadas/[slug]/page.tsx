@@ -5,7 +5,14 @@ import { Tarjeta } from "@/components/Tarjeta";
 import { escapadaPorSlug, proximasEscapadas, todasLasEscapadas } from "@/lib/escapadas";
 import { diaSemana, fechaLarga, fraseFinde, precio, rangoFechas, yaPaso } from "@/lib/format";
 import { urlFoto } from "@/lib/foto";
-import { enlaceActividad, enlaceActividades, enlaceAlojamiento, enlaceVuelos } from "@/lib/links";
+import {
+  enlaceActividad,
+  enlaceActividades,
+  enlaceAlojamiento,
+  enlaceItinerario,
+  enlaceVuelos,
+  tieneEnlaceAlojamiento,
+} from "@/lib/links";
 import {
   actividadesIncluidas,
   precioPareja,
@@ -290,29 +297,29 @@ export default async function PaginaEscapada({ params }: Props) {
                 {pareja != null ? (
                   <>
                     <a className="boton" href={enlaceVuelos(e, 2)} rel="sponsored noopener" target="_blank">
-                      Vuelos para dos
+                      {enlaceItinerario(e, 2) ? "Ver el itinerario de vuelo para dos" : "Buscar vuelos para estas fechas"}
                     </a>
                     <a className="boton" href={enlaceAlojamiento(e, 2)} rel="sponsored noopener" target="_blank">
-                      {capitalizar(palabraAloj)} para dos
+                      {tieneEnlaceAlojamiento(e, 2) ? `Ver ${aloj.nombre} para dos` : "Buscar alojamiento para dos"}
                     </a>
                     <p className="acciones__solo">
                       Si vas solo:{" "}
                       <a href={enlaceVuelos(e)} rel="sponsored noopener" target="_blank">
-                        vuelo
+                        buscar vuelos
                       </a>{" "}
                       ·{" "}
                       <a href={enlaceAlojamiento(e)} rel="sponsored noopener" target="_blank">
-                        {palabraAloj}
+                        {tieneEnlaceAlojamiento(e) ? `ver ${aloj.nombre}` : "buscar alojamiento"}
                       </a>
                     </p>
                   </>
                 ) : (
                   <>
                     <a className="boton" href={enlaceVuelos(e)} rel="sponsored noopener" target="_blank">
-                      Buscar estos vuelos
+                      Buscar vuelos para estas fechas
                     </a>
                     <a className="boton" href={enlaceAlojamiento(e)} rel="sponsored noopener" target="_blank">
-                      Ver el {palabraAloj}
+                      {tieneEnlaceAlojamiento(e) ? `Ver ${aloj.nombre}` : "Buscar alojamiento para estas fechas"}
                     </a>
                   </>
                 )}

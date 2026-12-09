@@ -55,6 +55,9 @@ export type Escapada = {
   ida: Vuelo;
   vuelta: Vuelo;
   precio_vuelos: number;
+  // Enlaces públicos comprobados para la oferta de dos adultos; no búsquedas genéricas.
+  enlace_vuelos?: string;
+  enlace_alojamiento?: string;
   alojamiento: Alojamiento;
   plan: { viernes: string; sabado: string; domingo: string };
   actividades?: Actividad[];

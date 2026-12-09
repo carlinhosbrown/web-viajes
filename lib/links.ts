@@ -13,7 +13,31 @@ function withAffiliate(params: URLSearchParams, slug: string) {
   return params;
 }
 
+function enlacePublico(url?: string) {
+  if (!url) return null;
+  try {
+    const enlace = new URL(url);
+    return enlace.protocol === "https:" && !enlace.username && !enlace.password ? enlace.href : null;
+  } catch {
+    return null;
+  }
+}
+
+export function enlaceItinerario(e: Escapada, adultos = 1) {
+  return adultos === 2 ? enlacePublico(e.enlace_vuelos) : null;
+}
+
+function enlaceHotelComprobado(e: Escapada, adultos = 1) {
+  return adultos === 2 ? enlacePublico(e.enlace_alojamiento) : null;
+}
+
+export function tieneEnlaceAlojamiento(e: Escapada, adultos = 1) {
+  return Boolean(enlaceHotelComprobado(e, adultos) || e.alojamiento.booking_path);
+}
+
 export function enlaceVuelos(e: Escapada, adultos = 1) {
+  const directo = enlaceItinerario(e, adultos);
+  if (directo) return directo;
   const params = new URLSearchParams({
     type: "ROUNDTRIP",
     adults: String(adultos),
@@ -31,6 +55,8 @@ export function enlaceVuelos(e: Escapada, adultos = 1) {
 }
 
 export function enlaceAlojamiento(e: Escapada, adultos = 1) {
+  const directo = enlaceHotelComprobado(e, adultos);
+  if (directo) return directo;
   const params = new URLSearchParams({
     checkin: e.fecha_ida,
     checkout: e.fecha_vuelta,
