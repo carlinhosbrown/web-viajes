@@ -3,6 +3,666 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/wet-street-lined-with-trees-and-shops-after-rain-ImwipaeWZcA
+  {
+    slug: "oviedo-2026-12-18",
+    ciudad: "Oviedo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "OVD",
+    foto: {
+      url: "https://images.unsplash.com/photo-1765100214419-5cf92d9bb647",
+      autor: "Vitalii Kyktov",
+      pie: "Una calle peatonal arbolada de Oviedo tras la lluvia"
+    },
+    gancho: "Dos noches en Oviedo para ver el casco antiguo y comer en una sidrería.",
+    fecha_ida: "2026-12-18",
+    fecha_vuelta: "2026-12-20",
+    ida: {
+      origen: "Madrid",
+      destino: "Asturias",
+      salida: "08:30",
+      llegada: "09:45",
+      aerolinea: "Air Europa (UX7401)"
+    },
+    vuelta: {
+      origen: "Asturias",
+      destino: "Madrid",
+      salida: "11:50",
+      llegada: "13:00",
+      aerolinea: "Wizz Air Malta (W47471)"
+    },
+    precio_vuelos: 73.5,
+    alojamiento: {
+      nombre: "Pensión Romero",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 105.3,
+      nota: "Cancelación gratuita según las condiciones de la tarifa.",
+      booking_path: "es/hostal-romero-oviedo"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 09:45, toma el autobús de ALSA hacia Oviedo. Acuerda dónde dejar la maleta hasta la entrada. Come por la calle Uría, camina por la plaza de la Escandalera y dedica la tarde a las plazas del Ayuntamiento y de Trascorrales.",
+      sabado: "A las 10:00, toma un café en la plaza del Fontán. A las 11:30, únete a la Visita guiada por Oviedo desde la plaza de Alfonso II el Casto y después come en una sidrería de la calle Gascona. A media tarde, atraviesa el Campo de San Francisco. Si prefieres ir por libre, enlaza El Fontán, la plaza del Ayuntamiento y la plaza de la Catedral a pie antes de comer.",
+      domingo: "Desayuna cerca del alojamiento y ve hacia el aeropuerto alrededor de las 08:45. Reserva el traslado o consulta el autobús de ALSA con antelación para llegar sobre las 09:50 al vuelo de las 11:50."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por Oviedo",
+        precio: 12,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:30",
+        detalle: "Comienza en la plaza de Alfonso II el Casto. Recorrido a pie por el casco histórico.",
+        url: "https://www.civitatis.com/es/oviedo/visita-guiada-oviedo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Kiwi.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías por El Fontán o por la plaza de la Catedral?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-10"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/wet-street-lined-with-trees-and-shops-after-rain-ImwipaeWZcA
+  {
+    slug: "oviedo-2026-12-25",
+    ciudad: "Oviedo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "OVD",
+    foto: {
+      url: "https://images.unsplash.com/photo-1765100214419-5cf92d9bb647",
+      autor: "Vitalii Kyktov",
+      pie: "Una calle peatonal arbolada de Oviedo tras la lluvia"
+    },
+    gancho: "Navidad en Oviedo con una visita a la Cámara Santa el sábado.",
+    fecha_ida: "2026-12-25",
+    fecha_vuelta: "2026-12-27",
+    ida: {
+      origen: "Madrid",
+      destino: "Asturias",
+      salida: "09:55",
+      llegada: "11:10",
+      aerolinea: "Wizz Air Malta (W47472)"
+    },
+    vuelta: {
+      origen: "Asturias",
+      destino: "Madrid",
+      salida: "11:50",
+      llegada: "13:00",
+      aerolinea: "Wizz Air Malta (W47471)"
+    },
+    precio_vuelos: 65.5,
+    alojamiento: {
+      nombre: "Hotel Vetusta",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 133.35,
+      nota: "Tarifa no reembolsable. La entrada ordinaria empieza a las 15:00.",
+      booking_path: "es/vetusta"
+    },
+    plan: {
+      viernes: "Tras llegar a Asturias a las 11:10, enlaza con Oviedo en autobús o taxi. Reserva la comida de Navidad con antelación y entra al hotel a partir de las 15:00. Antes de cenar, recorre la plaza de la Escandalera y el Campo de San Francisco.",
+      sabado: "Desayuna hacia las 10:00 junto al Fontán y sube a la catedral para la Visita guiada por la catedral de Oviedo de las 12:15. Termina en la entrada hacia la hora de comer. Prueba un menú asturiano en Gascona y dedica la tarde al paseo entre las plazas de Porlier y Trascorrales. Por libre, recorre las plazas y el exterior de la catedral.",
+      domingo: "Desayuna cerca del alojamiento y ve hacia el aeropuerto alrededor de las 08:45. Reserva el traslado o consulta el autobús de ALSA con antelación para llegar sobre las 09:50 al vuelo de las 11:50."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por la catedral de Oviedo",
+        precio: 10,
+        duracion: "1 hora y 30 minutos",
+        dia: "sabado",
+        horario: "12:15",
+        detalle: "Comienza y termina en la entrada principal de la catedral. Incluye la Cámara Santa.",
+        url: "https://www.civitatis.com/es/oviedo/visita-guiada-catedral-oviedo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías por El Fontán o por la plaza de la Catedral?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-10"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/wet-street-lined-with-trees-and-shops-after-rain-ImwipaeWZcA
+  {
+    slug: "oviedo-2027-01-01",
+    ciudad: "Oviedo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "OVD",
+    foto: {
+      url: "https://images.unsplash.com/photo-1765100214419-5cf92d9bb647",
+      autor: "Vitalii Kyktov",
+      pie: "Una calle peatonal arbolada de Oviedo tras la lluvia"
+    },
+    gancho: "Empieza el año con sidrerías, plazas y un domingo sin prisas en Oviedo.",
+    fecha_ida: "2027-01-01",
+    fecha_vuelta: "2027-01-03",
+    ida: {
+      origen: "Madrid",
+      destino: "Asturias",
+      salida: "09:55",
+      llegada: "11:10",
+      aerolinea: "Wizz Air Malta (W47472)"
+    },
+    vuelta: {
+      origen: "Asturias",
+      destino: "Madrid",
+      salida: "21:05",
+      llegada: "22:15",
+      aerolinea: "Air Europa (UX7404)"
+    },
+    precio_vuelos: 70.5,
+    alojamiento: {
+      nombre: "Uría 25 rooms",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 117,
+      nota: "Tarifa no reembolsable. El alojamiento indica una condición por daños de hasta 1.000 € y solicita el pago antes de la llegada por transferencia.",
+      booking_path: "es/habitaciones-con-bano-incorporado-uria-25"
+    },
+    plan: {
+      viernes: "Aterriza a las 11:10 y ve a Oviedo en autobús o taxi. Deja el equipaje en una consigna si hace falta y reserva dónde comer el día de Año Nuevo. Haz la entrada desde las 16:00 y da una vuelta por la plaza de la Escandalera y el Campo de San Francisco.",
+      sabado: "A las 10:00, toma un café en la plaza del Fontán. A las 11:30, únete a la Visita guiada por Oviedo desde la plaza de Alfonso II el Casto y después come en una sidrería de la calle Gascona. A media tarde, atraviesa el Campo de San Francisco. Si prefieres ir por libre, enlaza El Fontán, la plaza del Ayuntamiento y la plaza de la Catedral a pie antes de comer.",
+      domingo: "A media mañana, recorre el paseo de La Losa y vuelve al barrio de la estación para comer. Si prefieres el casco antiguo, pasea por Trascorrales antes de volver por la maleta. Sal hacia el aeropuerto sobre las 18:00 para el vuelo de las 21:05."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por Oviedo",
+        precio: 12,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:30",
+        detalle: "Comienza en la plaza de Alfonso II el Casto. Recorrido a pie por el casco histórico.",
+        url: "https://www.civitatis.com/es/oviedo/visita-guiada-oviedo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Kiwi.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías por El Fontán o por la plaza de la Catedral?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-10"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-obKiLN1PNy4
+  {
+    slug: "malaga-2027-01-08",
+    ciudad: "Málaga",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "AGP",
+    foto: {
+      url: "https://images.unsplash.com/photo-1615839130954-b17c99090b17",
+      autor: "Fernando Távora",
+      pie: "Vista de Málaga y su puerto desde la Alcazaba"
+    },
+    gancho: "Málaga en enero, con dos mañanas en el centro y un paseo junto al mar.",
+    fecha_ida: "2027-01-08",
+    fecha_vuelta: "2027-01-10",
+    ida: {
+      origen: "Madrid",
+      destino: "Málaga",
+      salida: "08:00",
+      llegada: "09:05",
+      aerolinea: "Ryanair (FR4716)"
+    },
+    vuelta: {
+      origen: "Málaga",
+      destino: "Madrid",
+      salida: "08:50",
+      llegada: "09:55",
+      aerolinea: "Ryanair (FR4717)"
+    },
+    precio_vuelos: 68.09,
+    alojamiento: {
+      nombre: "Villa Alicia Guest House",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño compartido",
+      precio: null,
+      precio_doble: 140,
+      nota: "Tarifa parcialmente reembolsable según las condiciones de la reserva.",
+      booking_path: "es/villa-alicia-guest-house"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 09:05, toma el Cercanías C1 hasta Centro-Alameda. Acuerda dónde dejar la maleta y sal a comer cerca de Atarazanas. Por la tarde, baja al Palmeral de las Sorpresas y recorre el Muelle Uno antes de ir a la habitación.",
+      sabado: "A las 10:30, haz la Visita guiada por la Alcazaba y el teatro romano. Al terminar el recorrido de vuelta al centro, date tiempo para comer en las calles que rodean la plaza de la Merced. A las 16:00, recorre el Paseo del Parque y sigue hacia la Farola. Si vas por libre, mira el teatro desde calle Alcazabilla y sigue por la plaza del Obispo antes de comer.",
+      domingo: "Con el vuelo a las 08:50, deja el equipaje listo la noche anterior. Reserva un taxi o consulta el primer Cercanías de la línea C1 para llegar a la terminal hacia las 06:50. Desayuna en el aeropuerto."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por la alcazaba y el teatro romano",
+        precio: 20,
+        duracion: "1 hora y 30 minutos a 1 hora y 45 minutos",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Salida junto a la Pirámide de Cristal, en calle Alcazabilla. El recorrido termina de nuevo en el centro.",
+        url: "https://www.civitatis.com/es/malaga/visita-alcazaba-teatro-romano/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Te quedas con la vista desde la Alcazaba o con el paseo junto al mar?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-10"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-obKiLN1PNy4
+  {
+    slug: "malaga-2027-01-15",
+    ciudad: "Málaga",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "AGP",
+    foto: {
+      url: "https://images.unsplash.com/photo-1615839130954-b17c99090b17",
+      autor: "Fernando Távora",
+      pie: "Vista de Málaga y su puerto desde la Alcazaba"
+    },
+    gancho: "Dos noches en Málaga con llegada el viernes a primera hora y regreso el domingo por la noche.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Málaga",
+      salida: "08:00",
+      llegada: "09:05",
+      aerolinea: "Ryanair (FR4716)"
+    },
+    vuelta: {
+      origen: "Málaga",
+      destino: "Madrid",
+      salida: "20:20",
+      llegada: "21:25",
+      aerolinea: "Ryanair (FR4723)"
+    },
+    precio_vuelos: 55.99,
+    alojamiento: {
+      nombre: "Málaga Lodge Guesthouse",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño compartido",
+      precio: null,
+      precio_doble: 100,
+      nota: "Fianza reembolsable de 50 €. Acuerda con el alojamiento la entrega y recogida de llaves.",
+      booking_path: "es/malaga-lodge"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 09:05, coge el Cercanías C1 hasta Centro-Alameda. Acuerda la custodia del equipaje y toma un café en Atarazanas. Come cerca de la plaza de la Constitución y ve al alojamiento antes de cenar por la Victoria.",
+      sabado: "A las 10:30, haz la Visita guiada por la Alcazaba y el teatro romano. Al terminar el recorrido de vuelta al centro, date tiempo para comer en las calles que rodean la plaza de la Merced. A media tarde, cruza el Palmeral de las Sorpresas hasta el Muelle Uno. Por libre, recorre la calle Alcazabilla y la plaza del Obispo por la mañana y conserva el paseo del puerto.",
+      domingo: "Hacia las 10:00, pasea por la Malagueta y sigue por el paseo de Pablo Ruiz Picasso hacia los Baños del Carmen. Come por la zona y vuelve con tiempo para recoger el equipaje donde hayas acordado dejarlo. Sal hacia el aeropuerto sobre las 17:20 para el vuelo de las 20:20."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por la alcazaba y el teatro romano",
+        precio: 20,
+        duracion: "1 hora y 30 minutos a 1 hora y 45 minutos",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Salida junto a la Pirámide de Cristal, en calle Alcazabilla. El recorrido termina de nuevo en el centro.",
+        url: "https://www.civitatis.com/es/malaga/visita-alcazaba-teatro-romano/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Te quedas con la vista desde la Alcazaba o con el paseo junto al mar?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-10"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/milan-cathedral-and-piazza-del-duomo-with-people-v_nRFtoUWdk
+  {
+    slug: "milan-2027-01-15",
+    ciudad: "Milán",
+    emoji: "🇮🇹",
+    pais: "Italia",
+    iata: "MXP",
+    foto: {
+      url: "https://images.unsplash.com/photo-1766475341256-689f4f6ef4cf",
+      autor: "Paulo De Jesus",
+      pie: "La catedral de Milán y la Piazza del Duomo"
+    },
+    gancho: "Dos noches en Milán para recorrer Brera y subir a las terrazas del Duomo.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Milán-Malpensa",
+      salida: "13:00",
+      llegada: "15:15",
+      aerolinea: "Wizz Air Malta (W46460)"
+    },
+    vuelta: {
+      origen: "Milán-Malpensa",
+      destino: "Madrid",
+      salida: "06:30",
+      llegada: "09:10",
+      aerolinea: "Wizz Air Malta (W46311)"
+    },
+    precio_vuelos: 33,
+    alojamiento: {
+      nombre: "Hotel Mayorca",
+      tipo: "hotel",
+      habitacion: "Habitación doble estándar con baño privado",
+      precio: null,
+      precio_doble: 139.2,
+      nota: "Promoción pública. Consulta la penalización por cancelación en la tarifa seleccionada. Acuerda la salida de madrugada con recepción.",
+      booking_path: "it/mayorca-milano"
+    },
+    plan: {
+      viernes: "Aterriza en Malpensa a las 15:15 y toma el Malpensa Express a Milán. Deja el equipaje en el hotel y, si te queda la tarde, ve desde Susa hasta San Babila en metro. Cena por Porta Venezia o cerca del hotel si el traslado se alarga.",
+      sabado: "A las 10:00, recorre Piazza Castello y mira el patio del Castello Sforzesco si está accesible. Cruza hacia el centro por Via Dante y come cerca de Cordusio hacia las 13:00. A las 15:15, haz el Tour por la Catedral de Milán + Terrazas. Tras la visita, ve a Brera para el aperitivo. Por libre, recorre la Galleria Vittorio Emanuele II y la Piazza del Duomo antes de ir a Brera.",
+      domingo: "Acuerda la salida con el alojamiento y reserva un taxi la víspera para llegar a Malpensa hacia las 04:30. El vuelo sale a las 06:30."
+    },
+    actividades: [
+      {
+        nombre: "Tour por la Catedral de Milán + Terrazas",
+        precio: 61,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "15:15",
+        detalle: "Modalidad con guía también en las terrazas. Civitatis indica la tienda Mondadori Duomo como punto de encuentro y avisa de que puede variar según la sesión. La visita termina en el entorno del Duomo.",
+        url: "https://www.civitatis.com/es/milan/tour-catedral-milan-terrazas/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Subirías al Duomo o dedicarías la tarde a Brera?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-10"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-city-street-lined-with-palm-trees-and-buildings--wFSmzjkEBA
+  {
+    slug: "las-palmas-de-gran-canaria-2027-01-15",
+    ciudad: "Las Palmas de Gran Canaria",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "LPA",
+    foto: {
+      url: "https://images.unsplash.com/photo-1677174629923-a8d03c038b9b",
+      autor: "Liga Brolisa",
+      pie: "Una calle de Las Palmas de Gran Canaria flanqueada por palmeras"
+    },
+    gancho: "Las Canteras el viernes y los patios de Vegueta el sábado.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Gran Canaria",
+      salida: "06:25",
+      llegada: "08:20",
+      aerolinea: "Iberia (IB1601)"
+    },
+    vuelta: {
+      origen: "Gran Canaria",
+      destino: "Madrid",
+      salida: "06:50",
+      llegada: "10:40",
+      aerolinea: "Iberia (IB1630)"
+    },
+    precio_vuelos: 73.5,
+    alojamiento: {
+      nombre: "Casa Andrea",
+      tipo: "alojamiento",
+      habitacion: "Habitación triple de uso privado para dos",
+      precio: null,
+      precio_doble: 120,
+      nota: "Entrada de 15:00 a 18:00. Acuerda con el alojamiento la devolución de llaves antes de su horario habitual de salida.",
+      booking_path: "es/casa-andrea-las-palmas-de-gran-canaria1"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 08:20, toma la guagua 60 hacia Las Palmas. Deja el equipaje en una consigna si hace falta y empieza por Las Canteras, entre Playa Chica y La Puntilla. Come por el paseo y vuelve a Casa Andrea para entrar entre las 15:00 y las 18:00.",
+      sabado: "Hacia las 10:30, recorre los soportales de la calle Mayor de Triana. A las 12:30, haz la Visita guiada por el barrio de Vegueta. Al terminar en Santa Ana, come en Vegueta y visita el entorno de la Casa de Colón. Por libre, une el Gabinete Literario, la plaza del Espíritu Santo y la plaza de Santa Ana a pie.",
+      domingo: "Con el vuelo a las 06:50, deja la devolución de llaves resuelta el sábado y reserva un taxi que te lleve a la terminal hacia las 04:50."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el barrio de Vegueta",
+        precio: 9,
+        duracion: "1 hora y 30 minutos",
+        dia: "sabado",
+        horario: "12:30",
+        detalle: "Salida junto a la entrada de la Tasca La Picadita. La visita a pie termina en la plaza de Santa Ana.",
+        url: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/visita-guiada-barrio-vegueta/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías el fin de semana en Las Canteras o en Vegueta?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-10"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/coliseum-italy-s87bBFZviAU
+  {
+    slug: "roma-2027-01-22",
+    ciudad: "Roma",
+    emoji: "🇮🇹",
+    pais: "Italia",
+    iata: "FCO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b",
+      autor: "Mathew Schwartz",
+      pie: "El Coliseo de Roma"
+    },
+    gancho: "Roma a pie en un sábado, del Coliseo al Trastevere.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Roma-Fiumicino",
+      salida: "20:40",
+      llegada: "23:10",
+      aerolinea: "Wizz Air Malta (W46014)"
+    },
+    vuelta: {
+      origen: "Roma-Fiumicino",
+      destino: "Madrid",
+      salida: "06:00",
+      llegada: "08:40",
+      aerolinea: "Wizz Air Malta (W46011)"
+    },
+    precio_vuelos: 55.5,
+    alojamiento: {
+      nombre: "Hotel Planet",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 141.5,
+      nota: "La tarifa consultada admite cancelación gratuita en el plazo indicado en Booking. Recepción 24 horas. Avisa de la llegada nocturna.",
+      booking_path: "it/hotelplanet"
+    },
+    plan: {
+      viernes: "Aterriza a las 23:10 en Fiumicino. Avisa de la hora de llegada y ve directamente al Hotel Planet, junto a Termini. Deja el paseo para el sábado.",
+      sabado: "Hacia las 09:30, empieza por el Coliseo y sigue por Via dei Fori Imperiali hasta el Campidoglio. Come en Monti hacia las 13:00. A las 17:00, haz la Visita guiada por el Trastevere y el barrio judío desde la plaza Trilussa. Al terminar cerca de Campo de’ Fiori, quédate a cenar por allí. Por libre, cruza el Ponte Sisto, recorre Santa Maria in Trastevere y vuelve por la isla Tiberina.",
+      domingo: "Con el vuelo a las 06:00, reserva el taxi la víspera para estar en Fiumicino hacia las 04:00. Sal con el equipaje listo y deja el desayuno para la terminal."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Trastevere y el barrio judío",
+        precio: 27,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "17:00",
+        detalle: "Empieza en la plaza Trilussa, en el Trastevere, y termina en Santa Barbara dei Librai, junto a Campo de’ Fiori.",
+        url: "https://www.civitatis.com/es/roma/visita-guiada-barrio-judio/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Qué prefieres recorrer a pie, el Foro o el Trastevere?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-10"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-obKiLN1PNy4
+  {
+    slug: "malaga-2027-01-29",
+    ciudad: "Málaga",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "AGP",
+    foto: {
+      url: "https://images.unsplash.com/photo-1615839130954-b17c99090b17",
+      autor: "Fernando Távora",
+      pie: "Vista de Málaga y su puerto desde la Alcazaba"
+    },
+    gancho: "El último fin de semana de enero entre la Alcazaba, el puerto y la Malagueta.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Málaga",
+      salida: "08:00",
+      llegada: "09:05",
+      aerolinea: "Ryanair (FR4716)"
+    },
+    vuelta: {
+      origen: "Málaga",
+      destino: "Madrid",
+      salida: "20:20",
+      llegada: "21:25",
+      aerolinea: "Ryanair (FR4723)"
+    },
+    precio_vuelos: 62.59,
+    alojamiento: {
+      nombre: "Málaga Lodge Guesthouse",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño compartido",
+      precio: null,
+      precio_doble: 100,
+      nota: "Fianza reembolsable de 50 €. Acuerda con el alojamiento la entrega y recogida de llaves.",
+      booking_path: "es/malaga-lodge"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 09:05, toma el Cercanías C1 hacia el centro y deja el equipaje donde hayas acordado. Empieza por los puestos de Atarazanas si están abiertos y come en el entorno de la Alameda. A media tarde, sube hacia la basílica de la Victoria y cena por la plaza de la Merced.",
+      sabado: "A las 10:30, haz la Visita guiada por la Alcazaba y el teatro romano. Al terminar el recorrido de vuelta al centro, date tiempo para comer en las calles que rodean la plaza de la Merced. Hacia las 16:00, atraviesa el Soho y asómate a la desembocadura del Guadalmedina. Por libre, recorre la calle Alcazabilla, la plaza del Obispo y el Paseo del Parque.",
+      domingo: "Hacia las 10:00, pasea por la Malagueta y sigue por el paseo de Pablo Ruiz Picasso hacia los Baños del Carmen. Come por la zona y vuelve con tiempo para recoger el equipaje donde hayas acordado dejarlo. Sal hacia el aeropuerto sobre las 17:20 para el vuelo de las 20:20."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por la alcazaba y el teatro romano",
+        precio: 20,
+        duracion: "1 hora y 30 minutos a 1 hora y 45 minutos",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Salida junto a la Pirámide de Cristal, en calle Alcazabilla. El recorrido termina de nuevo en el centro.",
+        url: "https://www.civitatis.com/es/malaga/visita-alcazaba-teatro-romano/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Te quedas con la vista desde la Alcazaba o con el paseo junto al mar?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-10"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/milan-cathedral-and-piazza-del-duomo-with-people-v_nRFtoUWdk
+  {
+    slug: "milan-2027-01-29",
+    ciudad: "Milán",
+    emoji: "🇮🇹",
+    pais: "Italia",
+    iata: "MXP",
+    foto: {
+      url: "https://images.unsplash.com/photo-1766475341256-689f4f6ef4cf",
+      autor: "Paulo De Jesus",
+      pie: "La catedral de Milán y la Piazza del Duomo"
+    },
+    gancho: "Milán en dos noches, con el Duomo y los canales de Navigli.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Milán-Malpensa",
+      salida: "13:00",
+      llegada: "15:15",
+      aerolinea: "Wizz Air Malta (W46460)"
+    },
+    vuelta: {
+      origen: "Milán-Malpensa",
+      destino: "Madrid",
+      salida: "06:30",
+      llegada: "09:10",
+      aerolinea: "Wizz Air Malta (W46311)"
+    },
+    precio_vuelos: 47,
+    alojamiento: {
+      nombre: "Guest House Minas",
+      tipo: "alojamiento",
+      habitacion: "Habitación privada con dos camas y baño propio",
+      precio: null,
+      precio_doble: 179.2,
+      nota: "Tarifa no reembolsable. Sigue las instrucciones del alojamiento para la entrada y avisa de que saldrás de madrugada.",
+      booking_path: "it/minas-hostel"
+    },
+    plan: {
+      viernes: "Después de aterrizar a las 15:15, toma el Malpensa Express y ve al alojamiento a dejar el equipaje. Si tienes margen, recorre la Darsena y cena junto al Naviglio Grande. Si llegas tarde, cena por el barrio de Porta Vittoria.",
+      sabado: "A las 10:00, recorre Piazza Castello y mira el patio del Castello Sforzesco si está accesible. Cruza hacia el centro por Via Dante y come cerca de Cordusio hacia las 13:00. A las 15:15, haz el Tour por la Catedral de Milán + Terrazas. Tras la visita, ve a Brera para el aperitivo. Por libre, recorre la Galleria Vittorio Emanuele II y la Piazza del Duomo antes de ir a Brera.",
+      domingo: "Acuerda la salida con el alojamiento y reserva un taxi la víspera para llegar a Malpensa hacia las 04:30. El vuelo sale a las 06:30."
+    },
+    actividades: [
+      {
+        nombre: "Tour por la Catedral de Milán + Terrazas",
+        precio: 61,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "15:15",
+        detalle: "Modalidad con guía también en las terrazas. Civitatis indica la tienda Mondadori Duomo como punto de encuentro y avisa de que puede variar según la sesión. La visita termina en el entorno del Duomo.",
+        url: "https://www.civitatis.com/es/milan/tour-catedral-milan-terrazas/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Subirías al Duomo o dedicarías la tarde a Brera?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-10"
+  },
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=ACE&dateOut=2026-12-18&tpOriginIata=MAD&tpDestinationIata=ACE&tpStartDate=2026-12-18&dateIn=2026-12-20&tpEndDate=2026-12-20&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
   // Fotografía original y licencia: https://unsplash.com/photos/a-scenic-promenade-with-palm-trees-and-ocean-view-wc2MAjJURXc
   {
@@ -587,7 +1247,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "21:25",
       aerolinea: "Ryanair (FR4723)"
     },
-    precio_vuelos: 59.29,
+    precio_vuelos: 55.99,
     alojamiento: {
       nombre: "Málaga Lodge Guesthouse",
       tipo: "alojamiento",
@@ -610,7 +1270,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-09"
+    consultado: "2026-12-10"
   },
 
   // Vuelos consultados en Kiwi.com: https://kiwi.com/u/rrfkyzvbpm
@@ -643,7 +1303,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "22:45",
       aerolinea: "Iberia (IB440)"
     },
-    precio_vuelos: 66.5,
+    precio_vuelos: 60,
     alojamiento: {
       nombre: "Zubia Urban Rooms",
       tipo: "alojamiento",
@@ -659,14 +1319,14 @@ export const escapadasSeed: Escapada[] = [
       domingo: "Pasea por el Arenal o desayuna en el centro antes del traslado al aeropuerto."
     },
     notas: [
-      "Tarifa aérea consultada en Kiwi.com para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas."
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas."
     ],
     pregunta: "¿Casco Viejo o paseo por la ría?",
     hashtags: [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-09"
+    consultado: "2026-12-10"
   },
 
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=PMI&dateOut=2027-01-22&tpOriginIata=MAD&tpDestinationIata=PMI&tpStartDate=2027-01-22&dateIn=2027-01-24&tpEndDate=2027-01-24&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
@@ -817,7 +1477,7 @@ export const escapadasSeed: Escapada[] = [
       tipo: "hotel",
       habitacion: "Habitación doble económica con baño privado",
       precio: null,
-      precio_doble: 184.32,
+      precio_doble: 154.08,
       nota: "Promoción pública para principios de 2027. Tarifa no reembolsable.",
       booking_path: "it/royal-torino"
     },
@@ -834,7 +1494,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-09"
+    consultado: "2026-12-10"
   },
 
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=TNG&dateOut=2027-01-29&tpOriginIata=MAD&tpDestinationIata=TNG&tpStartDate=2027-01-29&dateIn=2027-01-31&tpEndDate=2027-01-31&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
@@ -923,7 +1583,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "09:00",
       aerolinea: "Ryanair (FR6722)"
     },
-    precio_vuelos: 52.08,
+    precio_vuelos: 41.85,
     alojamiento: {
       nombre: "Hotel Atlas",
       tipo: "hotel",
@@ -946,7 +1606,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-09"
+    consultado: "2026-12-10"
   },
 
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=PMI&dateOut=2027-01-29&tpOriginIata=MAD&tpDestinationIata=PMI&tpStartDate=2027-01-29&dateIn=2027-01-31&tpEndDate=2027-01-31&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
@@ -1035,7 +1695,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "14:25",
       aerolinea: "Iberia (IB434)"
     },
-    precio_vuelos: 66.5,
+    precio_vuelos: 59.5,
     alojamiento: {
       nombre: "Zubia Urban Rooms",
       tipo: "alojamiento",
@@ -1051,14 +1711,14 @@ export const escapadasSeed: Escapada[] = [
       domingo: "Pasea por el Arenal o desayuna en el centro antes del traslado al aeropuerto."
     },
     notas: [
-      "Tarifa aérea consultada en Kiwi.com para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas."
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón de vuelos abre la búsqueda de la misma ruta y fechas."
     ],
     pregunta: "¿Casco Viejo o paseo por la ría?",
     hashtags: [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-09"
+    consultado: "2026-12-10"
   },
 
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=DUB&dateOut=2027-01-29&tpOriginIata=MAD&tpDestinationIata=DUB&tpStartDate=2027-01-29&dateIn=2027-01-31&tpEndDate=2027-01-31&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
@@ -1147,7 +1807,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "08:40",
       aerolinea: "Wizz Air Malta (W46011)"
     },
-    precio_vuelos: 66.5,
+    precio_vuelos: 63,
     alojamiento: {
       nombre: "Hotel Planet",
       tipo: "hotel",
@@ -1171,7 +1831,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-09"
+    consultado: "2026-12-10"
   },
 
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=PMI&dateOut=2026-12-11&tpOriginIata=MAD&tpDestinationIata=PMI&tpStartDate=2026-12-11&dateIn=2026-12-13&tpEndDate=2026-12-13&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
