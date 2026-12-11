@@ -3,6 +3,600 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/cathedral-of-santa-maria-in-palma-JbgVvN7fiUI
+  {
+    slug: "palma-de-mallorca-2027-01-01",
+    ciudad: "Palma de Mallorca",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "PMI",
+    foto: {
+      url: "https://images.unsplash.com/photo-1793013776525-dc2679c3cb34",
+      autor: "Jeffrey Eisen",
+      pie: "La catedral gótica de Santa María de Palma"
+    },
+    gancho: "Palma en Año Nuevo entre el casco histórico y el paseo junto al mar.",
+    fecha_ida: "2027-01-01",
+    fecha_vuelta: "2027-01-03",
+    ida: {
+      origen: "Madrid",
+      destino: "Palma de Mallorca",
+      salida: "09:25",
+      llegada: "10:55",
+      aerolinea: "Ryanair (FR2051)"
+    },
+    vuelta: {
+      origen: "Palma de Mallorca",
+      destino: "Madrid",
+      salida: "22:05",
+      llegada: "23:35",
+      aerolinea: "Ryanair (FR403)"
+    },
+    precio_vuelos: 52.45,
+    alojamiento: {
+      nombre: "Mallorca Suites Playa De Palma",
+      tipo: "alojamiento",
+      habitacion: "Apartamento superior privado con balcón",
+      precio: null,
+      precio_doble: 170.67,
+      nota: "Promoción pública. Comunica la hora de llegada al alojamiento.",
+      booking_path: "es/mallorca-suites-playa-de-palma"
+    },
+    plan: {
+      viernes: "Aterriza a las 10:55 y ve hacia Playa de Palma. Acuerda dónde dejar el equipaje hasta que abra el registro a las 15:00. Come cerca del paseo y recorre el tramo entre Can Pastilla y s’Arenal antes de cenar. Reserva mesa con antelación para el día de Año Nuevo.",
+      sabado: "A las 10:30, empieza por la fachada de La Seu y bordea la Almudaina. Hacia las 11:30, usa la Entrada al Palau March para recorrer el patio y las salas a tu ritmo. Come cerca de la plaza de Cort a las 13:30 y baja al Parc de la Mar a media tarde. Por libre, sustituye el museo por un paseo por los patios de la calle de Sant Feliu y la Lonja.",
+      domingo: "Deja el alojamiento por la mañana y acuerda dónde guardar el equipaje. Hacia las 10:30, recorre el paseo marítimo entre el Portitxol y Es Molinar. Come junto a la bahía y recoge la maleta antes de salir hacia el aeropuerto, con la idea de llegar dos horas antes del vuelo."
+    },
+    actividades: [
+      {
+        nombre: "Entrada al Palau March",
+        precio: 10,
+        duracion: "A tu ritmo",
+        dia: "sabado",
+        detalle: "Entrada por el Palau March, junto a la Almudaina. La entrada es para la fecha elegida, dentro del horario de apertura del museo.",
+        url: "https://www.civitatis.com/es/palma-mallorca/entrada-palau-march/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías por La Seu o por la bahía?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-11"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/cityscape-with-historic-buildings-at-sunset-4Frdqo__QKc
+  {
+    slug: "bergamo-2027-01-15",
+    ciudad: "Bérgamo",
+    emoji: "🇮🇹",
+    pais: "Italia",
+    iata: "BGY",
+    foto: {
+      url: "https://images.unsplash.com/photo-1767733402830-1e002f6c3930",
+      autor: "Isaac Maffeis",
+      pie: "La Città Alta de Bérgamo al atardecer"
+    },
+    gancho: "Un fin de semana en Bérgamo entre las murallas venecianas y la Ciudad Alta.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Bérgamo",
+      salida: "12:40",
+      llegada: "15:00",
+      aerolinea: "Ryanair (FR5121)"
+    },
+    vuelta: {
+      origen: "Bérgamo",
+      destino: "Madrid",
+      salida: "15:15",
+      llegada: "17:35",
+      aerolinea: "Ryanair (FR5120)"
+    },
+    precio_vuelos: 65.11,
+    alojamiento: {
+      nombre: "Bergamo & Dintorni",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 127.64,
+      nota: "Cancelación gratuita según la tarifa. El registro de entrada acaba a las 20:00 y hay que comunicar la hora de llegada.",
+      booking_path: "it/bergamo-amp-dintorni"
+    },
+    plan: {
+      viernes: "Aterriza a las 15:00. Toma el autobús urbano del aeropuerto y ve al alojamiento antes de las 20:00. Si queda margen, recorre el Sentierone desde Porta Nuova y cena en Borgo San Leonardo.",
+      sabado: "A las 09:30, haz el Tour en bicicleta eléctrica por Bérgamo. Al regresar al punto de partida, come sobre las 13:30 cerca de Borgo Santa Caterina. A media tarde, sube a la Città Alta para ver la Piazza Vecchia. Por libre, cambia la bici por el funicular y sigue a pie desde la Piazza Vecchia hasta Porta San Giacomo.",
+      domingo: "Haz la salida antes de las 10:00. Con el equipaje en consigna, toma un café en Porta Nuova y pasea por Via XX Settembre. Recoge la maleta y sal hacia el aeropuerto con margen para llegar sobre las 13:15."
+    },
+    actividades: [
+      {
+        nombre: "Tour en bicicleta eléctrica por Bérgamo",
+        precio: 85,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "09:30",
+        detalle: "Punto de encuentro en Via Basilio Terzi. El tour vuelve al punto de inicio. El operador ofrece recogida en alojamientos del centro histórico según la reserva.",
+        url: "https://www.civitatis.com/es/bergamo/tour-bicicleta-electrica-bergamo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Subirías a la Città Alta a pie o en funicular?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-11"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/people-walking-on-sidewalk-near-brown-brick-building-during-daytime-U02DeTc2Kg4
+  {
+    slug: "birmingham-2027-01-22",
+    ciudad: "Birmingham",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "BHX",
+    foto: {
+      url: "https://images.unsplash.com/photo-1588786246146-1d279dcd0678",
+      autor: "Luke Galloway",
+      pie: "El canal de Birmingham a su paso por Gas Street Basin"
+    },
+    gancho: "Birmingham en dos noches, con un sábado junto a sus canales.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Birmingham",
+      salida: "21:55",
+      llegada: "23:25",
+      aerolinea: "Ryanair (FR2082)"
+    },
+    vuelta: {
+      origen: "Birmingham",
+      destino: "Madrid",
+      salida: "09:05",
+      llegada: "12:30",
+      aerolinea: "Ryanair (FR2083)"
+    },
+    precio_vuelos: 59.38,
+    alojamiento: {
+      nombre: "Holiday Inn Express Birmingham - Snow Hill by IHG",
+      tipo: "hotel",
+      habitacion: "Habitación doble estándar con baño privado y desayuno",
+      precio: null,
+      precio_doble: 179.92,
+      nota: "Desayuno incluido en la tarifa. Avisa a recepción de la llegada nocturna y consulta el horario del desayuno del domingo.",
+      booking_path: "gb/holiday-inn-express-birmingham-snow-hill"
+    },
+    plan: {
+      viernes: "El vuelo llega a las 23:25. Avisa de que puedes llegar después de medianoche y toma un taxi directo al hotel en Snow Hill. Deja el paseo para la mañana siguiente.",
+      sabado: "A las 10:00, entra en SEA LIFE® Birmingham en Brindleyplace. Tras la visita, camina por Gas Street Basin y come por el canal hacia las 12:30. A media tarde, atraviesa Centenary Square hasta la biblioteca y continúa a pie hacia Victoria Square. Por libre, dedica la primera parte de la mañana al canal en dirección a The Mailbox.",
+      domingo: "Con el vuelo a las 09:05, deja el equipaje listo la víspera y toma un taxi para estar en la terminal hacia las 07:00. Confirma la noche anterior si podrás desayunar en el hotel antes de salir."
+    },
+    actividades: [
+      {
+        nombre: "Entrada a SEA LIFE® Birmingham",
+        precio: 31.15,
+        duracion: "1 hora y media a 2 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Entrada con hora en el National SEA LIFE Centre, en Brindleyplace. El recorrido es por libre.",
+        url: "https://www.civitatis.com/es/birmingham/entrada-sea-life-birmingham/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos.",
+      "Para entrar al Reino Unido, consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar."
+    ],
+    pregunta: "¿Por dónde empezarías, Brindleyplace o Gas Street Basin?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-11"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/people-walking-on-sidewalk-near-brown-brick-building-during-daytime-U02DeTc2Kg4
+  {
+    slug: "birmingham-2027-02-05",
+    ciudad: "Birmingham",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "BHX",
+    foto: {
+      url: "https://images.unsplash.com/photo-1588786246146-1d279dcd0678",
+      autor: "Luke Galloway",
+      pie: "El canal de Birmingham a su paso por Gas Street Basin"
+    },
+    gancho: "Un sábado para recorrer Birmingham desde Brindleyplace hasta Victoria Square.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Birmingham",
+      salida: "21:55",
+      llegada: "23:25",
+      aerolinea: "Ryanair (FR2082)"
+    },
+    vuelta: {
+      origen: "Birmingham",
+      destino: "Madrid",
+      salida: "09:05",
+      llegada: "12:30",
+      aerolinea: "Ryanair (FR2083)"
+    },
+    precio_vuelos: 40.98,
+    alojamiento: {
+      nombre: "Holiday Inn Express Birmingham - Snow Hill by IHG",
+      tipo: "hotel",
+      habitacion: "Habitación doble estándar con baño privado y desayuno",
+      precio: null,
+      precio_doble: 149.93,
+      nota: "Desayuno incluido en la tarifa. Avisa a recepción de la llegada nocturna y consulta el horario del desayuno del domingo.",
+      booking_path: "gb/holiday-inn-express-birmingham-snow-hill"
+    },
+    plan: {
+      viernes: "El vuelo llega a las 23:25. Avisa de que puedes llegar después de medianoche y toma un taxi directo al hotel en Snow Hill. Deja el paseo para la mañana siguiente.",
+      sabado: "A las 10:00, entra en SEA LIFE® Birmingham en Brindleyplace. Tras la visita, camina por Gas Street Basin y come por el canal hacia las 12:30. A media tarde, atraviesa Centenary Square hasta la biblioteca y continúa a pie hacia Victoria Square. Por libre, dedica la primera parte de la mañana al canal en dirección a The Mailbox.",
+      domingo: "Con el vuelo a las 09:05, deja el equipaje listo la víspera y toma un taxi para estar en la terminal hacia las 07:00. Confirma la noche anterior si podrás desayunar en el hotel antes de salir."
+    },
+    actividades: [
+      {
+        nombre: "Entrada a SEA LIFE® Birmingham",
+        precio: 31.15,
+        duracion: "1 hora y media a 2 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Entrada con hora en el National SEA LIFE Centre, en Brindleyplace. El recorrido es por libre.",
+        url: "https://www.civitatis.com/es/birmingham/entrada-sea-life-birmingham/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos.",
+      "Para entrar al Reino Unido, consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar."
+    ],
+    pregunta: "¿Por dónde empezarías, Brindleyplace o Gas Street Basin?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-11"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/cityscape-with-historic-buildings-at-sunset-4Frdqo__QKc
+  {
+    slug: "bergamo-2027-02-05",
+    ciudad: "Bérgamo",
+    emoji: "🇮🇹",
+    pais: "Italia",
+    iata: "BGY",
+    foto: {
+      url: "https://images.unsplash.com/photo-1767733402830-1e002f6c3930",
+      autor: "Isaac Maffeis",
+      pie: "La Città Alta de Bérgamo al atardecer"
+    },
+    gancho: "Dos noches para recorrer las murallas y las plazas de la Città Alta.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Bérgamo",
+      salida: "12:40",
+      llegada: "15:00",
+      aerolinea: "Ryanair (FR5121)"
+    },
+    vuelta: {
+      origen: "Bérgamo",
+      destino: "Madrid",
+      salida: "15:15",
+      llegada: "17:35",
+      aerolinea: "Ryanair (FR5120)"
+    },
+    precio_vuelos: 56.98,
+    alojamiento: {
+      nombre: "Sonila's Home 2",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 134.82,
+      nota: "La tarifa consultada admite cancelación gratuita en el plazo indicado en Booking.",
+      booking_path: "it/sonilas-home-2"
+    },
+    plan: {
+      viernes: "Tras llegar a las 15:00, toma el autobús urbano hacia Bérgamo y deja el equipaje. Empieza por Porta Nuova y el Sentierone. Cena en Borgo San Leonardo si te queda tiempo.",
+      sabado: "A las 10:00, haz el Free tour por Bérgamo desde Viale delle Mura. Al terminar en la Piazza della Cittadella, come casoncelli por Via Colleoni y ve por la tarde a Porta San Giacomo y al paseo de las murallas. Por libre, sube en funicular y recorre la Piazza Vecchia y la Piazza della Cittadella por tu cuenta.",
+      domingo: "Desayuna por Borgo Palazzo hacia las 09:30. Haz la salida antes de las 11:00 y sal hacia el aeropuerto para llegar sobre las 13:15 antes del vuelo de las 15:15."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Bérgamo",
+        precio: 0,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Sale de Viale della Mura, 5, y termina en la Piazza della Cittadella. Reserva gratuita con propina voluntaria al guía según la valoración.",
+        url: "https://www.civitatis.com/es/bergamo/free-tour-bergamo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Subirías a la Città Alta a pie o en funicular?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-11"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/black-and-white-cityscape-with-cloudy-sky-NzL_69EXMTg
+  {
+    slug: "tanger-2027-02-05",
+    ciudad: "Tánger",
+    emoji: "🇲🇦",
+    pais: "Marruecos",
+    iata: "TNG",
+    foto: {
+      url: "https://images.unsplash.com/photo-1757946710793-5c1b2356e2da",
+      autor: "Richard Vanlerberghe",
+      pie: "Tejados de la medina de Tánger y el mar, en blanco y negro"
+    },
+    gancho: "Dos noches para conocer la medina de Tánger y su salida al Estrecho.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Tánger",
+      salida: "06:45",
+      llegada: "07:15",
+      aerolinea: "Ryanair (FR7467)"
+    },
+    vuelta: {
+      origen: "Tánger",
+      destino: "Madrid",
+      salida: "10:25",
+      llegada: "12:50",
+      aerolinea: "Air Arabia Maroc (3O391)"
+    },
+    precio_vuelos: 43,
+    alojamiento: {
+      nombre: "Nezha Hotel",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 52,
+      nota: "La tarifa consultada admite cancelación gratuita en el plazo indicado en Booking. Acuerda una salida temprana.",
+      booking_path: "ma/work-amp-stay"
+    },
+    plan: {
+      viernes: "Aterriza a las 07:15. Acuerda dónde dejar la maleta antes de la entrada, a partir de las 12:00. Desayuna en el entorno del Gran Zoco y, ya instalado, recorre la bahía hacia la Marina por la tarde.",
+      sabado: "A las 10:30, haz la Visita guiada por Tánger, que recorre la medina y la kasbah y termina en la terraza Borj al-Hajouir. Al acabar, come cerca del Zoco Chico. Por la tarde, acércate al mirador de Bab Al Bahr si quieres volver a ver el Estrecho con calma. Por libre, sube desde el Gran Zoco por Bab el Aassa y baja por la medina.",
+      domingo: "Avisa al hotel la víspera y deja acordada la entrega de las llaves para salir en taxi y llegar a la terminal hacia las 08:15. El vuelo sale a las 10:25. Desayuna antes de salir o en la terminal."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por Tánger",
+        precio: 19,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Empieza junto a la Gran Mezquita de Tánger y termina en la terraza Borj al-Hajouir. Confirma en la reserva el punto exacto de encuentro.",
+        url: "https://www.civitatis.com/es/tanger/visita-guiada-tanger/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Te quedas con los zocos o con las vistas desde la kasbah?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-11"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/wet-street-lined-with-trees-and-shops-after-rain-ImwipaeWZcA
+  {
+    slug: "oviedo-2027-02-05",
+    ciudad: "Oviedo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "OVD",
+    foto: {
+      url: "https://images.unsplash.com/photo-1765100214419-5cf92d9bb647",
+      autor: "Vitalii Kyktov",
+      pie: "Una calle peatonal arbolada de Oviedo tras la lluvia"
+    },
+    gancho: "Oviedo en dos noches, con sidrerías y una visita guiada al casco antiguo.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Asturias",
+      salida: "09:55",
+      llegada: "11:10",
+      aerolinea: "Wizz Air Malta (W47472)"
+    },
+    vuelta: {
+      origen: "Asturias",
+      destino: "Madrid",
+      salida: "11:50",
+      llegada: "13:00",
+      aerolinea: "Wizz Air Malta (W47471)"
+    },
+    precio_vuelos: 42,
+    alojamiento: {
+      nombre: "Hostal Álvarez",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 80,
+      nota: "Tarifa con cancelación gratuita en el plazo indicado en Booking. Comunica la hora de llegada.",
+      booking_path: "es/hostal-alvarez"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 11:10, toma el autobús de ALSA hacia Oviedo. Deja el equipaje a partir de las 14:00, come cerca de la calle Uría y dedica la tarde al Campo de San Francisco y a la plaza de la Escandalera.",
+      sabado: "A las 10:00, desayuna cerca del Fontán. A las 11:30, haz la Visita guiada por Oviedo desde la plaza de Alfonso II el Casto. Cuando regreses a la catedral, come en una sidrería de Gascona. A media tarde, vuelve por Trascorrales. Por libre, enlaza El Fontán, la plaza del Ayuntamiento y la plaza de la Catedral.",
+      domingo: "Desayuna cerca del alojamiento y deja la habitación antes de las 09:00. Reserva el traslado o comprueba el autobús de ALSA para llegar a Asturias hacia las 09:50. El vuelo sale a las 11:50."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por Oviedo",
+        precio: 12,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:30",
+        detalle: "El paseo empieza y termina en la plaza de Alfonso II el Casto, frente a la catedral.",
+        url: "https://www.civitatis.com/es/oviedo/visita-guiada-oviedo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías por El Fontán o por la plaza de la Catedral?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-11"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/cathedral-of-santa-maria-in-palma-JbgVvN7fiUI
+  {
+    slug: "palma-de-mallorca-2027-02-05",
+    ciudad: "Palma de Mallorca",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "PMI",
+    foto: {
+      url: "https://images.unsplash.com/photo-1793013776525-dc2679c3cb34",
+      autor: "Jeffrey Eisen",
+      pie: "La catedral gótica de Santa María de Palma"
+    },
+    gancho: "Dos noches en el casco histórico y regreso el domingo por la noche.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Palma de Mallorca",
+      salida: "20:00",
+      llegada: "21:30",
+      aerolinea: "Wizz Air Malta (W47403)"
+    },
+    vuelta: {
+      origen: "Palma de Mallorca",
+      destino: "Madrid",
+      salida: "22:25",
+      llegada: "23:45",
+      aerolinea: "Wizz Air Malta (W47404)"
+    },
+    precio_vuelos: 39.5,
+    alojamiento: {
+      nombre: "Turismo de Interior Ca Sa Padrina",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 168.8,
+      nota: "Promoción pública de reserva anticipada. Tarifa no reembolsable con pago previo.",
+      booking_path: "es/ca-sa-padrina"
+    },
+    plan: {
+      viernes: "Tras llegar a las 21:30, ve directamente al alojamiento y acuerda antes la entrega de llaves. Si queda tiempo para cenar, busca mesa en torno a la plaza Mayor.",
+      sabado: "A las 10:30, empieza por la fachada de La Seu y bordea la Almudaina. Hacia las 11:30, usa la Entrada al Palau March para recorrer el patio y las salas a tu ritmo. Come cerca de la plaza de Cort a las 13:30 y baja al Parc de la Mar a media tarde. Por libre, sustituye el museo por un paseo por los patios de la calle de Sant Feliu y la Lonja.",
+      domingo: "Deja el alojamiento por la mañana y acuerda dónde guardar el equipaje. Hacia las 10:30, recorre el paseo marítimo entre el Portitxol y Es Molinar. Come junto a la bahía y recoge la maleta antes de salir hacia el aeropuerto, con la idea de llegar dos horas antes del vuelo."
+    },
+    actividades: [
+      {
+        nombre: "Entrada al Palau March",
+        precio: 10,
+        duracion: "A tu ritmo",
+        dia: "sabado",
+        detalle: "Entrada por el Palau March, junto a la Almudaina. La entrada es para la fecha elegida, dentro del horario de apertura del museo.",
+        url: "https://www.civitatis.com/es/palma-mallorca/entrada-palau-march/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías por La Seu o por la bahía?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-11"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-and-a-harbor-Ts4LdVLNrrQ
+  {
+    slug: "oporto-2027-02-05",
+    ciudad: "Oporto",
+    emoji: "🇵🇹",
+    pais: "Portugal",
+    iata: "OPO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1709314711411-d547682cc93f",
+      autor: "Dmitry Romanoff",
+      pie: "Oporto y el río Duero vistos desde lo alto"
+    },
+    gancho: "Oporto en dos noches, con un sábado entre los puentes del Duero y Gaia.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Oporto",
+      salida: "09:05",
+      llegada: "09:25",
+      aerolinea: "Ryanair (FR5482)"
+    },
+    vuelta: {
+      origen: "Oporto",
+      destino: "Madrid",
+      salida: "16:05",
+      llegada: "18:15",
+      aerolinea: "Air Europa (UX1140)"
+    },
+    precio_vuelos: 71,
+    alojamiento: {
+      nombre: "Almada Guest House",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 92,
+      nota: "La tarifa consultada admite cancelación gratuita en el plazo indicado en Booking.",
+      booking_path: "pt/hospedaria-almada"
+    },
+    plan: {
+      viernes: "Aterriza a las 09:25 y toma la línea E del metro hasta Trindade. Deja las maletas en una consigna si hace falta. Come por Bolhão y, después de entrar al alojamiento, baja por Aliados hasta la estación de São Bento.",
+      sabado: "A las 10:00, pasea por la Ribeira y haz el Crucero de los seis puentes a las 11:30. Al volver al muelle, cruza el nivel inferior del puente de Don Luis I y come junto al río en Gaia. A media tarde, sube al mirador del Jardim do Morro. Por libre, sustituye el crucero por el paseo hasta el Parque das Virtudes.",
+      domingo: "Hacia las 09:30, da una vuelta por la plaza de Carlos Alberto y acércate a la Torre dos Clérigos. Recoge el equipaje antes de las 12:00 y toma el metro hacia el aeropuerto con margen para llegar sobre las 14:00."
+    },
+    actividades: [
+      {
+        nombre: "Crucero de los seis puentes",
+        precio: 20,
+        duracion: "50 minutos",
+        dia: "sabado",
+        horario: "11:30",
+        detalle: "Salida y regreso en el muelle de Ribeira. Confirma el punto exacto que indica el billete.",
+        url: "https://www.civitatis.com/es/oporto/crucero-seis-puentes/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tarifa aérea consultada en Kiwi.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Verías primero el Duero desde el barco o desde Gaia?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-11"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/wet-street-lined-with-trees-and-shops-after-rain-ImwipaeWZcA
   {
     slug: "oviedo-2026-12-18",
@@ -494,7 +1088,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "08:40",
       aerolinea: "Wizz Air Malta (W46011)"
     },
-    precio_vuelos: 55.5,
+    precio_vuelos: 51.5,
     alojamiento: {
       nombre: "Hotel Planet",
       tipo: "hotel",
@@ -529,7 +1123,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-10"
+    consultado: "2026-12-11"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-obKiLN1PNy4
   {
@@ -626,7 +1220,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "09:10",
       aerolinea: "Wizz Air Malta (W46311)"
     },
-    precio_vuelos: 47,
+    precio_vuelos: 39.5,
     alojamiento: {
       nombre: "Guest House Minas",
       tipo: "alojamiento",
@@ -661,7 +1255,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-10"
+    consultado: "2026-12-11"
   },
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=ACE&dateOut=2026-12-18&tpOriginIata=MAD&tpDestinationIata=ACE&tpStartDate=2026-12-18&dateIn=2026-12-20&tpEndDate=2026-12-20&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
   // Fotografía original y licencia: https://unsplash.com/photos/a-scenic-promenade-with-palm-trees-and-ocean-view-wc2MAjJURXc
