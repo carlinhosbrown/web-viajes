@@ -3,6 +3,341 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/cityscape-with-historic-buildings-at-sunset-4Frdqo__QKc
+  {
+    slug: "bergamo-2027-01-22",
+    ciudad: "Bérgamo",
+    emoji: "🇮🇹",
+    pais: "Italia",
+    iata: "BGY",
+    foto: {
+      url: "https://images.unsplash.com/photo-1767733402830-1e002f6c3930",
+      autor: "Isaac Maffeis",
+      pie: "La Città Alta de Bérgamo al atardecer"
+    },
+    gancho: "Un sábado en la Città Alta y un domingo sin prisas por la ciudad baja.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Bérgamo",
+      salida: "10:15",
+      llegada: "12:35",
+      aerolinea: "Ryanair (FR5493)"
+    },
+    vuelta: {
+      origen: "Bérgamo",
+      destino: "Madrid",
+      salida: "19:10",
+      llegada: "21:30",
+      aerolinea: "Ryanair (FR5494)"
+    },
+    precio_vuelos: 55,
+    alojamiento: {
+      nombre: "Bergamo & Dintorni",
+      tipo: "alojamiento",
+      habitacion: "Habitación privada con dos camas y baño propio",
+      precio: null,
+      precio_doble: 127.64,
+      nota: "Tarifa pública para dos. Respeta el horario de entrada del alojamiento.",
+      booking_path: "it/bergamo-amp-dintorni"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 12:35, toma el autobús del aeropuerto hacia Bérgamo. Come cerca de Porta Nuova, deja las maletas a partir de las 15:00 y recorre el Sentierone antes de cenar por Borgo San Leonardo.",
+      sabado: "A las 09:30, haz el Tour en bicicleta eléctrica por Bérgamo. Tras volver al punto de partida, come en Borgo Santa Caterina. A media tarde, sube a la Città Alta para recorrer la Piazza Vecchia y el paseo de las murallas. Si vas por libre, sube en funicular y sigue a pie desde Piazza Vecchia hasta Porta San Giacomo.",
+      domingo: "Haz la salida antes de las 10:00 y deja el equipaje en una consigna si el alojamiento no lo guarda. Desde las 10:15, recorre la Piazza Pontida y Via XX Settembre. Come por la ciudad baja y recoge la maleta antes de salir hacia el aeropuerto sobre las 16:15. El vuelo despega a las 19:10."
+    },
+    actividades: [
+      {
+        nombre: "Tour en bicicleta eléctrica por Bérgamo",
+        precio: 85,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "09:30",
+        detalle: "Punto de encuentro en Via Basilio Terzi. El tour regresa al punto de inicio. Consulta la recogida si tu alojamiento queda dentro del centro histórico.",
+        url: "https://www.civitatis.com/es/bergamo/tour-bicicleta-electrica-bergamo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, se puede aprovechar domingo aproximadamente de 10:15–16:15.",
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Recorrerías primero la ciudad baja o subirías a la Città Alta?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-12"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/cityscape-with-historic-buildings-at-sunset-4Frdqo__QKc
+  {
+    slug: "bergamo-2027-01-29",
+    ciudad: "Bérgamo",
+    emoji: "🇮🇹",
+    pais: "Italia",
+    iata: "BGY",
+    foto: {
+      url: "https://images.unsplash.com/photo-1767733402830-1e002f6c3930",
+      autor: "Isaac Maffeis",
+      pie: "La Città Alta de Bérgamo al atardecer"
+    },
+    gancho: "Bérgamo desde el viernes por la tarde, con tiempo para las plazas y las murallas.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Bérgamo",
+      salida: "10:15",
+      llegada: "12:35",
+      aerolinea: "Ryanair (FR5493)"
+    },
+    vuelta: {
+      origen: "Bérgamo",
+      destino: "Madrid",
+      salida: "09:00",
+      llegada: "11:20",
+      aerolinea: "Ryanair (FR5310)"
+    },
+    precio_vuelos: 58.57,
+    alojamiento: {
+      nombre: "B&B Le Grazie",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 140,
+      nota: "Tarifa no reembolsable. Acuerda con el alojamiento cómo devolver las llaves antes de salir.",
+      booking_path: "it/b-amp-b-le-grazie"
+    },
+    plan: {
+      viernes: "Tras llegar a las 12:35, toma el autobús urbano hasta Bérgamo y deja la maleta en el alojamiento, cerca de la estación. Hacia las 14:30, come por Porta Nuova. Después recorre Via XX Settembre y detente en la Piazza Pontida antes de cenar por Borgo San Leonardo.",
+      sabado: "A las 09:30, haz el Tour en bicicleta eléctrica por Bérgamo desde Via Basilio Terzi o según la recogida confirmada. Tras acabar en el punto de partida, come por Santa Caterina y dedica la tarde a Piazza Vecchia y Porta San Giacomo. Por libre, sube en funicular y cambia la ruta en bici por el paseo de las murallas.",
+      domingo: "Con el vuelo a las 09:00, deja preparada la salida la víspera. Toma el autobús que te permita llegar sobre las 07:00 o reserva un taxi si el primer servicio no encaja. Desayuna en la terminal."
+    },
+    actividades: [
+      {
+        nombre: "Tour en bicicleta eléctrica por Bérgamo",
+        precio: 85,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "09:30",
+        detalle: "Punto de encuentro en Via Basilio Terzi. El tour regresa al punto de inicio. Consulta la recogida si tu alojamiento queda dentro del centro histórico.",
+        url: "https://www.civitatis.com/es/bergamo/tour-bicicleta-electrica-bergamo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, se puede aprovechar viernes aproximadamente de 14:30–19:00.",
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Recorrerías primero la ciudad baja o subirías a la Città Alta?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-12"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/white-boat-on-dock-near-buildings-during-daytime-CKSpHJNR93U
+  {
+    slug: "agadir-2027-01-29",
+    ciudad: "Agadir",
+    emoji: "🇲🇦",
+    pais: "Marruecos",
+    iata: "AGA",
+    foto: {
+      url: "https://images.unsplash.com/photo-1630172006681-a0b1d335c9e3",
+      autor: "Hamza Yasri",
+      pie: "Embarcaciones amarradas en la Marina de Agadir"
+    },
+    gancho: "Dos noches en Agadir, con la cornisa atlántica y una mañana en Paradise Valley.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Agadir",
+      salida: "09:55",
+      llegada: "11:15",
+      aerolinea: "Ryanair (FR3430)"
+    },
+    vuelta: {
+      origen: "Agadir",
+      destino: "Madrid",
+      salida: "17:35",
+      llegada: "20:50",
+      aerolinea: "Ryanair (FR3429)"
+    },
+    precio_vuelos: 63.51,
+    alojamiento: {
+      nombre: "Résidence Hotelière Fleurie",
+      tipo: "alojamiento",
+      habitacion: "Estudio estándar privado con baño y desayuno",
+      precio: null,
+      precio_doble: 143.61,
+      nota: "Estudio con desayuno. Tarifa no reembolsable. El importe incluye la tasa turística, que el alojamiento indica en dírhams.",
+      booking_path: "ma/residence-fleurie-agadir"
+    },
+    plan: {
+      viernes: "El avión aterriza a las 11:15. Reserva margen para el control de entrada y toma un taxi hasta Agadir. Come en Talborjt y entra en el estudio a partir de las 15:00. Desde las 15:45, recorre la Corniche hacia la Marina y quédate por allí a cenar.",
+      sabado: "A las 08:35, haz la Excursión a Paradise Valley con recogida y regreso al alojamiento. Al volver, come por Talborjt y baja a la Corniche a media tarde. Por libre, sube por la mañana a Agadir Oufella en taxi, regresa a comer y conserva el paseo junto al mar.",
+      domingo: "Desayuna y pasea por los alrededores de la plaza Al Amal desde las 09:30. Recoge el equipaje antes de las 11:00 y come temprano por el centro. Sal en taxi hacia el aeropuerto sobre las 13:30 para el vuelo de las 17:35."
+    },
+    actividades: [
+      {
+        nombre: "Excursión a Paradise Valley",
+        precio: 18.24,
+        duracion: "5 horas",
+        dia: "sabado",
+        horario: "08:35",
+        detalle: "Recogida y regreso en el alojamiento de Agadir. La duración es aproximada. Confirma la hora de recogida indicada para tu hotel.",
+        url: "https://www.civitatis.com/es/agadir/excursion-paradise-valley/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, se puede aprovechar viernes aproximadamente de 15:45–20:15.",
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías por la Corniche o por Paradise Valley?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-12"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-obKiLN1PNy4
+  {
+    slug: "malaga-2027-02-05",
+    ciudad: "Málaga",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "AGP",
+    foto: {
+      url: "https://images.unsplash.com/photo-1615839130954-b17c99090b17",
+      autor: "Fernando Távora",
+      pie: "Vista de Málaga y su puerto desde la Alcazaba"
+    },
+    gancho: "Dos noches entre Atarazanas, la Alcazaba y un domingo junto al mar.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Málaga",
+      salida: "08:00",
+      llegada: "09:05",
+      aerolinea: "Ryanair (FR4716)"
+    },
+    vuelta: {
+      origen: "Málaga",
+      destino: "Madrid",
+      salida: "20:20",
+      llegada: "21:25",
+      aerolinea: "Ryanair (FR4723)"
+    },
+    precio_vuelos: 69.19,
+    alojamiento: {
+      nombre: "Ibis Budget Málaga Centro",
+      tipo: "hotel",
+      habitacion: "Habitación doble estándar con baño privado",
+      precio: null,
+      precio_doble: 184.5,
+      nota: "Tarifa no reembolsable. Confirma la consigna si necesitas dejar el equipaje antes de entrar o tras la salida.",
+      booking_path: "es/ibis-budget-ma-laga-centro"
+    },
+    plan: {
+      viernes: "Aterriza a las 09:05 y toma el Cercanías C1 hasta Centro-Alameda. Acuerda dónde dejar la maleta. Da una vuelta por Atarazanas, come en el Soho y haz el registro a partir de las 14:00. A media tarde, baja al Palmeral de las Sorpresas.",
+      sabado: "A las 10:30, haz la Visita guiada por la Alcazaba y el teatro romano. Al volver al centro, come cerca de la plaza de la Merced. Por la tarde, atraviesa el Paseo del Parque y sigue hasta la Farola. Por libre, recorre calle Alcazabilla y la plaza del Obispo antes de comer.",
+      domingo: "Haz la salida y deja el equipaje en consigna. A las 10:30, empieza a caminar desde la Malagueta hacia los Baños del Carmen. Come junto al paseo marítimo y vuelve al centro a por la maleta. Sal hacia el aeropuerto hacia las 17:00 para el vuelo de las 20:20."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por la alcazaba y el teatro romano",
+        precio: 20,
+        duracion: "1 hora y 30 minutos a 1 hora y 45 minutos",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Salida junto a la Pirámide de Cristal, en calle Alcazabilla. El recorrido termina de nuevo en el centro histórico.",
+        url: "https://www.civitatis.com/es/malaga/visita-alcazaba-teatro-romano/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, se puede aprovechar domingo aproximadamente de 10:30–17:00.",
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Te quedas con la Alcazaba o el paseo hasta los Baños del Carmen?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-12"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-with-a-body-of-water-in-the-background-5tq-orrVVuI
+  {
+    slug: "ibiza-2027-02-05",
+    ciudad: "Ibiza",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "IBZ",
+    foto: {
+      url: "https://images.unsplash.com/photo-1718999038645-9b18e3da6956",
+      autor: "Mihai Dragomirescu",
+      pie: "Vista de Sa Penya y del puerto de Ibiza"
+    },
+    gancho: "Sábado en Dalt Vila y domingo junto a la bahía de Sant Antoni.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Ibiza",
+      salida: "13:45",
+      llegada: "15:05",
+      aerolinea: "Ryanair (FR2066)"
+    },
+    vuelta: {
+      origen: "Ibiza",
+      destino: "Madrid",
+      salida: "22:20",
+      llegada: "23:40",
+      aerolinea: "Ryanair (FR2067)"
+    },
+    precio_vuelos: 51.76,
+    alojamiento: {
+      nombre: "Hostal Marí",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 128.43,
+      nota: "Habitación con baño privado en Sant Antoni de Portmany. Promoción pública con cancelación gratuita en el plazo indicado en la reserva.",
+      booking_path: "es/hostal-mari"
+    },
+    plan: {
+      viernes: "Aterriza a las 15:05 y trasládate a Sant Antoni de Portmany. Deja el equipaje en el Hostal Marí y empieza por el Passeig de ses Fonts. Recorre el puerto hacia el paseo de Ponent antes de cenar en el casco urbano.",
+      sabado: "Sal con margen de Sant Antoni en autobús L3 o en taxi hacia Eivissa. El Free tour por Ibiza Ciudad empieza a las 10:07 en Vara de Rey y sube a Dalt Vila. Al acabar, baja a comer a La Marina y dedica la tarde a Sa Penya y el puerto. Por libre, cruza el Portal de ses Taules y sube a la plaza de la Catedral.",
+      domingo: "Deja la habitación y acuerda la custodia del equipaje. Hacia las 10:45, recorre la bahía desde s’Arenal. Tras comer junto al puerto, pasea hasta Caló des Moro. Recoge la maleta y sal en taxi hacia el aeropuerto alrededor de las 18:30 para el vuelo de las 22:20."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Ibiza Ciudad",
+        precio: 0,
+        duracion: "2 horas y 30 minutos",
+        dia: "sabado",
+        horario: "10:07",
+        detalle: "Salida desde la plaza Vara de Rey. Recorrido a pie por Dalt Vila, sin traslado de regreso. Reserva gratuita con propina voluntaria al guía según la valoración.",
+        url: "https://www.civitatis.com/es/ibiza-ciudad/free-tour-ibiza/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, se puede aprovechar domingo aproximadamente de 10:45–18:30.",
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías por Dalt Vila o por la bahía de Sant Antoni?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-12"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/cathedral-of-santa-maria-in-palma-JbgVvN7fiUI
   {
     slug: "palma-de-mallorca-2027-01-01",
@@ -97,7 +432,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "17:35",
       aerolinea: "Ryanair (FR5120)"
     },
-    precio_vuelos: 65.11,
+    precio_vuelos: 64.82,
     alojamiento: {
       nombre: "Bergamo & Dintorni",
       tipo: "alojamiento",
@@ -132,7 +467,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-11"
+    consultado: "2026-12-12"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/people-walking-on-sidewalk-near-brown-brick-building-during-daytime-U02DeTc2Kg4
   {
@@ -1154,7 +1489,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "21:25",
       aerolinea: "Ryanair (FR4723)"
     },
-    precio_vuelos: 62.59,
+    precio_vuelos: 59.29,
     alojamiento: {
       nombre: "Málaga Lodge Guesthouse",
       tipo: "alojamiento",
@@ -1189,7 +1524,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-10"
+    consultado: "2026-12-12"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/milan-cathedral-and-piazza-del-duomo-with-people-v_nRFtoUWdk
   {
@@ -1220,7 +1555,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "09:10",
       aerolinea: "Wizz Air Malta (W46311)"
     },
-    precio_vuelos: 39.5,
+    precio_vuelos: 35.5,
     alojamiento: {
       nombre: "Guest House Minas",
       tipo: "alojamiento",
@@ -1255,7 +1590,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-11"
+    consultado: "2026-12-12"
   },
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=ACE&dateOut=2026-12-18&tpOriginIata=MAD&tpDestinationIata=ACE&tpStartDate=2026-12-18&dateIn=2026-12-20&tpEndDate=2026-12-20&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
   // Fotografía original y licencia: https://unsplash.com/photos/a-scenic-promenade-with-palm-trees-and-ocean-view-wc2MAjJURXc
@@ -2625,7 +2960,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "23:40",
       aerolinea: "Ryanair (FR2067)"
     },
-    precio_vuelos: 58,
+    precio_vuelos: 54.5,
     alojamiento: {
       nombre: "La Bartola Guesthouse",
       tipo: "alojamiento",
@@ -2649,7 +2984,7 @@ export const escapadasSeed: Escapada[] = [
       "ibiza",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-08"
+    consultado: "2026-12-12"
   },
 
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=IBZ&dateOut=2027-01-01&tpOriginIata=MAD&tpDestinationIata=IBZ&tpStartDate=2027-01-01&dateIn=2027-01-03&tpEndDate=2027-01-03&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
