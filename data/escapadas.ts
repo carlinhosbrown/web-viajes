@@ -3,6 +3,274 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/a-group-of-people-walking-down-a-street-next-to-tall-buildings-6GDAAu2OhhA
+  {
+    slug: "gdansk-2027-01-15",
+    ciudad: "Gdańsk",
+    emoji: "🇵🇱",
+    pais: "Polonia",
+    iata: "GDN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1685297625991-b7b2b36d8f2a",
+      autor: "Lidia Stawinska",
+      pie: "Una calle del casco histórico de Gdańsk"
+    },
+    gancho: "Dos noches junto a Długi Targ, con un sábado para explorar la ciudad del ámbar.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Gdańsk",
+      salida: "10:15",
+      llegada: "13:50",
+      aerolinea: "Ryanair (FR7071)"
+    },
+    vuelta: {
+      origen: "Gdańsk",
+      destino: "Madrid",
+      salida: "16:05",
+      llegada: "19:40",
+      aerolinea: "Ryanair (FR7070)"
+    },
+    precio_vuelos: 74.65,
+    alojamiento: {
+      nombre: "Dom Schumannów",
+      tipo: "alojamiento",
+      habitacion: "Habitación con dos camas y baño privado",
+      precio: null,
+      precio_doble: 120.93,
+      nota: "Tarifa no reembolsable. La tasa municipal se cobra en eslotis y está incluida en el importe consultado en euros. Avisa de la hora de llegada.",
+      booking_path: "pl/dom-schumannow"
+    },
+    plan: {
+      viernes: "Aterriza a las 13:50. Entre la salida de la terminal, el taxi y el registro en el alojamiento, reserva hasta las 16:00. Desde Długi Targ, camina hacia la Puerta Verde, sigue el Muelle Largo del Motława y vuelve por la calle Mariacka. Haz una pausa en una cafetería y cena hacia las 19:15 cerca de Piwna.",
+      sabado: "A las 11:00, haz el Tour en buggy eléctrico por Gdansk de una hora. Al regresar al entorno de la Fuente de Neptuno, come por Piwna. A partir de las 14:30, cruza el río hacia la isla de los Graneros y vuelve por el muelle. Por libre, cambia el buggy por un recorrido a pie entre la Puerta Dorada, la basílica de Santa María y Mariacka.",
+      domingo: "Deja la habitación antes de las 10:00 y pide que te guarden las maletas. Da un paseo entre el Gran Molino y el canal de Radunia y come algo temprano si te apetece. Recoge el equipaje y toma un taxi hacia las 13:00 para llegar con margen al vuelo de las 16:05."
+    },
+    actividades: [
+      {
+        nombre: "Tour en buggy eléctrico por Gdansk",
+        precio: 33.61,
+        duracion: "1 hora",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Recogida en hoteles a menos de dos kilómetros de la Fuente de Neptuno. El operador devuelve al mismo alojamiento o a un punto cercano. Confirma la recogida exacta.",
+        url: "https://www.civitatis.com/es/gdansk/tour-buggy-electrico-gdansk/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, se puede aprovechar viernes aproximadamente de 16:00–20:45.",
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías por Mariacka o por el paseo del Motława?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-13"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/silhouettes-of-two-people-on-a-sunlit-curved-wall-BgcXi2RwjDA
+  {
+    slug: "vigo-2027-01-29",
+    ciudad: "Vigo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "VGO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1785619147184-5ef7770b0be8",
+      autor: "Clara García",
+      pie: "Luces y sombras en el Halo de Vigo"
+    },
+    gancho: "Del Casco Vello al puerto de Vigo, con una salida en barco por la ría.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Vigo",
+      salida: "07:10",
+      llegada: "08:30",
+      aerolinea: "Iberia (IB465)"
+    },
+    vuelta: {
+      origen: "Vigo",
+      destino: "Madrid",
+      salida: "17:45",
+      llegada: "19:00",
+      aerolinea: "Iberia (IB1132)"
+    },
+    precio_vuelos: 60.5,
+    alojamiento: {
+      nombre: "Hotel Celta",
+      tipo: "hotel",
+      habitacion: "Habitación doble estándar con baño privado",
+      precio: null,
+      precio_doble: 93,
+      nota: "Tarifa no reembolsable. El hotel dispone de guardaequipaje.",
+      booking_path: "es/celta-vigo"
+    },
+    plan: {
+      viernes: "Aterriza a las 08:30 y ve hacia Vialia en autobús o taxi. Deja el equipaje en recepción y recorre el Halo antes de bajar por Urzáiz hacia Príncipe. Come en el Casco Vello y vuelve al hotel después de las 14:00 para hacer el registro.",
+      sabado: "Hacia las 10:30, toma un café en la Praza da Constitución y baja a la Estación Marítima. A las 12:10, haz el Paseo en barco por la ría + Degustación de mejillones. Al volver al puerto, come en O Berbés y dedica la tarde al paseo de As Avenidas. Por libre, cambia el barco por una subida al mirador del Castro.",
+      domingo: "Haz la salida y deja las maletas en recepción antes de las 09:45. Recorre el paseo de Bouzas y el entorno de la iglesia de San Miguel. Come allí y vuelve al hotel a recoger el equipaje. Sal hacia el aeropuerto sobre las 14:45 para el vuelo de las 17:45."
+    },
+    actividades: [
+      {
+        nombre: "Paseo en barco por la ría + Degustación de mejillones",
+        precio: 21.5,
+        duracion: "1 hora y media",
+        dia: "sabado",
+        horario: "12:10",
+        detalle: "Salida y regreso junto a la Estación Marítima de Vigo. La degustación a bordo forma parte de la actividad.",
+        url: "https://www.civitatis.com/es/vigo/paseo-barco-ria-degustacion-mejillones/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, se puede aprovechar domingo aproximadamente de 09:45–14:30.",
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías por la ría o por el Casco Vello?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-13"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/silhouettes-of-two-people-on-a-sunlit-curved-wall-BgcXi2RwjDA
+  {
+    slug: "vigo-2027-02-05",
+    ciudad: "Vigo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "VGO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1785619147184-5ef7770b0be8",
+      autor: "Clara García",
+      pie: "Luces y sombras en el Halo de Vigo"
+    },
+    gancho: "Un fin de semana en Vigo entre el paseo de la ría y los jardines de Castrelos.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Vigo",
+      salida: "07:10",
+      llegada: "08:30",
+      aerolinea: "Iberia (IB465)"
+    },
+    vuelta: {
+      origen: "Vigo",
+      destino: "Madrid",
+      salida: "13:30",
+      llegada: "14:45",
+      aerolinea: "Iberia (IB468)"
+    },
+    precio_vuelos: 71,
+    alojamiento: {
+      nombre: "Hostal Ancla Dorada",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 80.8,
+      nota: "Cancelación gratuita en el plazo indicado en Booking. Comunica la hora de llegada. La entrada es a partir de las 16:00.",
+      booking_path: "es/hostal-ancla-dorada"
+    },
+    plan: {
+      viernes: "Tras llegar a las 08:30, toma el autobús hacia Vigo o un taxi. Usa una consigna si llegas antes de poder dejar la maleta. Haz el registro desde las 16:00. Desde las 16:30, cruza el Halo, baja por Urzáiz hasta Príncipe y pasa por la Praza da Constitución antes de cenar por O Berbés.",
+      sabado: "Hacia las 10:00, pasea por As Avenidas y toma un café cerca del puerto. Come sobre las 13:30 en el Casco Vello y desplázate a Castrelos con margen para la Visita guiada por el Pazo Quiñones de León y sus jardines a las 17:00. Tras terminar en los jardines, vuelve al centro para cenar. Por libre, recorre los senderos del parque y el entorno del pazo.",
+      domingo: "Desayuna cerca de la estación y haz la salida con margen. Sal hacia el aeropuerto sobre las 10:30 para el vuelo de las 13:30. Deja las visitas largas para el viernes y el sábado."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Pazo Quiñones de León y sus jardines",
+        precio: 12,
+        duracion: "1 hora y media",
+        dia: "sabado",
+        horario: "17:00",
+        detalle: "El grupo se reúne en la entrada principal del Pazo Quiñones de León. El recorrido termina en los jardines.",
+        url: "https://www.civitatis.com/es/vigo/visita-guiada-pazo-quinones-leon/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, se puede aprovechar viernes aproximadamente de 16:30–21:15.",
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías por la ría o por el Casco Vello?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-13"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/pier-during-daytime-FObL2dxx9dg
+  {
+    slug: "alicante-2027-02-05",
+    ciudad: "Alicante",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "ALC",
+    foto: {
+      url: "https://images.unsplash.com/photo-1502919963290-40096b6983ab",
+      autor: "Faisal",
+      pie: "La costa de Alicante vista desde el castillo de Santa Bárbara"
+    },
+    gancho: "Dos noches en Alicante entre el Postiguet y el castillo de Santa Bárbara.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Alicante",
+      salida: "07:20",
+      llegada: "08:35",
+      aerolinea: "Iberia (IB1009)"
+    },
+    vuelta: {
+      origen: "Alicante",
+      destino: "Madrid",
+      salida: "21:30",
+      llegada: "22:45",
+      aerolinea: "Iberia (IB1016)"
+    },
+    precio_vuelos: 52,
+    alojamiento: {
+      nombre: "Alicante 30",
+      tipo: "alojamiento",
+      habitacion: "Estudio privado con cocina y baño",
+      precio: null,
+      precio_doble: 120,
+      nota: "Tarifa parcialmente reembolsable según sus condiciones. Comunica con antelación la hora de llegada.",
+      booking_path: "es/playa-postiguet-alacant"
+    },
+    plan: {
+      viernes: "Aterriza a las 08:35 y toma el autobús C6 hacia Alicante. Si te hace falta, usa una consigna antes de entrar al estudio a partir de las 14:00. Con el equipaje guardado, empieza hacia las 14:45 por el Postiguet. Sigue por la Explanada y termina entre la plaza del Ayuntamiento y las terrazas del casco antiguo.",
+      sabado: "Sobre las 10:30, recorre las calles del barrio de Santa Cruz y sube con margen al castillo. A las 12:00 puedes hacer la Cata de cervezas en el castillo de Santa Bárbara. Después, baja hacia la plaza de la Santísima Faz para comer y pasa la tarde entre la Explanada y el puerto. Por libre, recorre los miradores de la fortaleza y baja a la misma zona para comer.",
+      domingo: "A media mañana, recorre el paseo del Postiguet hasta la playa del Cocó. Come temprano por el casco antiguo, pasa a buscar las maletas en la consigna que hayas previsto y sal hacia el aeropuerto alrededor de las 18:15 para el vuelo de las 21:30."
+    },
+    actividades: [
+      {
+        nombre: "Cata de cervezas en el castillo de Santa Bárbara",
+        precio: 18,
+        duracion: "50 minutos a 1 hora",
+        dia: "sabado",
+        horario: "12:00",
+        detalle: "Comienza y termina en la torre de Santa Catalina del castillo de Santa Bárbara.",
+        url: "https://www.civitatis.com/es/alicante/cata-cervezas-castillo-santa-barbara/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, se puede aprovechar viernes aproximadamente de 14:45–20:00.",
+      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Subirías primero al castillo o pasearías por el Postiguet?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-13"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/cityscape-with-historic-buildings-at-sunset-4Frdqo__QKc
   {
     slug: "bergamo-2027-01-22",
@@ -432,7 +700,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "17:35",
       aerolinea: "Ryanair (FR5120)"
     },
-    precio_vuelos: 64.82,
+    precio_vuelos: 63.18,
     alojamiento: {
       nombre: "Bergamo & Dintorni",
       tipo: "alojamiento",
@@ -467,7 +735,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-12"
+    consultado: "2026-12-13"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/people-walking-on-sidewalk-near-brown-brick-building-during-daytime-U02DeTc2Kg4
   {
@@ -698,7 +966,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "12:50",
       aerolinea: "Air Arabia Maroc (3O391)"
     },
-    precio_vuelos: 43,
+    precio_vuelos: 42.5,
     alojamiento: {
       nombre: "Nezha Hotel",
       tipo: "hotel",
@@ -733,7 +1001,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-11"
+    consultado: "2026-12-13"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/wet-street-lined-with-trees-and-shops-after-rain-ImwipaeWZcA
   {
@@ -1678,7 +1946,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "23:40",
       aerolinea: "Ryanair (FR2067)"
     },
-    precio_vuelos: 50.5,
+    precio_vuelos: 49.5,
     alojamiento: {
       nombre: "AzuLine Hostal Dinamarca",
       tipo: "alojamiento",
@@ -1701,7 +1969,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-09"
+    consultado: "2026-12-13"
   },
 
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=RAK&dateOut=2027-01-15&tpOriginIata=MAD&tpDestinationIata=RAK&tpStartDate=2027-01-15&dateIn=2027-01-17&tpEndDate=2027-01-17&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
@@ -2960,7 +3228,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "23:40",
       aerolinea: "Ryanair (FR2067)"
     },
-    precio_vuelos: 54.5,
+    precio_vuelos: 50.5,
     alojamiento: {
       nombre: "La Bartola Guesthouse",
       tipo: "alojamiento",
@@ -2984,7 +3252,7 @@ export const escapadasSeed: Escapada[] = [
       "ibiza",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-12"
+    consultado: "2026-12-13"
   },
 
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=IBZ&dateOut=2027-01-01&tpOriginIata=MAD&tpDestinationIata=IBZ&tpStartDate=2027-01-01&dateIn=2027-01-03&tpEndDate=2027-01-03&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
