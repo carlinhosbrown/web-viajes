@@ -3,6 +3,542 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
+  {
+    slug: "santander-2026-12-25",
+    ciudad: "Santander",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "SDR",
+    foto: {
+      url: "https://images.unsplash.com/photo-1520455468264-5a9704f4e993",
+      autor: "Willian Justen de Vasconcellos",
+      pie: "Vista aérea nocturna del estadio de El Sardinero, en Santander"
+    },
+    gancho: "Un sábado entre la Magdalena y El Sardinero, con el domingo para recorrer la bahía.",
+    fecha_ida: "2026-12-25",
+    fecha_vuelta: "2026-12-27",
+    ida: {
+      origen: "Madrid",
+      destino: "Santander",
+      salida: "17:45",
+      llegada: "18:55",
+      aerolinea: "Volotea (V73205)"
+    },
+    vuelta: {
+      origen: "Santander",
+      destino: "Madrid",
+      salida: "20:15",
+      llegada: "21:25",
+      aerolinea: "Volotea (V73204)"
+    },
+    precio_vuelos: 66.5,
+    alojamiento: {
+      nombre: "Hotel Náutico Santander",
+      tipo: "hotel",
+      habitacion: "Habitación doble estándar con dos camas y baño privado",
+      precio: null,
+      precio_doble: 138.88,
+      nota: "Tarifa pública con cancelación gratuita según las condiciones que muestra el alojamiento. IVA incluido.",
+      booking_path: "es/eurocity-santander-centro"
+    },
+    plan: {
+      viernes: "Aterriza a las 18:55. Presupuesta tiempo para salir de la terminal, tomar el S4 o un taxi hacia el centro y dejar el equipaje hacia las 20:30. En Navidad, reserva la cena con antelación cerca de la calle Castilla y deja el paseo largo para el sábado.",
+      sabado: "Sal hacia la península de la Magdalena sobre las 09:45 en bus urbano o taxi. A las 11:00, haz la Visita guiada por el Parque y el Palacio de la Magdalena. Dura dos horas y acaba junto al monumento a Félix Rodríguez de la Fuente. Come en El Sardinero a partir de las 13:45 y hacia las 15:30 recorre su paseo hasta los jardines de Piquío. Desde allí puedes acercarte al exterior de los Campos de Sport de El Sardinero. Por libre, cambia el interior del palacio por un paseo por la península y el mirador de la playa de la Magdalena.",
+      domingo: "Deja el equipaje en el guardaequipaje tras salir de la habitación. A las 10:00, empieza en la plaza Porticada y baja por los Jardines de Pereda hacia las terrazas exteriores del Centro Botín. A las 12:00 recorre el paseo marítimo hasta Puertochico y come hacia las 13:30. Puedes seguir por el centro hasta las 16:30. Recoge las maletas y toma el S4 o un taxi para estar en la terminal hacia las 18:15, con margen para el vuelo de las 20:15."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Parque y el Palacio de la Magdalena",
+        precio: 18,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en el Palacio de la Magdalena. Incluye la entrada al palacio y termina junto al monumento a Félix Rodríguez de la Fuente.",
+        url: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, el domingo se puede aprovechar de 10:00 a 16:30 con el equipaje en el alojamiento.",
+      "El vuelo incluye la tarifa básica para dos adultos. El botón abre una búsqueda para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Te quedas con el paseo de El Sardinero o con las vistas desde la Magdalena?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-14"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
+  {
+    slug: "santander-2027-01-01",
+    ciudad: "Santander",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "SDR",
+    foto: {
+      url: "https://images.unsplash.com/photo-1520455468264-5a9704f4e993",
+      autor: "Willian Justen de Vasconcellos",
+      pie: "Vista aérea nocturna del estadio de El Sardinero, en Santander"
+    },
+    gancho: "Un sábado entre la Magdalena y El Sardinero, con el domingo para recorrer la bahía.",
+    fecha_ida: "2027-01-01",
+    fecha_vuelta: "2027-01-03",
+    ida: {
+      origen: "Madrid",
+      destino: "Santander",
+      salida: "17:45",
+      llegada: "18:55",
+      aerolinea: "Volotea (V73205)"
+    },
+    vuelta: {
+      origen: "Santander",
+      destino: "Madrid",
+      salida: "20:15",
+      llegada: "21:25",
+      aerolinea: "Volotea (V73204)"
+    },
+    precio_vuelos: 49.5,
+    alojamiento: {
+      nombre: "Estudios Aránzazu",
+      tipo: "alojamiento",
+      habitacion: "Estudio privado para dos con dos camas, cocina y baño",
+      precio: null,
+      precio_doble: 118.8,
+      nota: "Tarifa pública con cancelación gratuita según las condiciones que muestra el alojamiento. IVA incluido.",
+      booking_path: "es/estudios-aranzazu"
+    },
+    plan: {
+      viernes: "Aterriza a las 18:55. Presupuesta tiempo para salir de la terminal, tomar el S4 o un taxi hacia el centro y dejar el equipaje hacia las 20:45. Cena por la calle San Fernando. Al ser festivo, confirma la apertura o usa la cocina del estudio.",
+      sabado: "Sal hacia la península de la Magdalena sobre las 09:45 en bus urbano o taxi. A las 11:00, haz la Visita guiada por el Parque y el Palacio de la Magdalena. Dura dos horas y acaba junto al monumento a Félix Rodríguez de la Fuente. Come en El Sardinero a partir de las 13:45 y hacia las 15:30 recorre su paseo hasta los jardines de Piquío. Desde allí puedes acercarte al exterior de los Campos de Sport de El Sardinero. Por libre, cambia el interior del palacio por un paseo por la península y el mirador de la playa de la Magdalena.",
+      domingo: "Deja el equipaje en el guardaequipaje tras salir de la habitación. A las 10:00, empieza en la plaza Porticada y baja por los Jardines de Pereda hacia las terrazas exteriores del Centro Botín. A las 12:00 recorre el paseo marítimo hasta Puertochico y come hacia las 13:30. Puedes seguir por el centro hasta las 16:30. Recoge las maletas y toma el S4 o un taxi para estar en la terminal hacia las 18:15, con margen para el vuelo de las 20:15."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Parque y el Palacio de la Magdalena",
+        precio: 18,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en el Palacio de la Magdalena. Incluye la entrada al palacio y termina junto al monumento a Félix Rodríguez de la Fuente.",
+        url: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, el domingo se puede aprovechar de 10:00 a 16:30 con el equipaje en el alojamiento.",
+      "El vuelo incluye la tarifa básica para dos adultos. El botón abre una búsqueda para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Te quedas con el paseo de El Sardinero o con las vistas desde la Magdalena?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-14"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
+  {
+    slug: "santander-2027-01-08",
+    ciudad: "Santander",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "SDR",
+    foto: {
+      url: "https://images.unsplash.com/photo-1520455468264-5a9704f4e993",
+      autor: "Willian Justen de Vasconcellos",
+      pie: "Vista aérea nocturna del estadio de El Sardinero, en Santander"
+    },
+    gancho: "Un sábado entre la Magdalena y El Sardinero, con el domingo para recorrer la bahía.",
+    fecha_ida: "2027-01-08",
+    fecha_vuelta: "2027-01-10",
+    ida: {
+      origen: "Madrid",
+      destino: "Santander",
+      salida: "17:45",
+      llegada: "18:55",
+      aerolinea: "Volotea (V73205)"
+    },
+    vuelta: {
+      origen: "Santander",
+      destino: "Madrid",
+      salida: "19:05",
+      llegada: "20:15",
+      aerolinea: "Volotea (V73204)"
+    },
+    precio_vuelos: 72.5,
+    alojamiento: {
+      nombre: "Hospedaje Magallanes",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 100,
+      nota: "Tarifa pública con cancelación gratuita según las condiciones que muestra el alojamiento. IVA incluido.",
+      booking_path: "es/hospedaje-magallanes"
+    },
+    plan: {
+      viernes: "Aterriza a las 18:55. Presupuesta tiempo para salir de la terminal, tomar el S4 o un taxi hacia el centro y dejar el equipaje hacia las 20:30. Sal a cenar por la calle Burgos o la zona de la plaza de Cañadío, según dónde te alojes.",
+      sabado: "Sal hacia la península de la Magdalena sobre las 09:45 en bus urbano o taxi. A las 11:00, haz la Visita guiada por el Parque y el Palacio de la Magdalena. Dura dos horas y acaba junto al monumento a Félix Rodríguez de la Fuente. Come en El Sardinero a partir de las 13:45 y hacia las 15:30 recorre su paseo hasta los jardines de Piquío. Desde allí puedes acercarte al exterior de los Campos de Sport de El Sardinero. Por libre, cambia el interior del palacio por un paseo por la península y el mirador de la playa de la Magdalena.",
+      domingo: "Deja el equipaje en el guardaequipaje tras salir de la habitación. A las 10:00, empieza en la plaza Porticada y baja por los Jardines de Pereda hacia las terrazas exteriores del Centro Botín. A las 12:00 recorre el paseo marítimo hasta Puertochico y come hacia las 13:30. Puedes seguir por el centro hasta las 15:30. Recoge las maletas y toma el S4 o un taxi para estar en la terminal hacia las 17:00, con margen para el vuelo de las 19:05."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Parque y el Palacio de la Magdalena",
+        precio: 18,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en el Palacio de la Magdalena. Incluye la entrada al palacio y termina junto al monumento a Félix Rodríguez de la Fuente.",
+        url: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, el domingo se puede aprovechar de 10:00 a 15:30 con el equipaje en el alojamiento.",
+      "El vuelo incluye la tarifa básica para dos adultos. El botón abre una búsqueda para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Te quedas con el paseo de El Sardinero o con las vistas desde la Magdalena?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-14"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
+  {
+    slug: "santander-2027-01-15",
+    ciudad: "Santander",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "SDR",
+    foto: {
+      url: "https://images.unsplash.com/photo-1520455468264-5a9704f4e993",
+      autor: "Willian Justen de Vasconcellos",
+      pie: "Vista aérea nocturna del estadio de El Sardinero, en Santander"
+    },
+    gancho: "Un sábado entre la Magdalena y El Sardinero, con el domingo para recorrer la bahía.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Santander",
+      salida: "17:45",
+      llegada: "18:55",
+      aerolinea: "Volotea (V73205)"
+    },
+    vuelta: {
+      origen: "Santander",
+      destino: "Madrid",
+      salida: "19:05",
+      llegada: "20:15",
+      aerolinea: "Volotea (V73204)"
+    },
+    precio_vuelos: 46,
+    alojamiento: {
+      nombre: "Hotel Picos De Europa",
+      tipo: "hotel",
+      habitacion: "Habitación doble superior con baño privado",
+      precio: null,
+      precio_doble: 150,
+      nota: "Tarifa pública con cancelación gratuita según las condiciones que muestra el alojamiento. IVA incluido.",
+      booking_path: "es/picos-de-europa-santander"
+    },
+    plan: {
+      viernes: "Aterriza a las 18:55. Presupuesta tiempo para salir de la terminal, tomar el S4 o un taxi hacia el centro y dejar el equipaje hacia las 20:30. Sal a cenar por la calle Burgos o la zona de la plaza de Cañadío, según dónde te alojes.",
+      sabado: "Sal hacia la península de la Magdalena sobre las 09:45 en bus urbano o taxi. A las 11:00, haz la Visita guiada por el Parque y el Palacio de la Magdalena. Dura dos horas y acaba junto al monumento a Félix Rodríguez de la Fuente. Come en El Sardinero a partir de las 13:45 y hacia las 15:30 recorre su paseo hasta los jardines de Piquío. Desde allí puedes acercarte al exterior de los Campos de Sport de El Sardinero. Por libre, cambia el interior del palacio por un paseo por la península y el mirador de la playa de la Magdalena.",
+      domingo: "Deja el equipaje en el guardaequipaje tras salir de la habitación. A las 10:00, empieza en la plaza Porticada y baja por los Jardines de Pereda hacia las terrazas exteriores del Centro Botín. A las 12:00 recorre el paseo marítimo hasta Puertochico y come hacia las 13:30. Puedes seguir por el centro hasta las 15:30. Recoge las maletas y toma el S4 o un taxi para estar en la terminal hacia las 17:00, con margen para el vuelo de las 19:05."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Parque y el Palacio de la Magdalena",
+        precio: 18,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en el Palacio de la Magdalena. Incluye la entrada al palacio y termina junto al monumento a Félix Rodríguez de la Fuente.",
+        url: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, el domingo se puede aprovechar de 10:00 a 15:30 con el equipaje en el alojamiento.",
+      "El vuelo incluye la tarifa básica para dos adultos. El botón abre una búsqueda para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Te quedas con el paseo de El Sardinero o con las vistas desde la Magdalena?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-14"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
+  {
+    slug: "santander-2027-01-22",
+    ciudad: "Santander",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "SDR",
+    foto: {
+      url: "https://images.unsplash.com/photo-1520455468264-5a9704f4e993",
+      autor: "Willian Justen de Vasconcellos",
+      pie: "Vista aérea nocturna del estadio de El Sardinero, en Santander"
+    },
+    gancho: "Un sábado entre la Magdalena y El Sardinero, con el domingo para recorrer la bahía.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Santander",
+      salida: "17:45",
+      llegada: "18:55",
+      aerolinea: "Volotea (V73205)"
+    },
+    vuelta: {
+      origen: "Santander",
+      destino: "Madrid",
+      salida: "19:05",
+      llegada: "20:15",
+      aerolinea: "Volotea (V73204)"
+    },
+    precio_vuelos: 49.5,
+    alojamiento: {
+      nombre: "Hotel Picos De Europa",
+      tipo: "hotel",
+      habitacion: "Habitación doble superior con baño privado",
+      precio: null,
+      precio_doble: 150,
+      nota: "Tarifa pública con cancelación gratuita según las condiciones que muestra el alojamiento. IVA incluido.",
+      booking_path: "es/picos-de-europa-santander"
+    },
+    plan: {
+      viernes: "Aterriza a las 18:55. Presupuesta tiempo para salir de la terminal, tomar el S4 o un taxi hacia el centro y dejar el equipaje hacia las 20:30. Sal a cenar por la calle Burgos o la zona de la plaza de Cañadío, según dónde te alojes.",
+      sabado: "Sal hacia la península de la Magdalena sobre las 09:45 en bus urbano o taxi. A las 11:00, haz la Visita guiada por el Parque y el Palacio de la Magdalena. Dura dos horas y acaba junto al monumento a Félix Rodríguez de la Fuente. Come en El Sardinero a partir de las 13:45 y hacia las 15:30 recorre su paseo hasta los jardines de Piquío. Desde allí puedes acercarte al exterior de los Campos de Sport de El Sardinero. Por libre, cambia el interior del palacio por un paseo por la península y el mirador de la playa de la Magdalena.",
+      domingo: "Deja el equipaje en el guardaequipaje tras salir de la habitación. A las 10:00, empieza en la plaza Porticada y baja por los Jardines de Pereda hacia las terrazas exteriores del Centro Botín. A las 12:00 recorre el paseo marítimo hasta Puertochico y come hacia las 13:30. Puedes seguir por el centro hasta las 15:30. Recoge las maletas y toma el S4 o un taxi para estar en la terminal hacia las 17:00, con margen para el vuelo de las 19:05."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Parque y el Palacio de la Magdalena",
+        precio: 18,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en el Palacio de la Magdalena. Incluye la entrada al palacio y termina junto al monumento a Félix Rodríguez de la Fuente.",
+        url: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, el domingo se puede aprovechar de 10:00 a 15:30 con el equipaje en el alojamiento.",
+      "El vuelo incluye la tarifa básica para dos adultos. El botón abre una búsqueda para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Te quedas con el paseo de El Sardinero o con las vistas desde la Magdalena?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-14"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
+  {
+    slug: "santander-2027-01-29",
+    ciudad: "Santander",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "SDR",
+    foto: {
+      url: "https://images.unsplash.com/photo-1520455468264-5a9704f4e993",
+      autor: "Willian Justen de Vasconcellos",
+      pie: "Vista aérea nocturna del estadio de El Sardinero, en Santander"
+    },
+    gancho: "Un sábado entre la Magdalena y El Sardinero, con el domingo para recorrer la bahía.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Santander",
+      salida: "17:45",
+      llegada: "18:55",
+      aerolinea: "Volotea (V73205)"
+    },
+    vuelta: {
+      origen: "Santander",
+      destino: "Madrid",
+      salida: "19:05",
+      llegada: "20:15",
+      aerolinea: "Volotea (V73204)"
+    },
+    precio_vuelos: 49.5,
+    alojamiento: {
+      nombre: "Hotel Picos De Europa",
+      tipo: "hotel",
+      habitacion: "Habitación doble superior con baño privado",
+      precio: null,
+      precio_doble: 150,
+      nota: "Tarifa pública con cancelación gratuita según las condiciones que muestra el alojamiento. IVA incluido.",
+      booking_path: "es/picos-de-europa-santander"
+    },
+    plan: {
+      viernes: "Aterriza a las 18:55. Presupuesta tiempo para salir de la terminal, tomar el S4 o un taxi hacia el centro y dejar el equipaje hacia las 20:30. Sal a cenar por la calle Burgos o la zona de la plaza de Cañadío, según dónde te alojes.",
+      sabado: "Sal hacia la península de la Magdalena sobre las 09:45 en bus urbano o taxi. A las 11:00, haz la Visita guiada por el Parque y el Palacio de la Magdalena. Dura dos horas y acaba junto al monumento a Félix Rodríguez de la Fuente. Come en El Sardinero a partir de las 13:45 y hacia las 15:30 recorre su paseo hasta los jardines de Piquío. Desde allí puedes acercarte al exterior de los Campos de Sport de El Sardinero. Por libre, cambia el interior del palacio por un paseo por la península y el mirador de la playa de la Magdalena.",
+      domingo: "Deja el equipaje en el guardaequipaje tras salir de la habitación. A las 10:00, empieza en la plaza Porticada y baja por los Jardines de Pereda hacia las terrazas exteriores del Centro Botín. A las 12:00 recorre el paseo marítimo hasta Puertochico y come hacia las 13:30. Puedes seguir por el centro hasta las 15:30. Recoge las maletas y toma el S4 o un taxi para estar en la terminal hacia las 17:00, con margen para el vuelo de las 19:05."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Parque y el Palacio de la Magdalena",
+        precio: 18,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en el Palacio de la Magdalena. Incluye la entrada al palacio y termina junto al monumento a Félix Rodríguez de la Fuente.",
+        url: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, el domingo se puede aprovechar de 10:00 a 15:30 con el equipaje en el alojamiento.",
+      "El vuelo incluye la tarifa básica para dos adultos. El botón abre una búsqueda para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Te quedas con el paseo de El Sardinero o con las vistas desde la Magdalena?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-14"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
+  {
+    slug: "santander-2027-02-05",
+    ciudad: "Santander",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "SDR",
+    foto: {
+      url: "https://images.unsplash.com/photo-1520455468264-5a9704f4e993",
+      autor: "Willian Justen de Vasconcellos",
+      pie: "Vista aérea nocturna del estadio de El Sardinero, en Santander"
+    },
+    gancho: "Un sábado entre la Magdalena y El Sardinero, con el domingo para recorrer la bahía.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Santander",
+      salida: "17:45",
+      llegada: "18:55",
+      aerolinea: "Volotea (V73205)"
+    },
+    vuelta: {
+      origen: "Santander",
+      destino: "Madrid",
+      salida: "20:15",
+      llegada: "21:25",
+      aerolinea: "Volotea (V73204)"
+    },
+    precio_vuelos: 46,
+    alojamiento: {
+      nombre: "Hotel San Glorio",
+      tipo: "hotel",
+      habitacion: "Habitación para dos con dos camas y baño privado",
+      precio: null,
+      precio_doble: 115,
+      nota: "Tarifa pública con cancelación gratuita según las condiciones que muestra el alojamiento. IVA incluido.",
+      booking_path: "es/san-glorio"
+    },
+    plan: {
+      viernes: "Aterriza a las 18:55. Presupuesta tiempo para salir de la terminal, tomar el S4 o un taxi hacia el centro y dejar el equipaje hacia las 20:30. Sal a cenar por la calle Burgos o la zona de la plaza de Cañadío, según dónde te alojes.",
+      sabado: "Sal hacia la península de la Magdalena sobre las 09:45 en bus urbano o taxi. A las 11:00, haz la Visita guiada por el Parque y el Palacio de la Magdalena. Dura dos horas y acaba junto al monumento a Félix Rodríguez de la Fuente. Come en El Sardinero a partir de las 13:45 y hacia las 15:30 recorre su paseo hasta los jardines de Piquío. Desde allí puedes acercarte al exterior de los Campos de Sport de El Sardinero. Por libre, cambia el interior del palacio por un paseo por la península y el mirador de la playa de la Magdalena.",
+      domingo: "Deja el equipaje en el guardaequipaje tras salir de la habitación. A las 10:00, empieza en la plaza Porticada y baja por los Jardines de Pereda hacia las terrazas exteriores del Centro Botín. A las 12:00 recorre el paseo marítimo hasta Puertochico y come hacia las 13:30. Puedes seguir por el centro hasta las 16:30. Recoge las maletas y toma el S4 o un taxi para estar en la terminal hacia las 18:15, con margen para el vuelo de las 20:15."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Parque y el Palacio de la Magdalena",
+        precio: 18,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en el Palacio de la Magdalena. Incluye la entrada al palacio y termina junto al monumento a Félix Rodríguez de la Fuente.",
+        url: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Además del sábado, el domingo se puede aprovechar de 10:00 a 16:30 con el equipaje en el alojamiento.",
+      "El vuelo incluye la tarifa básica para dos adultos. El botón abre una búsqueda para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Te quedas con el paseo de El Sardinero o con las vistas desde la Magdalena?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-14"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-beach-with-buildings-in-the-background-V5u38qfHZ7I
+  {
+    slug: "a-coruna-2027-01-29",
+    ciudad: "A Coruña",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "LCG",
+    foto: {
+      url: "https://images.unsplash.com/photo-1679429652348-2c8207bb8226",
+      autor: "Vladan Raznatovic",
+      pie: "La playa urbana y la fachada marítima de A Coruña"
+    },
+    gancho: "Una tarde junto al mar y un sábado entre la Ciudad Vieja y la Torre de Hércules.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "A Coruña",
+      salida: "07:20",
+      llegada: "08:40",
+      aerolinea: "Iberia (IB453)"
+    },
+    vuelta: {
+      origen: "A Coruña",
+      destino: "Madrid",
+      salida: "09:20",
+      llegada: "10:40",
+      aerolinea: "Iberia (IB454)"
+    },
+    precio_vuelos: 60.5,
+    alojamiento: {
+      nombre: "Exe Coruña",
+      tipo: "hotel",
+      habitacion: "Habitación doble o con dos camas y baño privado",
+      precio: null,
+      precio_doble: 153.8,
+      nota: "Tarifa pública con cancelación gratuita según el alojamiento. IVA y tasa turística incluidos.",
+      booking_path: "es/exe-coruna"
+    },
+    plan: {
+      viernes: "Aterriza a las 08:40 y toma la línea A4 o un taxi hacia la ciudad. Desayuna en Cuatro Caminos y deja el equipaje en el hotel o haz el registro desde las 15:00. Sobre las 15:45 sal hacia la playa de Riazor. Continúa por el paseo de Orzán y la plaza de Pontevedra, y cena temprano por la calle de la Estrella.",
+      sabado: "A las 10:30, únete a la Visita guiada por La Coruña en grupo reducido, que empieza en el número 7A de la Avenida de la Marina. Tras unas dos horas, el recorrido acaba en el centro, junto al Cantón Grande. Come a las 13:30 en la zona de María Pita. A las 15:00 toma un bus o taxi al Parque Escultórico de la Torre de Hércules y recorre los senderos exteriores. Si prefieres ir por libre, enlaza a pie la plaza de Azcárraga, María Pita y las galerías de la Marina antes de comer.",
+      domingo: "Deja preparado el equipaje la noche anterior. Sal del hotel hacia las 06:35 en taxi reservado para llegar con margen al vuelo de las 09:20."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por La Coruña en grupo reducido",
+        precio: 25.95,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Encuentro en Avenida de la Marina, 7A. El recorrido a pie acaba en el centro, en el entorno del Cantón Grande.",
+        url: "https://www.civitatis.com/es/la-coruna/visita-guiada-la-coruna/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Tras el registro y con el equipaje resuelto, el viernes se puede aprovechar de 15:45 a 20:30 en la zona de Riazor, Orzán y la plaza de Pontevedra.",
+      "El vuelo incluye la tarifa básica para dos adultos. El botón abre una búsqueda para las mismas fechas y aeropuertos."
+    ],
+    pregunta: "¿Empezarías por Riazor o por las galerías de la Marina?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-14"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/a-group-of-people-walking-down-a-street-next-to-tall-buildings-6GDAAu2OhhA
   {
     slug: "gdansk-2027-01-15",
@@ -32,7 +568,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "19:40",
       aerolinea: "Ryanair (FR7070)"
     },
-    precio_vuelos: 74.65,
+    precio_vuelos: 72.65,
     alojamiento: {
       nombre: "Dom Schumannów",
       tipo: "alojamiento",
@@ -68,7 +604,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-13"
+    consultado: "2026-12-14"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/silhouettes-of-two-people-on-a-sunlit-curved-wall-BgcXi2RwjDA
   {
@@ -700,7 +1236,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "17:35",
       aerolinea: "Ryanair (FR5120)"
     },
-    precio_vuelos: 63.18,
+    precio_vuelos: 60.72,
     alojamiento: {
       nombre: "Bergamo & Dintorni",
       tipo: "alojamiento",
@@ -735,7 +1271,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-13"
+    consultado: "2026-12-14"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/people-walking-on-sidewalk-near-brown-brick-building-during-daytime-U02DeTc2Kg4
   {
