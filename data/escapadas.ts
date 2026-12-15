@@ -3,6 +3,396 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/guggenheim-museum-bilbao-and-la-salve-bridge-kdkqA1313Es
+  {
+    slug: "bilbao-2027-01-08",
+    ciudad: "Bilbao",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "BIO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1793964323757-644550c56db6",
+      autor: "Ludovic Delot",
+      pie: "El Museo Guggenheim Bilbao junto al puente de La Salve"
+    },
+    gancho: "El Casco Viejo y el Guggenheim en un fin de semana a orillas de la ría.",
+    fecha_ida: "2027-01-08",
+    fecha_vuelta: "2027-01-10",
+    ida: {
+      origen: "Madrid",
+      destino: "Bilbao",
+      salida: "07:25",
+      llegada: "08:30",
+      aerolinea: "Iberia (IB429)"
+    },
+    vuelta: {
+      origen: "Bilbao",
+      destino: "Madrid",
+      salida: "17:35",
+      llegada: "18:45",
+      aerolinea: "Iberia (IB436)"
+    },
+    precio_vuelos: 60,
+    alojamiento: {
+      nombre: "Ibis Bilbao Centro",
+      tipo: "hotel",
+      habitacion: "Habitación doble estándar con baño privado",
+      precio: null,
+      precio_doble: 124.1,
+      nota: "Tarifa pública no reembolsable. IVA incluido.",
+      booking_path: "es/ibis-bilbao-centro"
+    },
+    plan: {
+      viernes: "Aterriza a las 08:30 y toma el A3247 hacia Bilbao. Hay guardaequipaje en el hotel y el registro empieza a las 14:00. Tras dejar las maletas, entra en el Casco Viejo por el Arenal, pasa por la plaza Nueva y come por el entorno del Mercado de la Ribera. Haz el registro y reserva desde las 15:00 hasta las 20:00 para moverte sin equipaje entre el paseo de Uribitarte, Zubizuri y el Ensanche.",
+      sabado: "A las 10:00, haz la Visita guiada por el Museo Guggenheim Bilbao. Tras el recorrido, que dura entre hora y media y dos horas, sal al paseo de Abandoibarra. Come por la zona de la plaza de Euskadi hacia las 13:15 y a partir de las 15:00 cruza el puente de La Salve y recorre el Campo Volantín. Por libre, sustituye el museo por un paseo de Abandoibarra a la pasarela Pedro Arrupe y la ribera de Deusto.",
+      domingo: "Tras dejar la habitación, desayuna cerca de la plaza Moyúa y pasea por el parque de Doña Casilda. Recoge las maletas y toma el bus A3247 o un taxi hacia las 14:30 para llegar con margen al vuelo de las 17:35."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Museo Guggenheim Bilbao",
+        precio: 49,
+        duracion: "1 h 30 min a 2 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro junto a la oficina de turismo de Bilbao, al lado de Puppy. Confirma la indicación del billete. La visita termina en el museo.",
+        url: "https://www.civitatis.com/es/bilbao/tour-museo-guggenheim/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes deja un bloque de 15:00 a 20:00 en el centro, con el equipaje ya resuelto tras el registro.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué rincón de Bilbao visitarías primero?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-15"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/milan-cathedral-and-piazza-del-duomo-with-people-v_nRFtoUWdk
+  {
+    slug: "milan-2027-01-22",
+    ciudad: "Milán",
+    emoji: "🇮🇹",
+    pais: "Italia",
+    iata: "MXP",
+    foto: {
+      url: "https://images.unsplash.com/photo-1766475341256-689f4f6ef4cf",
+      autor: "Paulo De Jesus",
+      pie: "La catedral de Milán y la Piazza del Duomo"
+    },
+    gancho: "Dos noches para ver el Duomo, la Scala y el barrio de Brera.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Milán",
+      salida: "09:55",
+      llegada: "12:10",
+      aerolinea: "Wizz Air Malta (W46312)"
+    },
+    vuelta: {
+      origen: "Milán",
+      destino: "Madrid",
+      salida: "06:30",
+      llegada: "09:10",
+      aerolinea: "Wizz Air Malta (W46311)"
+    },
+    precio_vuelos: 50,
+    alojamiento: {
+      nombre: "Hotel Giacosa",
+      tipo: "hotel",
+      habitacion: "Habitación doble Deluxe con baño privado",
+      precio: null,
+      precio_doble: 184.28,
+      nota: "Tarifa pública flexible. IVA y tasa turística incluidos.",
+      booking_path: "it/giacosa"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 12:10, cuenta con tiempo para salir de Malpensa y tomar el Malpensa Express a Milano Centrale. Desde allí, ve al hotel en transporte urbano o taxi. Deja el equipaje tras hacer el registro desde las 14:00. A partir de las 16:00 date una vuelta por Porta Venezia y los Giardini Indro Montanelli. Continúa por Corso Venezia hacia San Babila y cena por la zona.",
+      sabado: "A las 10:00, recorre la Piazza del Duomo y la Galleria Vittorio Emanuele II. A las 11:30, haz la Visita guiada por el Teatro alla Scala. Termina en la entrada principal del teatro, desde donde podéis ir a comer a Brera hacia las 13:15. A las 15:30, acércate a la Piazza Castello. Por libre, enlaza la Galleria con Piazza della Scala y la Via Brera a pie.",
+      domingo: "Deja lista la maleta el sábado y organiza la salida con la recepción de 24 horas. Reserva un taxi para salir sobre las 03:15 y llegar a Malpensa hacia las 04:15. El vuelo despega a las 06:30."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Teatro alla Scala",
+        precio: 47,
+        duracion: "1 hora",
+        dia: "sabado",
+        horario: "11:30",
+        detalle: "Encuentro en el Teatro alla Scala. La visita termina en la entrada principal. Sigue las instrucciones del billete para el punto exacto.",
+        url: "https://www.civitatis.com/es/milan/visita-guiada-teatro-alla-scala/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes es aprovechable aproximadamente de 16:00 a 21:00, tras el tren desde Malpensa y el registro en el hotel.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué rincón de Milán visitarías primero?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-15"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-and-a-harbor-Ts4LdVLNrrQ
+  {
+    slug: "oporto-2027-01-22",
+    ciudad: "Oporto",
+    emoji: "🇵🇹",
+    pais: "Portugal",
+    iata: "OPO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1709314711411-d547682cc93f",
+      autor: "Dmitry Romanoff",
+      pie: "Oporto y el río Duero vistos desde lo alto"
+    },
+    gancho: "La Ribeira, el Duero y Gaia con un viernes que empieza en el centro.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Oporto",
+      salida: "09:05",
+      llegada: "09:25",
+      aerolinea: "Ryanair (FR5482)"
+    },
+    vuelta: {
+      origen: "Oporto",
+      destino: "Madrid",
+      salida: "12:20",
+      llegada: "14:35",
+      aerolinea: "Ryanair (FR573)"
+    },
+    precio_vuelos: 75,
+    alojamiento: {
+      nombre: "Blue Hotel Oporto",
+      tipo: "alojamiento",
+      habitacion: "Apartamento superior privado de un dormitorio con cocina y baño",
+      precio: null,
+      precio_doble: 160.5,
+      nota: "Tarifa pública flexible. IVA y tasa municipal incluidos.",
+      booking_path: "pt/blue-oporto-porto"
+    },
+    plan: {
+      viernes: "El vuelo llega a las 09:25. Toma la línea E del metro hasta Trindade. Come por la zona de Bolhão, haz el registro a partir de las 15:00 y sal sin maletas hacia las 16:00. Recorre Aliados y la estación de São Bento, baja por Rua das Flores y cena cerca de la Ribeira.",
+      sabado: "A las 10:00, recorre el muelle de la Ribeira. A las 11:30, haz el Crucero de los seis puentes, que dura 50 minutos y vuelve al mismo muelle. Cruza después el nivel inferior del puente de Don Luis I para comer en Gaia y sube a media tarde al Jardim do Morro. Por libre, sustituye el crucero por el paseo de la Ribeira hasta Miragaia.",
+      domingo: "Desayuna cerca del alojamiento y deja la habitación sobre las 08:45. Sal con el equipaje hacia Trindade para tomar la línea E con margen, o reserva un taxi. Procura estar en el aeropuerto hacia las 10:00 para el vuelo de las 12:20."
+    },
+    actividades: [
+      {
+        nombre: "Crucero de los seis puentes",
+        precio: 20,
+        duracion: "50 minutos",
+        dia: "sabado",
+        horario: "11:30",
+        detalle: "Salida y regreso en el muelle de Ribeira. Confirma la ubicación exacta indicada en el billete.",
+        url: "https://www.civitatis.com/es/oporto/crucero-seis-puentes/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes deja de 16:00 a 21:00 para Aliados, São Bento y la Ribeira con las maletas en el alojamiento.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué rincón de Oporto visitarías primero?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-15"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-large-crowd-of-people-in-a-city-square-HcW3qvCaYBc
+  {
+    slug: "marrakech-2027-01-22",
+    ciudad: "Marrakech",
+    emoji: "🇲🇦",
+    pais: "Marruecos",
+    iata: "RAK",
+    foto: {
+      url: "https://images.unsplash.com/photo-1664346288114-ee72907d2c52",
+      autor: "Polina Kocheva",
+      pie: "La plaza Jemaa el-Fna, en la medina de Marrakech"
+    },
+    gancho: "Dos noches junto a Jemaa el-Fna y un sábado para recorrer la medina.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Marrakech",
+      salida: "13:10",
+      llegada: "14:15",
+      aerolinea: "Ryanair (FR9430)"
+    },
+    vuelta: {
+      origen: "Marrakech",
+      destino: "Madrid",
+      salida: "05:55",
+      llegada: "09:00",
+      aerolinea: "Ryanair (FR6722)"
+    },
+    precio_vuelos: 73.22,
+    alojamiento: {
+      nombre: "Hotel Atlas",
+      tipo: "hotel",
+      habitacion: "Habitación triple Deluxe de uso exclusivo para dos con baño privado",
+      precio: null,
+      precio_doble: 138.96,
+      nota: "Tarifa pública no reembolsable. IVA incluido.",
+      booking_path: "ma/hotel-atlas"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:15. Cuenta con el control de entrada, toma un taxi oficial hasta un acceso de la medina y sigue a pie hasta el hotel. Con las maletas resueltas hacia las 16:45, cruza Jemaa el-Fna, pasa por el exterior de la Kutubía y vuelve a la plaza para cenar.",
+      sabado: "A las 09:30, ve al barrio de la Mellah y a la Place des Ferblantiers. Come hacia las 13:00 en la medina. A las 16:00, ve al Hammam Click Riad & Spa para la sesión de baño y exfoliación con jabón negro. Al terminar, vuelve a pie al entorno de Jemaa el-Fna para cenar. Por libre, cambia el hammam por el recorrido entre el zoco de los tintoreros y la plaza Rahba Kedima.",
+      domingo: "Avisa al hotel el sábado y deja resueltas las llaves antes de acostarte. Reserva un taxi desde un acceso de la medina y sal sobre las 02:40 para llegar con margen al vuelo de las 05:55."
+    },
+    actividades: [
+      {
+        nombre: "Baño en el hammam Click Riad & Spa",
+        precio: 27,
+        duracion: "45 minutos",
+        dia: "sabado",
+        horario: "16:00",
+        detalle: "Modalidad de hammam y exfoliación con jabón negro. Encuentro y fin en el spa. Llega 15 minutos antes.",
+        url: "https://www.civitatis.com/es/marrakech/bano-masaje-hammam-spa/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes se puede aprovechar de 16:45 a 22:00, tras el control de entrada, el taxi, el tramo a pie y el registro.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué rincón de Marrakech visitarías primero?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-15"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-bridge-over-water-_ULuk-L-QFQ
+  {
+    slug: "toulouse-2027-01-15",
+    ciudad: "Toulouse",
+    emoji: "🇫🇷",
+    pais: "Francia",
+    iata: "TLS",
+    foto: {
+      url: "https://images.unsplash.com/photo-1664471569135-282562f1a1f4",
+      autor: "Ollie Tulett",
+      pie: "Un puente sobre el río Garona en Toulouse"
+    },
+    gancho: "El Capitolio, los mercados y las dos orillas del Garona.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Toulouse",
+      salida: "17:10",
+      llegada: "18:30",
+      aerolinea: "Volotea (V72371)"
+    },
+    vuelta: {
+      origen: "Toulouse",
+      destino: "Madrid",
+      salida: "15:15",
+      llegada: "16:45",
+      aerolinea: "Volotea (V72370)"
+    },
+    precio_vuelos: 67,
+    alojamiento: {
+      nombre: "Appart'hôtel Odalys City - Toulouse Centre Compans Caffarelli",
+      tipo: "alojamiento",
+      habitacion: "Estudio estándar privado con cocina y baño",
+      precio: null,
+      precio_doble: 97.78,
+      nota: "Promoción pública no reembolsable. IVA y tasa municipal incluidos.",
+      booking_path: "fr/odalys-city-centre-compans-caffarelli"
+    },
+    plan: {
+      viernes: "Aterriza a las 18:30 y deja margen para la recogida de equipaje. Toma un taxi o la lanzadera hacia la ciudad. Después del registro, cena en el entorno de la plaza Arnaud-Bernard.",
+      sabado: "A las 09:45, ve a la plaza del Capitolio y continúa a la basílica de Saint-Sernin. Come hacia las 13:00 por Carmes. Hacia las 15:00, cruza el Pont Neuf para recorrer la Prairie des Filtres y ver desde la orilla el perfil de La Grave.",
+      domingo: "El domingo, deja las maletas en recepción antes de las 07:15. Desayuna desde las 07:30 en el mercado Victor Hugo, pasa por la plaza del Capitolio hacia las 09:00 y baja a los muelles de la Daurade hacia las 10:30. Regresa por la ribera al alojamiento y termina el paseo a las 12:05. Recoge el equipaje y sal en taxi reservado sobre las 12:20, con margen para el vuelo de las 15:15."
+    },
+    notas: [
+      "El domingo deja un bloque de 07:30 a 12:05, empezando en el mercado Victor Hugo con el equipaje ya guardado.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué rincón de Toulouse visitarías primero?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-15"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-bridge-over-water-_ULuk-L-QFQ
+  {
+    slug: "toulouse-2027-01-22",
+    ciudad: "Toulouse",
+    emoji: "🇫🇷",
+    pais: "Francia",
+    iata: "TLS",
+    foto: {
+      url: "https://images.unsplash.com/photo-1664471569135-282562f1a1f4",
+      autor: "Ollie Tulett",
+      pie: "Un puente sobre el río Garona en Toulouse"
+    },
+    gancho: "El Capitolio, los mercados y las dos orillas del Garona.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Toulouse",
+      salida: "17:10",
+      llegada: "18:30",
+      aerolinea: "Volotea (V72371)"
+    },
+    vuelta: {
+      origen: "Toulouse",
+      destino: "Madrid",
+      salida: "15:15",
+      llegada: "16:45",
+      aerolinea: "Volotea (V72370)"
+    },
+    precio_vuelos: 63,
+    alojamiento: {
+      nombre: "Aparthotel Adagio Original Toulouse Centre La Grave",
+      tipo: "alojamiento",
+      habitacion: "Estudio privado para dos con cocina y baño",
+      precio: null,
+      precio_doble: 183.26,
+      nota: "Tarifa pública no reembolsable. IVA y tasa municipal incluidos.",
+      booking_path: "fr/aparthotel-adagio-original-toulouse-centre-la-grave"
+    },
+    plan: {
+      viernes: "Aterriza a las 18:30 y deja margen para la recogida de equipaje. Toma un taxi o la lanzadera hacia la ciudad. Después del registro, cena en la plaza Olivier, en Saint-Cyprien.",
+      sabado: "A las 10:30, haz el Free tour por Toulouse desde la plaza del Capitolio. Tras el recorrido, que termina en el centro histórico, come por Carmes hacia las 14:00. A las 15:30 cruza el Pont Neuf hacia Saint-Cyprien y acércate a la Prairie des Filtres. Por libre, enlaza a pie el Capitolio, Saint-Sernin y la plaza de Saint-Étienne antes de comer.",
+      domingo: "El domingo, deja las maletas en recepción antes de las 07:15. Desayuna desde las 07:30 en el mercado Victor Hugo. A las 09:00 recorre la plaza Wilson y a las 10:15 vuelve junto al río por los muelles de la Daurade y el Pont Neuf. Cruza a Saint-Cyprien para acabar el paseo a las 12:05, recoge las maletas y sal en taxi reservado sobre las 12:20 para el vuelo de las 15:15."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Toulouse",
+        precio: 0,
+        duracion: "2 h 30 min a 3 horas",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Encuentro en la plaza del Capitolio y fin en el centro histórico. La propina es voluntaria.",
+        url: "https://www.civitatis.com/es/toulouse/free-tour-toulouse/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El domingo deja un bloque de 07:30 a 12:05, empezando en el mercado Victor Hugo con el equipaje ya guardado.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué rincón de Toulouse visitarías primero?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-15"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
   {
     slug: "santander-2026-12-25",
@@ -300,7 +690,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "20:15",
       aerolinea: "Volotea (V73204)"
     },
-    precio_vuelos: 49.5,
+    precio_vuelos: 47,
     alojamiento: {
       nombre: "Hotel Picos De Europa",
       tipo: "hotel",
@@ -336,7 +726,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-14"
+    consultado: "2026-12-15"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
   {
@@ -367,7 +757,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "20:15",
       aerolinea: "Volotea (V73204)"
     },
-    precio_vuelos: 49.5,
+    precio_vuelos: 45,
     alojamiento: {
       nombre: "Hotel Picos De Europa",
       tipo: "hotel",
@@ -403,7 +793,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-14"
+    consultado: "2026-12-15"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
   {
@@ -568,13 +958,13 @@ export const escapadasSeed: Escapada[] = [
       llegada: "19:40",
       aerolinea: "Ryanair (FR7070)"
     },
-    precio_vuelos: 72.65,
+    precio_vuelos: 70.16,
     alojamiento: {
       nombre: "Dom Schumannów",
       tipo: "alojamiento",
       habitacion: "Habitación con dos camas y baño privado",
       precio: null,
-      precio_doble: 120.93,
+      precio_doble: 121.02,
       nota: "Tarifa no reembolsable. La tasa municipal se cobra en eslotis y está incluida en el importe consultado en euros. Avisa de la hora de llegada.",
       booking_path: "pl/dom-schumannow"
     },
@@ -604,7 +994,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-14"
+    consultado: "2026-12-15"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/silhouettes-of-two-people-on-a-sunlit-curved-wall-BgcXi2RwjDA
   {
@@ -836,7 +1226,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "21:30",
       aerolinea: "Ryanair (FR5494)"
     },
-    precio_vuelos: 55,
+    precio_vuelos: 54.16,
     alojamiento: {
       nombre: "Bergamo & Dintorni",
       tipo: "alojamiento",
@@ -865,14 +1255,14 @@ export const escapadasSeed: Escapada[] = [
     ],
     notas: [
       "Además del sábado, se puede aprovechar domingo aproximadamente de 10:15–16:15.",
-      "Tarifa aérea consultada en Booking.com para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
+      "Tarifa aérea consultada en Ryanair para dos adultos. El botón abre una búsqueda de vuelos para las mismas fechas y aeropuertos."
     ],
     pregunta: "¿Recorrerías primero la ciudad baja o subirías a la Città Alta?",
     hashtags: [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-12"
+    consultado: "2026-12-15"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/cityscape-with-historic-buildings-at-sunset-4Frdqo__QKc
   {
@@ -970,13 +1360,13 @@ export const escapadasSeed: Escapada[] = [
       llegada: "20:50",
       aerolinea: "Ryanair (FR3429)"
     },
-    precio_vuelos: 63.51,
+    precio_vuelos: 58.61,
     alojamiento: {
       nombre: "Résidence Hotelière Fleurie",
       tipo: "alojamiento",
       habitacion: "Estudio estándar privado con baño y desayuno",
       precio: null,
-      precio_doble: 143.61,
+      precio_doble: 143.56,
       nota: "Estudio con desayuno. Tarifa no reembolsable. El importe incluye la tasa turística, que el alojamiento indica en dírhams.",
       booking_path: "ma/residence-fleurie-agadir"
     },
@@ -1006,7 +1396,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-12"
+    consultado: "2026-12-15"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-obKiLN1PNy4
   {
@@ -1037,7 +1427,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "21:25",
       aerolinea: "Ryanair (FR4723)"
     },
-    precio_vuelos: 69.19,
+    precio_vuelos: 62.59,
     alojamiento: {
       nombre: "Ibis Budget Málaga Centro",
       tipo: "hotel",
@@ -1073,7 +1463,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-12"
+    consultado: "2026-12-15"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-with-a-body-of-water-in-the-background-5tq-orrVVuI
   {
@@ -2482,7 +2872,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "23:40",
       aerolinea: "Ryanair (FR2067)"
     },
-    precio_vuelos: 49.5,
+    precio_vuelos: 49,
     alojamiento: {
       nombre: "AzuLine Hostal Dinamarca",
       tipo: "alojamiento",
@@ -2505,7 +2895,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-13"
+    consultado: "2026-12-15"
   },
 
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=RAK&dateOut=2027-01-15&tpOriginIata=MAD&tpDestinationIata=RAK&tpStartDate=2027-01-15&dateIn=2027-01-17&tpEndDate=2027-01-17&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
@@ -3260,7 +3650,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "09:30",
       aerolinea: "Ryanair (FR3877)"
     },
-    precio_vuelos: 55.56,
+    precio_vuelos: 49.61,
     alojamiento: {
       nombre: "Nezha Hotel",
       tipo: "hotel",
@@ -3283,7 +3673,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-09"
+    consultado: "2026-12-15"
   },
 
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=RAK&dateOut=2027-01-29&tpOriginIata=MAD&tpDestinationIata=RAK&tpStartDate=2027-01-29&dateIn=2027-01-31&tpEndDate=2027-01-31&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
@@ -3714,7 +4104,7 @@ export const escapadasSeed: Escapada[] = [
       tipo: "hotel",
       habitacion: "Habitación doble o twin con baño privado",
       precio: null,
-      precio_doble: 178.78,
+      precio_doble: 176.64,
       nota: "Tarifa no reembolsable. El alojamiento indica una fianza reembolsable de 100 €.",
       booking_path: "es/colon"
     },
@@ -3732,7 +4122,7 @@ export const escapadasSeed: Escapada[] = [
       "palmademallorca",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-08"
+    consultado: "2026-12-15"
   },
 
   // Vuelos consultados en Kiwi.com: https://kiwi.com/u/dm9hcmmrj4
