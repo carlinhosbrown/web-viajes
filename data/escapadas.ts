@@ -3,6 +3,341 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/people-walking-on-bridge-near-high-rise-buildings-during-daytime-l1V64DzCpGw
+  {
+    slug: "manchester-2027-01-15",
+    ciudad: "Mánchester",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "MAN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1614009257023-b56580786a04",
+      autor: "Fran Serra",
+      pie: "Un puente peatonal en el barrio de Castlefield, Mánchester"
+    },
+    gancho: "Canales, barrios industriales y arte urbano en el centro de Mánchester.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Mánchester",
+      salida: "06:50",
+      llegada: "08:25",
+      aerolinea: "Ryanair (FR3186)"
+    },
+    vuelta: {
+      origen: "Mánchester",
+      destino: "Madrid",
+      salida: "12:40",
+      llegada: "16:15",
+      aerolinea: "Ryanair (FR6814)"
+    },
+    precio_vuelos: 61.98,
+    alojamiento: {
+      nombre: "ibis budget Manchester Salford Quays",
+      tipo: "hotel",
+      habitacion: "Habitación doble clásica para dos",
+      precio: null,
+      precio_doble: 154.34,
+      nota: "Tarifa pública no reembolsable. IVA incluido.",
+      booking_path: "gb/etap-manchester-salford-quays"
+    },
+    plan: {
+      viernes: "Aterriza a las 08:25 y deja margen para el control de entrada. Toma el tren a Manchester Piccadilly y enlaza con el tranvía hacia Salford Quays. Tras el registro desde las 15:00, vuelve hacia Deansgate y empieza a las 16:15 por los canales de Castlefield. A las 18:00 cruza hacia St Peter’s Square y cena por la zona de Deansgate.",
+      sabado: "A las 10:00, recorre Exchange Square y el exterior de la catedral. Come en Northern Quarter hacia las 12:45. A las 14:30, haz el Tour por el Mánchester alternativo desde la Biblioteca Central. El recorrido dura dos horas y media y termina en el centro tras pasar por Afflecks, donde podéis quedaros a cenar. Por libre, enlaza Chinatown, Sackville Gardens y los murales de Stevenson Square.",
+      domingo: "Recoge el equipaje y sal sobre las 08:45. Puedes reservar un taxi directo o combinar el tranvía con el tren desde Piccadilly. Procura estar en la terminal hacia las 10:00 para el vuelo de las 12:40."
+    },
+    actividades: [
+      {
+        nombre: "Tour por el Mánchester alternativo",
+        precio: 19.09,
+        duracion: "2 h 30 min",
+        dia: "sabado",
+        horario: "14:30",
+        detalle: "Encuentro ante la Biblioteca Central. El recorrido termina en el centro, después de visitar Afflecks.",
+        url: "https://www.civitatis.com/es/manchester/tour-manchester-alternativo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes deja de 16:15 a 21:15 en el centro, tras el control de entrada, el traslado y el registro en Salford Quays.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en Mánchester?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-16"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-group-of-people-walking-down-a-street-next-to-tall-buildings-6GDAAu2OhhA
+  {
+    slug: "gdansk-2027-01-22",
+    ciudad: "Gdańsk",
+    emoji: "🇵🇱",
+    pais: "Polonia",
+    iata: "GDN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1685297625991-b7b2b36d8f2a",
+      autor: "Lidia Stawinska",
+      pie: "Una calle del casco histórico de Gdańsk"
+    },
+    gancho: "El casco histórico, el Motława y los antiguos astilleros en un fin de semana.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Gdańsk",
+      salida: "10:15",
+      llegada: "13:50",
+      aerolinea: "Ryanair (FR7071)"
+    },
+    vuelta: {
+      origen: "Gdańsk",
+      destino: "Madrid",
+      salida: "16:05",
+      llegada: "19:40",
+      aerolinea: "Ryanair (FR7070)"
+    },
+    precio_vuelos: 73.6,
+    alojamiento: {
+      nombre: "Prize by Radisson, Gdansk",
+      tipo: "hotel",
+      habitacion: "Habitación familiar Superior Design de uso exclusivo para dos con baño privado",
+      precio: null,
+      precio_doble: 151.93,
+      nota: "Tarifa pública no reembolsable. IVA y tasa municipal incluidos.",
+      booking_path: "pl/prize-by-radisson-gdansk"
+    },
+    plan: {
+      viernes: "Aterriza a las 13:50. Toma un taxi al centro, haz el registro y deja el equipaje antes de las 16:15. Entra por la Puerta Verde, recorre Długi Targ y vuelve al río por Mariacka. Cena hacia las 19:00 por Piwna.",
+      sabado: "A las 10:15, camina hacia la Fuente de Neptuno. A las 11:00, haz el Tour en buggy eléctrico por Gdansk de una hora. Al terminar en el centro, come por Piwna hacia las 13:00. A las 15:00, pasea por la isla de los Graneros y vuelve por la ribera del Motława. Por libre, enlaza la Puerta Dorada, la basílica de Santa María y Mariacka antes de comer.",
+      domingo: "Desayuna y pasea por el entorno del Gran Molino si tienes margen. Vuelve al hotel para recoger las maletas y toma un taxi hacia las 12:45 para el vuelo de las 16:05."
+    },
+    actividades: [
+      {
+        nombre: "Tour en buggy eléctrico por Gdansk",
+        precio: 33.65,
+        duracion: "1 hora",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Recogida en hoteles a menos de dos kilómetros de la Fuente de Neptuno. Si el operador indica encuentro en la fuente, acude allí. El recorrido acaba en el centro.",
+        url: "https://www.civitatis.com/es/gdansk/tour-buggy-electrico-gdansk/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes se puede aprovechar de 16:15 a 21:00, tras salir del aeropuerto, tomar un taxi y dejar las maletas en el hotel.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en Gdańsk?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-16"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-and-a-harbor-Ts4LdVLNrrQ
+  {
+    slug: "oporto-2027-01-29",
+    ciudad: "Oporto",
+    emoji: "🇵🇹",
+    pais: "Portugal",
+    iata: "OPO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1709314711411-d547682cc93f",
+      autor: "Dmitry Romanoff",
+      pie: "Oporto y el río Duero vistos desde lo alto"
+    },
+    gancho: "Un viernes largo para ver la Ribeira y un sábado a las dos orillas del Duero.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Oporto",
+      salida: "06:30",
+      llegada: "06:45",
+      aerolinea: "Air Europa (UX1147)"
+    },
+    vuelta: {
+      origen: "Oporto",
+      destino: "Madrid",
+      salida: "07:35",
+      llegada: "09:45",
+      aerolinea: "Air Europa (UX1144)"
+    },
+    precio_vuelos: 65.5,
+    alojamiento: {
+      nombre: "Hotel Porto Rico",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 132,
+      nota: "Tarifa pública no reembolsable. IVA y tasa municipal incluidos.",
+      booking_path: "pt/residencial-porto-rico"
+    },
+    plan: {
+      viernes: "Aterriza a las 06:45 y toma el metro de la línea E o un taxi hacia el centro. Desayuna cerca de Bolhão. Reserva el registro para después de las 15:00 y sal sin equipaje hacia las 15:45. Recorre Aliados y la estación de São Bento, baja por Rua das Flores y cena cerca de la Ribeira.",
+      sabado: "A las 10:00, recorre el muelle de la Ribeira. A las 11:30, haz el Crucero de los seis puentes, que dura 50 minutos y vuelve al muelle de salida. Cruza después el nivel inferior del puente de Don Luis I y come junto al río en Gaia. Por la tarde sube al Jardim do Morro. Por libre, sustituye el crucero por el paseo de la Ribeira hasta Miragaia.",
+      domingo: "Deja listo el equipaje la víspera. Haz la salida hacia las 04:40 y toma un taxi reservado para llegar al aeropuerto hacia las 05:10. El vuelo sale a las 07:35."
+    },
+    actividades: [
+      {
+        nombre: "Crucero de los seis puentes",
+        precio: 20,
+        duracion: "50 minutos",
+        dia: "sabado",
+        horario: "11:30",
+        detalle: "Salida y regreso en el muelle de Ribeira. Confirma la ubicación exacta del billete.",
+        url: "https://www.civitatis.com/es/oporto/crucero-seis-puentes/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes deja de 15:45 a 20:45 para Aliados, São Bento y la Ribeira con las maletas ya en la habitación.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en Oporto?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-16"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-large-crowd-of-people-in-a-city-square-HcW3qvCaYBc
+  {
+    slug: "marrakech-2027-02-05",
+    ciudad: "Marrakech",
+    emoji: "🇲🇦",
+    pais: "Marruecos",
+    iata: "RAK",
+    foto: {
+      url: "https://images.unsplash.com/photo-1664346288114-ee72907d2c52",
+      autor: "Polina Kocheva",
+      pie: "La plaza Jemaa el-Fna, en la medina de Marrakech"
+    },
+    gancho: "Dos noches junto a Jemaa el-Fna y todo un sábado para la medina.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Marrakech",
+      salida: "13:10",
+      llegada: "14:15",
+      aerolinea: "Ryanair (FR9430)"
+    },
+    vuelta: {
+      origen: "Marrakech",
+      destino: "Madrid",
+      salida: "05:55",
+      llegada: "09:00",
+      aerolinea: "Ryanair (FR6722)"
+    },
+    precio_vuelos: 61.37,
+    alojamiento: {
+      nombre: "Hotel Atlas",
+      tipo: "hotel",
+      habitacion: "Habitación doble Deluxe con cama doble y baño privado",
+      precio: null,
+      precio_doble: 104.5,
+      nota: "Tarifa pública no reembolsable. IVA incluido.",
+      booking_path: "ma/hotel-atlas"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:15. Tras el control de entrada, toma un taxi oficial hasta un acceso de la medina y sigue a pie hasta el hotel. Con las maletas resueltas hacia las 16:45, cruza Jemaa el-Fna, pasa por el exterior de la Kutubía y cena al volver a la plaza.",
+      sabado: "A las 09:30, ve a la Mellah y a la Place des Ferblantiers. Come en la medina hacia las 13:00. A las 16:00, ve al Hammam Click Riad & Spa para la sesión de baño y exfoliación con jabón negro. Al terminar, vuelve a pie al entorno de Jemaa el-Fna. Por libre, sustituye el hammam por el zoco de los tintoreros y el recorrido hasta la plaza Rahba Kedima.",
+      domingo: "Deja preparada la salida con la recepción de 24 horas. Reserva un taxi desde un acceso de la medina y sal sobre las 02:35 para llegar con margen al vuelo de las 05:55."
+    },
+    actividades: [
+      {
+        nombre: "Baño en el hammam Click Riad & Spa",
+        precio: 27,
+        duracion: "45 minutos",
+        dia: "sabado",
+        horario: "16:00",
+        detalle: "Modalidad de hammam y exfoliación con jabón negro. Encuentro y fin en el spa. Llega 15 minutos antes.",
+        url: "https://www.civitatis.com/es/marrakech/bano-masaje-hammam-spa/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes se puede aprovechar de 16:45 a 21:45, tras el control de entrada, el taxi, el tramo a pie y el registro.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en Marrakech?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-16"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/white-bridge-during-daytime-nwso77H6RJA
+  {
+    slug: "bristol-2027-02-05",
+    ciudad: "Brístol",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "BRS",
+    foto: {
+      url: "https://images.unsplash.com/photo-1571507362873-260df320a86a",
+      autor: "Felipe Ponce",
+      pie: "El puente colgante de Clifton sobre la garganta del Avon, en Brístol"
+    },
+    gancho: "El puerto, el puente de Clifton y el trazado del viejo Brístol.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Brístol",
+      salida: "10:20",
+      llegada: "11:40",
+      aerolinea: "easyJet (U22708)"
+    },
+    vuelta: {
+      origen: "Brístol",
+      destino: "Madrid",
+      salida: "08:20",
+      llegada: "11:35",
+      aerolinea: "Ryanair (FR155)"
+    },
+    precio_vuelos: 69.5,
+    alojamiento: {
+      nombre: "ibis Bristol Centre",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 197.47,
+      nota: "Tarifa pública no reembolsable. IVA incluido.",
+      booking_path: "gb/ibis-bristol-centre"
+    },
+    plan: {
+      viernes: "Aterriza a las 11:40 y deja margen para el control de entrada. Toma el Airport Flyer A1 hacia el centro. Tras el registro desde las 15:00, sal sobre las 15:45 hacia Millennium Square, cruza el puente peatonal de Pero y recorre el puerto hasta Wapping Wharf. Cena allí.",
+      sabado: "A las 10:00, haz el Tour privado por Brístol, con recogida en el hotel. Pide pasar por la catedral y el puente de Clifton. El circuito propuesto vuelve a Harbourside tras unas tres horas, donde podéis comer. Hacia las 15:00, seguid por Queen Square y el entorno de St Nicholas Market. Por libre, haced el recorrido desde College Green por la ribera hasta el SS Great Britain y reservad Clifton para la tarde.",
+      domingo: "Deja listo el equipaje el sábado. Reserva un taxi para salir hacia las 05:25 y procura estar a las 06:00 en la terminal. El vuelo despega a las 08:20."
+    },
+    actividades: [
+      {
+        nombre: "Tour privado por Brístol",
+        precio: 65,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Recogida en el hotel y final previsto en Harbourside según el recorrido propuesto. La tarifa confirmada es de 130 € por el grupo de dos, equivalente a 65 € por adulto.",
+        url: "https://www.civitatis.com/es/bristol/tour-privado-bristol/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes deja de 15:45 a 20:45 para recorrer el puerto con el equipaje resuelto tras el registro.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en Brístol?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-16"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/guggenheim-museum-bilbao-and-la-salve-bridge-kdkqA1313Es
   {
     slug: "bilbao-2027-01-08",
@@ -690,7 +1025,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "20:15",
       aerolinea: "Volotea (V73204)"
     },
-    precio_vuelos: 47,
+    precio_vuelos: 46,
     alojamiento: {
       nombre: "Hotel Picos De Europa",
       tipo: "hotel",
@@ -726,7 +1061,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-15"
+    consultado: "2026-12-16"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
   {
@@ -1958,7 +2293,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "13:00",
       aerolinea: "Wizz Air Malta (W47471)"
     },
-    precio_vuelos: 42,
+    precio_vuelos: 37.5,
     alojamiento: {
       nombre: "Hostal Álvarez",
       tipo: "alojamiento",
@@ -1993,7 +2328,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-11"
+    consultado: "2026-12-16"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/cathedral-of-santa-maria-in-palma-JbgVvN7fiUI
   {
@@ -2024,7 +2359,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "23:45",
       aerolinea: "Wizz Air Malta (W47404)"
     },
-    precio_vuelos: 39.5,
+    precio_vuelos: 37.5,
     alojamiento: {
       nombre: "Turismo de Interior Ca Sa Padrina",
       tipo: "alojamiento",
@@ -2058,7 +2393,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-11"
+    consultado: "2026-12-16"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-and-a-harbor-Ts4LdVLNrrQ
   {
