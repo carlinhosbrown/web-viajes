@@ -3,6 +3,341 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-and-a-harbor-Ts4LdVLNrrQ
+  {
+    slug: "oporto-2027-01-08",
+    ciudad: "Oporto",
+    emoji: "🇵🇹",
+    pais: "Portugal",
+    iata: "OPO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1709314711411-d547682cc93f",
+      autor: "Dmitry Romanoff",
+      pie: "Oporto y el río Duero vistos desde lo alto"
+    },
+    gancho: "Azulejos, miradores y un paseo por las dos orillas del Duero.",
+    fecha_ida: "2027-01-08",
+    fecha_vuelta: "2027-01-10",
+    ida: {
+      origen: "Madrid",
+      destino: "Oporto",
+      salida: "09:05",
+      llegada: "09:25",
+      aerolinea: "Ryanair (FR5482)"
+    },
+    vuelta: {
+      origen: "Oporto",
+      destino: "Madrid",
+      salida: "12:20",
+      llegada: "14:35",
+      aerolinea: "Ryanair (FR573)"
+    },
+    precio_vuelos: 72.425,
+    alojamiento: {
+      nombre: "Almada Guest House",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 92,
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. IVA y tasa municipal incluidos.",
+      booking_path: "pt/hospedaria-almada"
+    },
+    plan: {
+      viernes: "Aterriza a las 09:25 y toma la línea E del metro hasta Trindade. Come cerca del mercado de Bolhão antes del registro, que empieza a las 14:00. Con el equipaje en la habitación, a las 15:00 recorre la Avenida dos Aliados y los azulejos de São Bento. Baja por la Rua das Flores hacia la Ribeira y cena junto al Duero.",
+      sabado: "A las 10:00, pasa por el mirador de la Sé y baja por Barredo hacia el muelle de la Ribeira. A las 11:30, haz el Crucero de los seis puentes, que dura 50 minutos y vuelve al mismo muelle. Cruza después el nivel inferior del puente de Don Luis I y come junto al río en Vila Nova de Gaia. A las 15:30, sube al Jardim do Morro. Por libre, sustituye el crucero por el paseo de la Ribeira hasta Miragaia.",
+      domingo: "Desayuna cerca del alojamiento y haz la salida antes de las 09:00. Toma la línea E desde Trindade con margen para la espera, o reserva un taxi, para estar en la terminal hacia las 10:00. El vuelo sale a las 12:20."
+    },
+    actividades: [
+      {
+        nombre: "Crucero de los seis puentes",
+        precio: 20,
+        duracion: "50 minutos",
+        dia: "sabado",
+        horario: "11:30",
+        detalle: "Sale del muelle de la Ribeira y vuelve al mismo muelle. Consulta el punto exacto en la confirmación.",
+        url: "https://www.civitatis.com/es/oporto/crucero-seis-puentes/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes se puede aprovechar de 15:00 a 20:30 tras el metro, la comida y el registro en el alojamiento.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en Oporto?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-17"
+  },
+  // Fotografía original y licencia: https://unsplash.com/es/fotos/ciudad-con-edificios-de-gran-altura-bajo-cielo-azul-con-nubes-blancas-durante-el-dia-8kswg5VOq2k
+  {
+    slug: "jerez-2027-01-15",
+    ciudad: "Jerez de la Frontera",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "XRY",
+    foto: {
+      url: "https://images.unsplash.com/photo-1608580962147-dc17c01d987c",
+      autor: "inma santiago",
+      pie: "Vista panorámica de Jerez de la Frontera bajo un cielo de nubes"
+    },
+    gancho: "Plazas del casco histórico, el Alcázar almohade y la catedral, a pie desde el hotel.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Jerez de la Frontera",
+      salida: "12:20",
+      llegada: "13:40",
+      aerolinea: "Wizz Air Malta (W47539)"
+    },
+    vuelta: {
+      origen: "Jerez de la Frontera",
+      destino: "Madrid",
+      salida: "15:30",
+      llegada: "16:40",
+      aerolinea: "Wizz Air Malta (W47540)"
+    },
+    precio_vuelos: 52.27,
+    alojamiento: {
+      nombre: "Hotel San Andrés",
+      tipo: "hotel",
+      habitacion: "Habitación doble o con dos camas y baño privado",
+      precio: null,
+      precio_doble: 106,
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. IVA incluido.",
+      booking_path: "es/san-andres"
+    },
+    plan: {
+      viernes: "Aterriza a las 13:40 y toma un taxi desde llegadas al centro. Regístrate en el hotel desde las 15:00. Con las maletas en la habitación, sal hacia las 16:00 a la plaza del Arenal y continúa hasta la plaza de la Asunción. A las 18:00, recorre la calle Tornería y cena en el entorno de la plaza del Banco.",
+      sabado: "Desayuna hacia las 09:45 por el Mercado Central de Abastos y llega a las 11:00 a la plaza del Arenal para la Visita guiada por el Alcázar y Catedral de Jerez. Termina hacia las 13:00 en la plaza de la Encarnación. Come por la plaza del Arenal y hacia las 16:00 recorre el barrio de San Miguel y la plaza de las Angustias. Por libre, enlaza la Alameda Vieja, el exterior del Alcázar y la plaza de la Encarnación antes de la comida.",
+      domingo: "A las 09:30, desayuna y recorre la plaza de Santiago, con tiempo para volver al hotel y hacer la salida. Come temprano cerca del alojamiento, con el equipaje ya recogido. Toma un taxi hacia las 12:45 para estar en la terminal hacia las 13:15. El vuelo despega a las 15:30."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Alcázar y Catedral de Jerez",
+        precio: 34,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en la plaza del Arenal y final en la plaza de la Encarnación. Incluye la entrada al Alcázar y a la catedral.",
+        url: "https://www.civitatis.com/es/jerez/visita-guiada-alcazar-catedral/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes se puede aprovechar de 16:00 a 20:45 en el centro, con margen para salir del aeropuerto, tomar un taxi y dejar las maletas en la habitación.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en Jerez de la Frontera?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-17"
+  },
+  // Fotografía original y licencia: https://unsplash.com/es/fotos/ciudad-con-edificios-de-gran-altura-bajo-cielo-azul-con-nubes-blancas-durante-el-dia-8kswg5VOq2k
+  {
+    slug: "jerez-2027-01-22",
+    ciudad: "Jerez de la Frontera",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "XRY",
+    foto: {
+      url: "https://images.unsplash.com/photo-1608580962147-dc17c01d987c",
+      autor: "inma santiago",
+      pie: "Vista panorámica de Jerez de la Frontera bajo un cielo de nubes"
+    },
+    gancho: "Plazas del casco histórico, el Alcázar almohade y la catedral, a pie desde el hotel.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Jerez de la Frontera",
+      salida: "12:20",
+      llegada: "13:40",
+      aerolinea: "Wizz Air Malta (W47539)"
+    },
+    vuelta: {
+      origen: "Jerez de la Frontera",
+      destino: "Madrid",
+      salida: "15:30",
+      llegada: "16:40",
+      aerolinea: "Wizz Air Malta (W47540)"
+    },
+    precio_vuelos: 73.81,
+    alojamiento: {
+      nombre: "Hotel RH Jerez Centro",
+      tipo: "hotel",
+      habitacion: "Habitación doble estándar para dos adultos con baño privado",
+      precio: null,
+      precio_doble: 140,
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. IVA incluido.",
+      booking_path: "es/hotel-jerez-centro-barcelo"
+    },
+    plan: {
+      viernes: "Aterriza a las 13:40 y toma un taxi desde llegadas al centro. Regístrate en el hotel desde las 14:00. Con las maletas en la habitación, sal hacia las 15:30 a la plaza del Arenal y continúa hasta la plaza de la Asunción. A las 18:00, recorre la calle Tornería y cena en el entorno de la plaza del Banco.",
+      sabado: "Desayuna hacia las 09:45 por el Mercado Central de Abastos y llega a las 11:00 a la plaza del Arenal para la Visita guiada por el Alcázar y Catedral de Jerez. Termina hacia las 13:00 en la plaza de la Encarnación. Come por la plaza del Arenal y hacia las 16:00 recorre el barrio de San Miguel y la plaza de las Angustias. Por libre, enlaza la Alameda Vieja, el exterior del Alcázar y la plaza de la Encarnación antes de la comida.",
+      domingo: "A las 09:30, desayuna y recorre la plaza de Santiago, con tiempo para volver al hotel y hacer la salida. Come temprano cerca del alojamiento, con el equipaje ya recogido. Toma un taxi hacia las 12:45 para estar en la terminal hacia las 13:15. El vuelo despega a las 15:30."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Alcázar y Catedral de Jerez",
+        precio: 34,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en la plaza del Arenal y final en la plaza de la Encarnación. Incluye la entrada al Alcázar y a la catedral.",
+        url: "https://www.civitatis.com/es/jerez/visita-guiada-alcazar-catedral/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes se puede aprovechar de 15:30 a 20:30 en el centro, con margen para salir del aeropuerto, tomar un taxi y dejar las maletas en la habitación.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en Jerez de la Frontera?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-17"
+  },
+  // Fotografía original y licencia: https://unsplash.com/es/fotos/ciudad-con-edificios-de-gran-altura-bajo-cielo-azul-con-nubes-blancas-durante-el-dia-8kswg5VOq2k
+  {
+    slug: "jerez-2027-01-29",
+    ciudad: "Jerez de la Frontera",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "XRY",
+    foto: {
+      url: "https://images.unsplash.com/photo-1608580962147-dc17c01d987c",
+      autor: "inma santiago",
+      pie: "Vista panorámica de Jerez de la Frontera bajo un cielo de nubes"
+    },
+    gancho: "Plazas del casco histórico, el Alcázar almohade y la catedral, a pie desde el hotel.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Jerez de la Frontera",
+      salida: "12:20",
+      llegada: "13:40",
+      aerolinea: "Wizz Air Malta (W47539)"
+    },
+    vuelta: {
+      origen: "Jerez de la Frontera",
+      destino: "Madrid",
+      salida: "15:30",
+      llegada: "16:40",
+      aerolinea: "Wizz Air Malta (W47540)"
+    },
+    precio_vuelos: 51.405,
+    alojamiento: {
+      nombre: "Hotel RH Jerez Centro",
+      tipo: "hotel",
+      habitacion: "Habitación doble estándar para dos adultos con baño privado",
+      precio: null,
+      precio_doble: 139,
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. IVA incluido.",
+      booking_path: "es/hotel-jerez-centro-barcelo"
+    },
+    plan: {
+      viernes: "Aterriza a las 13:40 y toma un taxi desde llegadas al centro. Regístrate en el hotel desde las 14:00. Con las maletas en la habitación, sal hacia las 15:30 a la plaza del Arenal y continúa hasta la plaza de la Asunción. A las 18:00, recorre la calle Tornería y cena en el entorno de la plaza del Banco.",
+      sabado: "Desayuna hacia las 09:45 por el Mercado Central de Abastos y llega a las 11:00 a la plaza del Arenal para la Visita guiada por el Alcázar y Catedral de Jerez. Termina hacia las 13:00 en la plaza de la Encarnación. Come por la plaza del Arenal y hacia las 16:00 recorre el barrio de San Miguel y la plaza de las Angustias. Por libre, enlaza la Alameda Vieja, el exterior del Alcázar y la plaza de la Encarnación antes de la comida.",
+      domingo: "A las 09:30, desayuna y recorre la plaza de Santiago, con tiempo para volver al hotel y hacer la salida. Come temprano cerca del alojamiento, con el equipaje ya recogido. Toma un taxi hacia las 12:45 para estar en la terminal hacia las 13:15. El vuelo despega a las 15:30."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Alcázar y Catedral de Jerez",
+        precio: 34,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en la plaza del Arenal y final en la plaza de la Encarnación. Incluye la entrada al Alcázar y a la catedral.",
+        url: "https://www.civitatis.com/es/jerez/visita-guiada-alcazar-catedral/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes se puede aprovechar de 15:30 a 20:30 en el centro, con margen para salir del aeropuerto, tomar un taxi y dejar las maletas en la habitación.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en Jerez de la Frontera?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-17"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/venice-grand-canal-KDXVBpPkRxA
+  {
+    slug: "venecia-2027-01-29",
+    ciudad: "Venecia",
+    emoji: "🇮🇹",
+    pais: "Italia",
+    iata: "VCE",
+    foto: {
+      url: "https://images.unsplash.com/photo-1537211269814-6b059ef72fbb",
+      autor: "Kym Ellis",
+      pie: "Edificios junto al Gran Canal de Venecia"
+    },
+    gancho: "Un viernes entre Rialto y Castello y un sábado en las plazas de la Serenísima.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Venecia-Marco Polo",
+      salida: "09:30",
+      llegada: "12:00",
+      aerolinea: "Ryanair (FR1206)"
+    },
+    vuelta: {
+      origen: "Venecia-Marco Polo",
+      destino: "Madrid",
+      salida: "06:25",
+      llegada: "09:05",
+      aerolinea: "Ryanair (FR1207)"
+    },
+    precio_vuelos: 65.2,
+    alojamiento: {
+      nombre: "Hotel Caneva",
+      tipo: "hotel",
+      habitacion: "Habitación privada con dos camas y baño compartido",
+      precio: null,
+      precio_doble: 164,
+      nota: "Tarifa pública no reembolsable con impuestos incluidos. Acordad con el hotel la entrega de las llaves para la salida de madrugada.",
+      booking_path: "it/caneva"
+    },
+    plan: {
+      viernes: "Aterriza en Marco Polo a las 12:00. Toma el autobús a Piazzale Roma y deja margen para caminar hasta el hotel y hacer el registro antes de las 17:00. Una vez en la habitación, sobre las 15:30, cruza el puente de Rialto y asómate al Gran Canal desde la Riva del Vin. Regresa por Campo Santa Maria Formosa y cena en Castello.",
+      sabado: "A las 09:45, recorre la Riva degli Schiavoni hasta el Puente de los Suspiros. A las 11:00, haz la Visita guiada por Venecia desde la oficina de correos de Calle Larga Ascensione. Tras una hora y media, la visita vuelve a San Marcos. Come cerca de Campo Sant’Angelo y, hacia las 15:00, cruza el puente de la Accademia para seguir hasta Punta della Dogana. Por libre, sustituye el tour por el paseo entre el Campo Santi Giovanni e Paolo, el Teatro Malibran y la Plaza de San Marcos.",
+      domingo: "Deja hecha la salida la víspera y confirma cómo entregar la llave. A las 03:10 sal con el equipaje hacia Piazzale Roma, donde puedes acordar que te espere un taxi de carretera a las 03:45. Procura llegar a la terminal hacia las 04:15. El vuelo sale a las 06:25."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por Venecia",
+        precio: 28,
+        duracion: "1 h 30 min",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en Calle Larga Ascensione, junto a la oficina de correos. Finaliza en la Plaza de San Marcos.",
+        url: "https://www.civitatis.com/es/venecia/visita-guiada-venecia/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes se puede aprovechar de 15:30 a 20:30 después del traslado desde Marco Polo y de dejar el equipaje en el hotel.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en Venecia?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-17"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/people-walking-on-bridge-near-high-rise-buildings-during-daytime-l1V64DzCpGw
   {
     slug: "manchester-2027-01-15",
@@ -1025,7 +1360,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "20:15",
       aerolinea: "Volotea (V73204)"
     },
-    precio_vuelos: 46,
+    precio_vuelos: 40.79,
     alojamiento: {
       nombre: "Hotel Picos De Europa",
       tipo: "hotel",
@@ -1061,7 +1396,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-16"
+    consultado: "2026-12-17"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
   {
@@ -1762,7 +2097,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "21:25",
       aerolinea: "Ryanair (FR4723)"
     },
-    precio_vuelos: 62.59,
+    precio_vuelos: 59.29,
     alojamiento: {
       nombre: "Ibis Budget Málaga Centro",
       tipo: "hotel",
@@ -1798,7 +2133,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-15"
+    consultado: "2026-12-17"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-with-a-body-of-water-in-the-background-5tq-orrVVuI
   {
@@ -2227,7 +2562,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "12:50",
       aerolinea: "Air Arabia Maroc (3O391)"
     },
-    precio_vuelos: 42.5,
+    precio_vuelos: 38.19,
     alojamiento: {
       nombre: "Nezha Hotel",
       tipo: "hotel",
@@ -2262,7 +2597,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-13"
+    consultado: "2026-12-17"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/wet-street-lined-with-trees-and-shops-after-rain-ImwipaeWZcA
   {
@@ -3823,7 +4158,7 @@ export const escapadasSeed: Escapada[] = [
       tipo: "hotel",
       habitacion: "Habitación doble con dos camas y balcón",
       precio: null,
-      precio_doble: 174.32,
+      precio_doble: 165.32,
       nota: "Tarifa pública promocional y no reembolsable.",
       booking_path: "es/mirablau-palma"
     },
@@ -3840,7 +4175,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-09"
+    consultado: "2026-12-17"
   },
 
   // Vuelos consultados en Ryanair: https://www.ryanair.com/es/es/trip/flights/select?adults=2&tpAdults=2&children=0&tpChildren=0&infants=0&tpInfants=0&teens=0&tpTeens=0&originIata=MAD&destinationIata=VCE&dateOut=2027-01-22&tpOriginIata=MAD&tpDestinationIata=VCE&tpStartDate=2027-01-22&dateIn=2027-01-24&tpEndDate=2027-01-24&isReturn=true&isConnectedFlight=false&from=RGPT_APP&utm_source=RGPT_APP&partnerId=MCP_APP
