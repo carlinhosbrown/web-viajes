@@ -3,6 +3,676 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/black-and-white-cityscape-with-cloudy-sky-NzL_69EXMTg
+  {
+    slug: "tanger-2027-02-12",
+    ciudad: "Tánger",
+    emoji: "🇲🇦",
+    pais: "Marruecos",
+    iata: "TNG",
+    foto: {
+      url: "https://images.unsplash.com/photo-1757946710793-5c1b2356e2da",
+      autor: "Richard Vanlerberghe",
+      pie: "Tejados de la medina de Tánger y el mar, en blanco y negro"
+    },
+    gancho: "Dos noches para enlazar la medina, la kasbah y el paseo de la bahía.",
+    fecha_ida: "2027-02-12",
+    fecha_vuelta: "2027-02-14",
+    ida: {
+      origen: "Madrid",
+      destino: "Tánger",
+      salida: "06:45",
+      llegada: "07:15",
+      aerolinea: "Ryanair (FR7467)"
+    },
+    vuelta: {
+      origen: "Tánger",
+      destino: "Madrid",
+      salida: "07:05",
+      llegada: "09:30",
+      aerolinea: "Ryanair (FR3877)"
+    },
+    precio_vuelos: 46.865,
+    alojamiento: {
+      nombre: "Nezha Hotel",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 52,
+      booking_path: "ma/work-amp-stay",
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. Impuestos incluidos. Acuerda la entrega de las llaves para la salida de madrugada."
+    },
+    plan: {
+      viernes: "Aterriza a las 07:15 y toma un taxi tras el control de entrada. Desayuna en el entorno del Gran Zoco. Haz el registro desde las 12:00 y come cerca del alojamiento. A las 13:15, ya sin equipaje, entra a la medina por Bab al-Fahs, pasa por el Zoco Chico y baja al paseo de la bahía antes de cenar.",
+      sabado: "A las 10:30, empieza la Visita guiada por Tánger junto a la Gran Mezquita. Termina unas tres horas después en la terraza Borj al-Hajouir. Come en la kasbah y hacia las 15:30 baja al paseo de la Marina. Por libre, recorre la plaza de la Kasbah, Bab Al Bahr y las calles de la medina antes de comer.",
+      domingo: "Acuerda con recepción la entrega de llaves el sábado. Reserva un taxi para salir hacia las 04:15 y llegar a la terminal hacia las 04:50. El vuelo sale a las 07:05. El desayuno queda para la terminal o Madrid."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por Tánger",
+        precio: 19,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Encuentro junto a la Gran Mezquita de Tánger. Termina en la terraza Borj al-Hajouir.",
+        url: "https://www.civitatis.com/es/tanger/visita-guiada-tanger/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 13:15 a 18:15 en el centro, tras el control de entrada, el taxi y el registro en el hotel desde las 12:00.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Qué visitarías primero en Tánger?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-18"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/wet-street-lined-with-trees-and-shops-after-rain-ImwipaeWZcA
+  {
+    slug: "oviedo-2027-02-12",
+    ciudad: "Oviedo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "OVD",
+    foto: {
+      url: "https://images.unsplash.com/photo-1765100214419-5cf92d9bb647",
+      autor: "Vitalii Kyktov",
+      pie: "Una calle peatonal arbolada de Oviedo tras la lluvia"
+    },
+    gancho: "Un viernes para el Fontán y un sábado entre la catedral, Gascona y Trascorrales.",
+    fecha_ida: "2027-02-12",
+    fecha_vuelta: "2027-02-14",
+    ida: {
+      origen: "Madrid",
+      destino: "Oviedo",
+      salida: "08:30",
+      llegada: "09:45",
+      aerolinea: "Air Europa (UX7401)"
+    },
+    vuelta: {
+      origen: "Oviedo",
+      destino: "Madrid",
+      salida: "11:50",
+      llegada: "13:00",
+      aerolinea: "Wizz Air Malta (W47471)"
+    },
+    precio_vuelos: 60,
+    alojamiento: {
+      nombre: "Hostal Álvarez",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 80,
+      booking_path: "es/hostal-alvarez",
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. Impuestos incluidos."
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 09:45, toma el autobús de ALSA hacia Oviedo. Come cerca de la calle Uría y haz el registro desde las 14:00. A partir de las 14:45, cruza el Campo de San Francisco, pasa por la Escandalera y dedica el resto de la tarde a El Fontán y la plaza del Ayuntamiento.",
+      sabado: "A las 09:30, toma un café cerca de la plaza de Porlier. A las 10:00, haz la Visita guiada por la catedral de Oviedo, que vuelve a la entrada tras una hora y media. Come en Gascona hacia las 13:30 y, a las 15:30, enlaza Trascorrales con la plaza del Paraguas. Por libre, conserva el paseo por Porlier y recorre el exterior de la catedral y la plaza de Alfonso II el Casto.",
+      domingo: "Haz la salida y sal en taxi hacia el aeropuerto alrededor de las 08:45. Deja margen para estar en la terminal hacia las 09:45. El vuelo sale a las 11:50."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por la catedral de Oviedo",
+        precio: 10,
+        duracion: "1 h 30 min",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Empieza y termina en la entrada de la catedral de San Salvador.",
+        url: "https://www.civitatis.com/es/oviedo/visita-guiada-catedral-oviedo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 14:45 a 20:00 en Oviedo. Tras el autobús desde Asturias, el registro desde las 14:00 permite dejar el equipaje antes del paseo.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Qué visitarías primero en Oviedo?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-18"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
+  {
+    slug: "santander-2027-02-12",
+    ciudad: "Santander",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "SDR",
+    foto: {
+      url: "https://images.unsplash.com/photo-1520455468264-5a9704f4e993",
+      autor: "Willian Justen de Vasconcellos",
+      pie: "Vista aérea nocturna del estadio de El Sardinero, en Santander"
+    },
+    gancho: "La Magdalena y El Sardinero el sábado y seis horas para recorrer la bahía el domingo.",
+    fecha_ida: "2027-02-12",
+    fecha_vuelta: "2027-02-14",
+    ida: {
+      origen: "Madrid",
+      destino: "Santander",
+      salida: "17:45",
+      llegada: "18:55",
+      aerolinea: "Volotea (V73205)"
+    },
+    vuelta: {
+      origen: "Santander",
+      destino: "Madrid",
+      salida: "20:15",
+      llegada: "21:25",
+      aerolinea: "Volotea (V73204)"
+    },
+    precio_vuelos: 45.74,
+    alojamiento: {
+      nombre: "Hotel San Glorio",
+      tipo: "hotel",
+      habitacion: "Habitación privada con dos camas y baño privado",
+      precio: null,
+      precio_doble: 115,
+      booking_path: "es/san-glorio",
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. Impuestos incluidos."
+    },
+    plan: {
+      viernes: "Aterriza a las 18:55 y toma el S4 o un taxi hacia la zona de la estación. Haz el registro y deja el equipaje antes de salir hacia las 20:30 a cenar cerca de la calle Castilla.",
+      sabado: "A las 09:45, llega a la península de la Magdalena en autobús urbano o taxi. A las 11:00, haz la Visita guiada por el Parque y el Palacio de la Magdalena. Termina junto al monumento a Félix Rodríguez de la Fuente tras dos horas. Come en El Sardinero hacia las 13:45 y hacia las 15:30 recorre el paseo hasta los jardines de Piquío. Por libre, cambia la visita guiada por el paseo por la península y el mirador de la playa de la Magdalena.",
+      domingo: "Deja el equipaje en la consigna del hotel tras la salida. A las 10:00, recorre los Jardines de Pereda y el exterior del Centro Botín. A las 12:00, sigue a Puertochico y come hacia las 13:45. Vuelve por la plaza Porticada. Recoge las maletas hacia las 16:30 y toma el S4 o un taxi para estar aproximadamente a las 18:00 en la terminal."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Parque y el Palacio de la Magdalena",
+        precio: 18,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en el Palacio de la Magdalena. Termina junto al monumento a Félix Rodríguez de la Fuente.",
+        url: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Domingo de 10:00 a 16:30 con el equipaje en la consigna del hotel. Recógelo después antes del traslado al aeropuerto.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Qué visitarías primero en Santander?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-18"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/pier-during-daytime-FObL2dxx9dg
+  {
+    slug: "alicante-2027-02-12",
+    ciudad: "Alicante",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "ALC",
+    foto: {
+      url: "https://images.unsplash.com/photo-1502919963290-40096b6983ab",
+      autor: "Faisal",
+      pie: "La costa de Alicante vista desde el castillo de Santa Bárbara"
+    },
+    gancho: "Postiguet, Santa Cruz y los miradores del castillo de Santa Bárbara.",
+    fecha_ida: "2027-02-12",
+    fecha_vuelta: "2027-02-14",
+    ida: {
+      origen: "Madrid",
+      destino: "Alicante",
+      salida: "07:20",
+      llegada: "08:35",
+      aerolinea: "Iberia (IB1009)"
+    },
+    vuelta: {
+      origen: "Alicante",
+      destino: "Madrid",
+      salida: "21:30",
+      llegada: "22:45",
+      aerolinea: "Iberia (IB1016)"
+    },
+    precio_vuelos: 51.655,
+    alojamiento: {
+      nombre: "ibis budget Alicante",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 106.2,
+      booking_path: "es/etap-alicante",
+      nota: "Tarifa pública no reembolsable. Impuestos incluidos."
+    },
+    plan: {
+      viernes: "Aterriza a las 08:35. Toma el C6 hacia el centro si quieres desayunar antes de acercarte al hotel. Regístrate desde las 13:30 en el ibis budget de la zona de El Palmeral. Deja el equipaje y toma un taxi hacia el Postiguet para empezar sobre las 15:00. Continúa por la Explanada y cena cerca de la plaza del Ayuntamiento.",
+      sabado: "Ya en el centro hacia las 10:00, recorre las calles de Santa Cruz y sube con margen al castillo. A las 12:00, haz la Cata de cervezas en el castillo de Santa Bárbara en la torre de Santa Catalina. Tras unos 50 minutos a una hora, baja a comer hacia la plaza de la Santísima Faz. A las 16:00, sigue por el paseo de la Explanada. Por libre, cambia la cata por los miradores de la fortaleza.",
+      domingo: "Haz la salida y acuerda la custodia del equipaje o usa una consigna en el centro. A las 10:30, recorre el Postiguet hacia la playa del Cocó y come junto al casco antiguo. Recoge las maletas hacia las 17:45 y sal en taxi o en C6 para llegar con margen al vuelo de las 21:30."
+    },
+    actividades: [
+      {
+        nombre: "Cata de cervezas en el castillo de Santa Bárbara",
+        precio: 18,
+        duracion: "50 minutos a 1 hora",
+        dia: "sabado",
+        horario: "12:00",
+        detalle: "Empieza y termina en la torre de Santa Catalina.",
+        url: "https://www.civitatis.com/es/alicante/cata-cervezas-castillo-santa-barbara/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:00 a 20:30 en el centro con el equipaje en el hotel, tras el registro desde las 13:30 y un taxi desde la zona de El Palmeral.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Qué visitarías primero en Alicante?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-18"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/silhouettes-of-two-people-on-a-sunlit-curved-wall-BgcXi2RwjDA
+  {
+    slug: "vigo-2027-02-12",
+    ciudad: "Vigo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "VGO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1785619147184-5ef7770b0be8",
+      autor: "Clara García",
+      pie: "Luces y sombras en el Halo de Vigo"
+    },
+    gancho: "Un fin de semana entre el Casco Vello, el puerto y los miradores de la ría.",
+    fecha_ida: "2027-02-12",
+    fecha_vuelta: "2027-02-14",
+    ida: {
+      origen: "Madrid",
+      destino: "Vigo",
+      salida: "07:10",
+      llegada: "08:30",
+      aerolinea: "Iberia (IB465)"
+    },
+    vuelta: {
+      origen: "Vigo",
+      destino: "Madrid",
+      salida: "17:45",
+      llegada: "19:00",
+      aerolinea: "Iberia (IB1132)"
+    },
+    precio_vuelos: 73.78,
+    alojamiento: {
+      nombre: "Hostal Ancla Dorada",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 80.8,
+      booking_path: "es/hostal-ancla-dorada",
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. Impuestos incluidos."
+    },
+    plan: {
+      viernes: "Aterriza a las 08:30 y toma la línea A o un taxi hacia Urzáiz. Si llevas maleta, prevé guardarla hasta el registro de las 16:00. Come cerca de la rúa do Príncipe. Tras instalarte, empieza el recorrido a las 16:45 por el Halo, sigue hacia Porta do Sol y cena en el entorno de la Praza da Constitución.",
+      sabado: "A las 10:00, desayuna en la Praza da Constitución. A las 11:00, haz el Free tour por Vigo bajo el Sireno, en Porta do Sol. El recorrido a pie dura unas dos horas y pasa por las avenidas del Náutico. Come hacia las 13:30 por O Berbés y, a las 15:30, sube al mirador del Castro. Por libre, recorre el Casco Vello y sigue a pie a la Estación Marítima. La reserva del free tour es gratuita y la propina, voluntaria.",
+      domingo: "Haz la salida y resuelve la custodia del equipaje antes del paseo. A las 10:30, recorre el tramo marítimo de Bouzas y vuelve a comer cerca de Urzáiz. Recoge las maletas y sal en taxi a las 14:45, con margen para el vuelo de las 17:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Vigo",
+        precio: 0,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro bajo El Sireno, en la plaza Porta do Sol. Paseo a pie por el Casco Vello y el Náutico. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/vigo/free-tour-vigo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 16:45 a 21:30 tras llegar por la mañana, acercarse al centro y hacer el registro desde las 16:00.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Qué visitarías primero en Vigo?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-18"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-with-a-body-of-water-in-the-background-5tq-orrVVuI
+  {
+    slug: "ibiza-2027-02-12",
+    ciudad: "Ibiza",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "IBZ",
+    foto: {
+      url: "https://images.unsplash.com/photo-1718999038645-9b18e3da6956",
+      autor: "Mihai Dragomirescu",
+      pie: "Vista de Sa Penya y del puerto de Ibiza"
+    },
+    gancho: "Dalt Vila, el barrio de la Marina y un domingo junto al mar.",
+    fecha_ida: "2027-02-12",
+    fecha_vuelta: "2027-02-14",
+    ida: {
+      origen: "Madrid",
+      destino: "Ibiza",
+      salida: "06:25",
+      llegada: "07:45",
+      aerolinea: "Ryanair (FR394)"
+    },
+    vuelta: {
+      origen: "Ibiza",
+      destino: "Madrid",
+      salida: "22:20",
+      llegada: "23:40",
+      aerolinea: "Ryanair (FR2067)"
+    },
+    precio_vuelos: 51.76,
+    alojamiento: {
+      nombre: "La Bartola Guesthouse",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con litera y baño compartido",
+      precio: null,
+      precio_doble: 131.12,
+      booking_path: "es/colours-ibiza",
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. Impuestos incluidos."
+    },
+    plan: {
+      viernes: "Aterriza a las 07:45 y toma el autobús del aeropuerto o un taxi a Eivissa. Desayuna cerca de Vara de Rey. Haz el registro desde las 14:00 y, con el equipaje resuelto a las 15:00, recorre la Marina y Sa Penya. Termina en el paseo del puerto antes de cenar.",
+      sabado: "Acércate sobre las 09:45 a Vara de Rey. A las 10:07, haz el Free tour por Ibiza Ciudad, que sube a Dalt Vila y pasa por la plaza de la Catedral. Cuando termine, baja hacia la Marina y come cerca del Mercat Vell. A las 15:30, recorre el paseo hacia el puerto. Por libre, entra por el Portal de ses Taules y sube por la plaza de la Vila. La propina del free tour es voluntaria.",
+      domingo: "Deja la habitación y usa la consigna del alojamiento. Hacia las 10:30, recorre el paseo de ses Figueretes. Come cerca del mar, vuelve al centro a por las maletas y toma un taxi hacia las 18:45 para el vuelo de las 22:20."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Ibiza Ciudad",
+        precio: 0,
+        duracion: "Hasta 2 h 30 min",
+        dia: "sabado",
+        horario: "10:07",
+        detalle: "Encuentro en Vara de Rey. El recorrido a pie sube a Dalt Vila. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/ibiza-ciudad/free-tour-ibiza/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:00 a 20:30 en Eivissa, tras el traslado desde el aeropuerto y el registro desde las 14:00.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Qué visitarías primero en Ibiza?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-18"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/white-boat-on-dock-near-buildings-during-daytime-CKSpHJNR93U
+  {
+    slug: "agadir-2027-02-12",
+    ciudad: "Agadir",
+    emoji: "🇲🇦",
+    pais: "Marruecos",
+    iata: "AGA",
+    foto: {
+      url: "https://images.unsplash.com/photo-1630172006681-a0b1d335c9e3",
+      autor: "Hamza Yasri",
+      pie: "Embarcaciones amarradas en la Marina de Agadir"
+    },
+    gancho: "La Corniche, la Marina y las vistas desde la antigua kasbah.",
+    fecha_ida: "2027-02-12",
+    fecha_vuelta: "2027-02-14",
+    ida: {
+      origen: "Madrid",
+      destino: "Agadir",
+      salida: "09:55",
+      llegada: "11:15",
+      aerolinea: "Ryanair (FR3430)"
+    },
+    vuelta: {
+      origen: "Agadir",
+      destino: "Madrid",
+      salida: "17:35",
+      llegada: "20:50",
+      aerolinea: "Ryanair (FR3429)"
+    },
+    precio_vuelos: 49.08,
+    alojamiento: {
+      nombre: "Résidence Hotelière Fleurie",
+      tipo: "alojamiento",
+      habitacion: "Estudio estándar privado con baño y desayuno",
+      precio: null,
+      precio_doble: 158.46,
+      booking_path: "ma/residence-fleurie-agadir",
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. Impuestos incluidos. Desayuno incluido."
+    },
+    plan: {
+      viernes: "Aterriza a las 11:15 y deja margen para el control de entrada. Toma un taxi hasta Talborjt y come antes de hacer el registro desde las 15:00. A las 15:45, baja a la Corniche y sigue a pie hasta la Marina. Quédate a cenar antes de volver al alojamiento.",
+      sabado: "A las 10:00, haz el Tour por Agadir con recogida en el alojamiento. Pasa por la kasbah y el Souk El Had y regresa al alojamiento unas tres horas después. Come por Talborjt y a las 15:30 baja al paseo marítimo. Por libre, toma un taxi a Agadir Oufella por la mañana y vuelve a Talborjt antes de comer.",
+      domingo: "Desayuna, haz la salida y recorre el entorno de la plaza Al Amal si te queda tiempo. Come temprano, recoge el equipaje y sal en taxi hacia las 13:30. Procura llegar a la terminal sobre las 14:30 para el vuelo de las 17:35."
+    },
+    actividades: [
+      {
+        nombre: "Tour por Agadir",
+        precio: 12,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Recogida y regreso en el alojamiento de Agadir. Confirma la hora de recogida indicada para tu hotel.",
+        url: "https://www.civitatis.com/es/agadir/visita-guiada-agadir/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:45 a 21:00, tras el control de entrada, el taxi al centro y el registro desde las 15:00.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Qué visitarías primero en Agadir?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-18"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/cathedral-of-santa-maria-in-palma-JbgVvN7fiUI
+  {
+    slug: "palma-de-mallorca-2027-02-12",
+    ciudad: "Palma de Mallorca",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "PMI",
+    foto: {
+      url: "https://images.unsplash.com/photo-1793013776525-dc2679c3cb34",
+      autor: "Jeffrey Eisen",
+      pie: "La catedral gótica de Santa María de Palma"
+    },
+    gancho: "Un sábado en La Seu y el casco antiguo, con un domingo largo para llegar al Portitxol.",
+    fecha_ida: "2027-02-12",
+    fecha_vuelta: "2027-02-14",
+    ida: {
+      origen: "Madrid",
+      destino: "Palma de Mallorca",
+      salida: "20:00",
+      llegada: "21:30",
+      aerolinea: "Wizz Air Malta (W47403)"
+    },
+    vuelta: {
+      origen: "Palma de Mallorca",
+      destino: "Madrid",
+      salida: "22:25",
+      llegada: "23:45",
+      aerolinea: "Wizz Air Malta (W47404)"
+    },
+    precio_vuelos: 43.87,
+    alojamiento: {
+      nombre: "Turismo de Interior Ca Sa Padrina",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 163.7,
+      booking_path: "es/ca-sa-padrina",
+      nota: "Tarifa pública no reembolsable. Impuestos incluidos. Acuerda el acceso nocturno."
+    },
+    plan: {
+      viernes: "Aterriza a las 21:30 y toma el A1 o un taxi hacia el centro. Acuerda el acceso al alojamiento antes del viaje y deja las maletas al llegar. Cena temprano en el aeropuerto de Madrid o toma algo cerca de la plaza de España si aún hay servicio.",
+      sabado: "Comienza a las 09:15 en el Parc de la Mar. A las 10:00, haz la Visita guiada por la catedral de Palma. Termina en el exterior tras una hora y 45 minutos. Come hacia las 13:30 cerca de la plaza de Cort. A las 15:30, recorre la calle de Sant Feliu y el entorno de la Lonja. Por libre, conserva el paseo junto a La Seu y bordea la Almudaina antes de comer.",
+      domingo: "Al salir, deja el equipaje en la consigna de la Estación Intermodal. A las 10:30, baja al Parc de la Mar y sigue el paseo hacia el Portitxol. Come allí y vuelve al centro por la tarde. Recoge las maletas a partir de las 17:00 y toma el A1 o un taxi hacia las 19:00. El vuelo sale a las 22:25."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por la catedral de Palma",
+        precio: 29,
+        duracion: "1 h 45 min",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en el Portal Mayor de La Seu. Termina en el exterior de la catedral.",
+        url: "https://www.civitatis.com/es/palma-mallorca/visita-guiada-catedral-palma/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Domingo de 10:30 a 17:00. Deja el equipaje en la consigna de la Estación Intermodal y recógelo al final del paseo antes de ir al aeropuerto.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Qué visitarías primero en Palma de Mallorca?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-18"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/guggenheim-museum-bilbao-and-la-salve-bridge-kdkqA1313Es
+  {
+    slug: "bilbao-2027-02-12",
+    ciudad: "Bilbao",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "BIO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1793964323757-644550c56db6",
+      autor: "Ludovic Delot",
+      pie: "El Museo Guggenheim Bilbao junto al puente de La Salve"
+    },
+    gancho: "Una escapada junto a la ría, entre el Casco Viejo y el Guggenheim.",
+    fecha_ida: "2027-02-12",
+    fecha_vuelta: "2027-02-14",
+    ida: {
+      origen: "Madrid",
+      destino: "Bilbao",
+      salida: "07:25",
+      llegada: "08:30",
+      aerolinea: "Iberia (IB429)"
+    },
+    vuelta: {
+      origen: "Bilbao",
+      destino: "Madrid",
+      salida: "21:35",
+      llegada: "22:45",
+      aerolinea: "Iberia (IB440)"
+    },
+    precio_vuelos: 67.025,
+    alojamiento: {
+      nombre: "Zubia Urban Rooms",
+      tipo: "alojamiento",
+      habitacion: "Habitación privada con dos camas y baño compartido",
+      precio: null,
+      precio_doble: 120,
+      booking_path: "es/pension-zubia",
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. Impuestos incluidos."
+    },
+    plan: {
+      viernes: "Aterriza a las 08:30 y toma el A3247 a Bilbao. Desayuna cerca del Arenal y come por el entorno del Mercado de la Ribera. Haz el registro desde las 14:00. Con el equipaje en la habitación, a las 15:00 pasa por la plaza Nueva, cruza el puente del Arenal y sigue por Uribitarte hasta Zubizuri.",
+      sabado: "A las 10:00, empieza la Visita guiada por el Museo Guggenheim Bilbao. Tras entre una hora y media y dos horas, sal al paseo de Abandoibarra. Come cerca de la plaza de Euskadi desde las 13:30 y pasa la tarde entre La Salve y Campo Volantín. Por libre, recorre la ribera hasta la pasarela Pedro Arrupe y vuelve por Deusto.",
+      domingo: "Haz la salida y acuerda dónde dejar las maletas. A las 10:30, recorre el parque de Doña Casilda y la plaza Moyúa. Come en Abando y vuelve a recoger el equipaje. Toma el A3247 o un taxi hacia las 18:15 para el vuelo de las 21:35."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Museo Guggenheim Bilbao",
+        precio: 49,
+        duracion: "1 h 30 min a 2 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en las inmediaciones del Guggenheim. Comprueba el punto exacto del bono. La visita termina en el museo.",
+        url: "https://www.civitatis.com/es/bilbao/tour-museo-guggenheim/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:00 a 20:30 en Bilbao tras el A3247 y el registro desde las 14:00.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Qué visitarías primero en Bilbao?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-18"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-obKiLN1PNy4
+  {
+    slug: "malaga-2027-02-12",
+    ciudad: "Málaga",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "AGP",
+    foto: {
+      url: "https://images.unsplash.com/photo-1615839130954-b17c99090b17",
+      autor: "Fernando Távora",
+      pie: "Vista de Málaga y su puerto desde la Alcazaba"
+    },
+    gancho: "El Soho y el puerto el viernes, con la Alcazaba y el centro histórico el sábado.",
+    fecha_ida: "2027-02-12",
+    fecha_vuelta: "2027-02-14",
+    ida: {
+      origen: "Madrid",
+      destino: "Málaga",
+      salida: "05:45",
+      llegada: "06:50",
+      aerolinea: "Wizz Air Malta (W47851)"
+    },
+    vuelta: {
+      origen: "Málaga",
+      destino: "Madrid",
+      salida: "10:25",
+      llegada: "11:40",
+      aerolinea: "Wizz Air Malta (W47852)"
+    },
+    precio_vuelos: 60.975,
+    alojamiento: {
+      nombre: "ibis budget Málaga Centro",
+      tipo: "hotel",
+      habitacion: "Habitación con dos camas y baño privado",
+      precio: null,
+      precio_doble: 184.5,
+      booking_path: "es/ibis-budget-ma-laga-centro",
+      nota: "Tarifa pública no reembolsable. Impuestos incluidos."
+    },
+    plan: {
+      viernes: "Aterriza a las 06:50 y toma el Cercanías C1 a Centro-Alameda. Desayuna cerca de Atarazanas y come por el Soho. Haz el registro desde las 14:00. Con las maletas resueltas hacia las 14:45, recorre el Palmeral de las Sorpresas, el Muelle Uno y el paseo de la Farola antes de cenar.",
+      sabado: "A las 10:30, empieza la Visita guiada por la alcazaba y el teatro romano junto a la Pirámide de Cristal. Al regresar al centro, come por la plaza de la Merced. A las 15:30, pasea por los jardines del Paseo del Parque y continúa hacia la Malagueta. Por libre, recorre calle Alcazabilla y la plaza del Obispo antes de comer.",
+      domingo: "Deja preparado el equipaje la víspera. Sal alrededor de las 07:30 en taxi o toma el C1 con margen para estar en la terminal hacia las 08:10. El vuelo sale a las 10:25."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por la alcazaba y el teatro romano",
+        precio: 20,
+        duracion: "1 h 30 min a 1 h 45 min",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Encuentro junto a la Pirámide de Cristal, en calle Alcazabilla. Vuelve al centro histórico.",
+        url: "https://www.civitatis.com/es/malaga/visita-alcazaba-teatro-romano/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 14:45 a 20:30 en Málaga tras el Cercanías C1 y dejar las maletas en el hotel desde las 14:00.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Qué visitarías primero en Málaga?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-18"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-and-a-harbor-Ts4LdVLNrrQ
   {
     slug: "oporto-2027-01-08",
@@ -32,7 +702,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "14:35",
       aerolinea: "Ryanair (FR573)"
     },
-    precio_vuelos: 72.425,
+    precio_vuelos: 71.6,
     alojamiento: {
       nombre: "Almada Guest House",
       tipo: "alojamiento",
@@ -68,7 +738,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-17"
+    consultado: "2026-12-18"
   },
   // Fotografía original y licencia: https://unsplash.com/es/fotos/ciudad-con-edificios-de-gran-altura-bajo-cielo-azul-con-nubes-blancas-durante-el-dia-8kswg5VOq2k
   {
@@ -166,7 +836,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "16:40",
       aerolinea: "Wizz Air Malta (W47540)"
     },
-    precio_vuelos: 73.81,
+    precio_vuelos: 71.405,
     alojamiento: {
       nombre: "Hotel RH Jerez Centro",
       tipo: "hotel",
@@ -202,7 +872,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-17"
+    consultado: "2026-12-18"
   },
   // Fotografía original y licencia: https://unsplash.com/es/fotos/ciudad-con-edificios-de-gran-altura-bajo-cielo-azul-con-nubes-blancas-durante-el-dia-8kswg5VOq2k
   {
