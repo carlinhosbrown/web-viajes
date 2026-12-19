@@ -3,6 +3,274 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-beach-from-a-hill-_c7u6T0G5rE
+  {
+    slug: "san-sebastian-2027-01-15",
+    ciudad: "San Sebastián",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "EAS",
+    foto: {
+      url: "https://images.unsplash.com/photo-1636218684783-fb80d7ef7a8e",
+      autor: "David Vives",
+      pie: "Vista de la playa de La Concha y de San Sebastián desde lo alto"
+    },
+    gancho: "La Concha, la Parte Vieja y el paseo de Zurriola desde Gros.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "San Sebastián",
+      salida: "07:30",
+      llegada: "08:40",
+      aerolinea: "Iberia (IB443)"
+    },
+    vuelta: {
+      origen: "San Sebastián",
+      destino: "Madrid",
+      salida: "21:30",
+      llegada: "22:40",
+      aerolinea: "Iberia (IB450)"
+    },
+    precio_vuelos: 59.505,
+    alojamiento: {
+      nombre: "Pensión Aia",
+      tipo: "alojamiento",
+      habitacion: "Habitación privada con dos camas y baño compartido",
+      precio: null,
+      precio_doble: 115,
+      booking_path: "es/pension-aia",
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. Impuestos incluidos."
+    },
+    plan: {
+      viernes: "Aterriza a las 08:40 en Hondarribia. Toma un autobús de Lurraldebus o un taxi hacia Donostia. Come en Gros y haz el registro desde las 14:00. Con el equipaje resuelto a las 15:00, sal por el paseo de Zurriola, cruza el puente del Kursaal y recorre el paseo de La Concha antes de cenar por el Centro.",
+      sabado: "A las 09:30, cruza el puente de Zurriola hacia el Boulevard. A las 10:00, haz la Visita guiada por San Sebastián, que empieza junto a la oficina de turismo y termina en el centro tras una hora y media. Come de pintxos hacia las 13:15 en el entorno de la plaza de la Constitución. A las 15:30, sigue desde el puerto hacia el Paseo Nuevo. Por libre, recorre la iglesia de San Vicente, la calle 31 de Agosto y el puerto.",
+      domingo: "Acuerda con la pensión dónde dejar el equipaje después de salir o utiliza una consigna del centro. A las 10:30, pasea por los jardines de Miramar y sigue a Ondarreta. Come en el Antiguo y vuelve a Gros para recoger las maletas. Sal hacia el aeropuerto alrededor de las 18:00 para el vuelo de las 21:30."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por San Sebastián",
+        precio: 12,
+        duracion: "1 h 30 min",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en Alameda del Boulevard, 8, junto a la oficina de turismo. El recorrido a pie acaba en el centro.",
+        url: "https://www.civitatis.com/es/san-sebastian/visita-guiada-san-sebastian/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:00 a 20:30, tras el traslado desde Hondarribia y dejar el equipaje en la pensión, que admite el registro desde las 14:00.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en San Sebastián?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-19"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-beach-from-a-hill-_c7u6T0G5rE
+  {
+    slug: "san-sebastian-2027-01-29",
+    ciudad: "San Sebastián",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "EAS",
+    foto: {
+      url: "https://images.unsplash.com/photo-1636218684783-fb80d7ef7a8e",
+      autor: "David Vives",
+      pie: "Vista de la playa de La Concha y de San Sebastián desde lo alto"
+    },
+    gancho: "La Concha, la Parte Vieja y el paseo de Zurriola desde Gros.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "San Sebastián",
+      salida: "07:30",
+      llegada: "08:40",
+      aerolinea: "Iberia (IB443)"
+    },
+    vuelta: {
+      origen: "San Sebastián",
+      destino: "Madrid",
+      salida: "21:30",
+      llegada: "22:40",
+      aerolinea: "Iberia (IB450)"
+    },
+    precio_vuelos: 59.57,
+    alojamiento: {
+      nombre: "Pensión Aia",
+      tipo: "alojamiento",
+      habitacion: "Habitación privada con dos camas y baño compartido",
+      precio: null,
+      precio_doble: 115,
+      booking_path: "es/pension-aia",
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. Impuestos incluidos."
+    },
+    plan: {
+      viernes: "Aterriza a las 08:40 en Hondarribia. Toma un autobús de Lurraldebus o un taxi hacia Donostia. Come en Gros y haz el registro desde las 14:00. Con el equipaje resuelto a las 15:00, sal por el paseo de Zurriola, cruza el puente del Kursaal y recorre el paseo de La Concha antes de cenar por el Centro.",
+      sabado: "A las 09:30, cruza el puente de Zurriola hacia el Boulevard. A las 10:00, haz la Visita guiada por San Sebastián, que empieza junto a la oficina de turismo y termina en el centro tras una hora y media. Come de pintxos hacia las 13:15 en el entorno de la plaza de la Constitución. A las 15:30, sigue desde el puerto hacia el Paseo Nuevo. Por libre, recorre la iglesia de San Vicente, la calle 31 de Agosto y el puerto.",
+      domingo: "Acuerda con la pensión dónde dejar el equipaje después de salir o utiliza una consigna del centro. A las 10:30, pasea por los jardines de Miramar y sigue a Ondarreta. Come en el Antiguo y vuelve a Gros para recoger las maletas. Sal hacia el aeropuerto alrededor de las 18:00 para el vuelo de las 21:30."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por San Sebastián",
+        precio: 12,
+        duracion: "1 h 30 min",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en Alameda del Boulevard, 8, junto a la oficina de turismo. El recorrido a pie acaba en el centro.",
+        url: "https://www.civitatis.com/es/san-sebastian/visita-guiada-san-sebastian/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:00 a 20:30, tras el traslado desde Hondarribia y dejar el equipaje en la pensión, que admite el registro desde las 14:00.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en San Sebastián?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-19"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-beach-with-buildings-in-the-background-V5u38qfHZ7I
+  {
+    slug: "a-coruna-2027-01-15",
+    ciudad: "A Coruña",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "LCG",
+    foto: {
+      url: "https://images.unsplash.com/photo-1679429652348-2c8207bb8226",
+      autor: "Vladan Raznatovic",
+      pie: "La playa urbana y la fachada marítima de A Coruña"
+    },
+    gancho: "Riazor y la Ciudad Vieja el sábado, con tiempo para las galerías de la Marina desde el viernes.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "A Coruña",
+      salida: "07:20",
+      llegada: "08:40",
+      aerolinea: "Iberia (IB453)"
+    },
+    vuelta: {
+      origen: "A Coruña",
+      destino: "Madrid",
+      salida: "13:40",
+      llegada: "15:00",
+      aerolinea: "Iberia (IB458)"
+    },
+    precio_vuelos: 60.09,
+    alojamiento: {
+      nombre: "Exe Coruña",
+      tipo: "hotel",
+      habitacion: "Habitación doble o con dos camas y baño privado",
+      precio: null,
+      precio_doble: 148.8,
+      booking_path: "es/exe-coruna",
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. Impuestos incluidos."
+    },
+    plan: {
+      viernes: "Aterriza a las 08:40 y toma el A4 o un taxi hacia la ciudad. Desayuna en Cuatro Caminos y come por el entorno de la plaza de Lugo. Tras el registro desde las 15:00, empieza a las 15:45 en la Marina. Recorre sus galerías, pasa por María Pita y cena por la calle de la Estrella.",
+      sabado: "A las 10:00, toma un bus o taxi hacia la Torre de Hércules y recorre los senderos del parque escultórico. Come hacia las 13:30 por la plaza de Pontevedra. A las 17:30, realiza la visita guiada de la Entrada a MEGA: Mundo Estrella Galicia y, al acabar, cena por Cuatro Caminos. Por libre, sustituye la visita por el paseo de Riazor a Orzán.",
+      domingo: "Desayuna cerca del hotel y, si te apetece, pasea por la plaza de Lugo a las 09:30. Vuelve para hacer la salida y sal en taxi hacia el aeropuerto sobre las 10:45. Procura estar en la terminal hacia las 11:30 para el vuelo de las 13:40."
+    },
+    actividades: [
+      {
+        nombre: "Entrada a MEGA: Mundo Estrella Galicia",
+        precio: 33.5,
+        duracion: "1 h 45 min aprox.",
+        dia: "sabado",
+        horario: "17:30",
+        detalle: "Visita guiada en el museo MEGA de A Coruña. El recorrido termina en el museo.",
+        url: "https://www.civitatis.com/es/la-coruna/entrada-mega-mundo-estrella-galicia/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:45 a 20:45 después del traslado desde Alvedro y el registro en el hotel desde las 15:00.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en A Coruña?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-19"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/milan-cathedral-and-piazza-del-duomo-with-people-v_nRFtoUWdk
+  {
+    slug: "milan-2027-02-05",
+    ciudad: "Milán",
+    emoji: "🇮🇹",
+    pais: "Italia",
+    iata: "MXP",
+    foto: {
+      url: "https://images.unsplash.com/photo-1766475341256-689f4f6ef4cf",
+      autor: "Paulo De Jesus",
+      pie: "La catedral de Milán y la Piazza del Duomo"
+    },
+    gancho: "Duomo y Brera el sábado, con un domingo para el castillo y el parque Sempione.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Milán-Malpensa",
+      salida: "13:00",
+      llegada: "15:15",
+      aerolinea: "Wizz Air Malta (W46460)"
+    },
+    vuelta: {
+      origen: "Milán-Malpensa",
+      destino: "Madrid",
+      salida: "19:55",
+      llegada: "22:25",
+      aerolinea: "Wizz Air Malta (W46313)"
+    },
+    precio_vuelos: 67.28,
+    alojamiento: {
+      nombre: "B&B Hotel Milano Sesto Marelli",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 186,
+      booking_path: "it/b-amp-b-milano-sesto-marelli",
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado en Booking. Impuestos incluidos."
+    },
+    plan: {
+      viernes: "Aterriza en Malpensa a las 15:15. Toma el Malpensa Express hasta Milano Centrale y continúa en metro con transbordo a la M1 o en taxi al hotel en Sesto Marelli. Haz el registro y deja el equipaje con calma. Hacia las 19:30, cena en torno a Viale Monza o acércate en metro a Porta Venezia.",
+      sabado: "A las 10:00, recorre la Galleria Vittorio Emanuele II y la Piazza della Scala. Come hacia las 13:00 cerca de la Piazza del Duomo. A las 15:15, haz el Tour por la Catedral de Milán + Terrazas, en la modalidad con guía en las terrazas. Tras unas dos horas, quédate a tomar un café o a cenar en Brera. Por libre, recorre la plaza, el exterior del Duomo y Via Brera.",
+      domingo: "Haz la salida y deja las maletas en la consigna de Milano Centrale antes de las 10:15. A las 10:30, empieza por la Piazza Castello y bordea el parque Sempione hasta el Arco della Pace. Come por la zona y vuelve a la estación tras las 15:30. Recoge el equipaje y toma un Malpensa Express con margen para llegar a la terminal hacia las 17:30 para el vuelo de las 19:55."
+    },
+    actividades: [
+      {
+        nombre: "Tour por la Catedral de Milán + Terrazas",
+        precio: 61,
+        duracion: "2 horas aprox.",
+        dia: "sabado",
+        horario: "15:15",
+        detalle: "Modalidad con guía también en las terrazas. Encuentro en la tienda Mondadori Duomo, salvo indicación distinta en la confirmación. Termina en el Duomo.",
+        url: "https://www.civitatis.com/es/milan/tour-catedral-milan-terrazas/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Domingo de 10:30 a 15:30 con el equipaje en la consigna de Milano Centrale. Recogida después para salir en el Malpensa Express.",
+      "El botón de vuelos abre la búsqueda para dos adultos en la ruta y las fechas de la ficha."
+    ],
+    pregunta: "¿Por dónde empezarías tu fin de semana en Milán?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-19"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/black-and-white-cityscape-with-cloudy-sky-NzL_69EXMTg
   {
     slug: "tanger-2027-02-12",
@@ -1305,13 +1573,13 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:35",
       aerolinea: "Ryanair (FR155)"
     },
-    precio_vuelos: 69.5,
+    precio_vuelos: 63.5,
     alojamiento: {
       nombre: "ibis Bristol Centre",
       tipo: "hotel",
       habitacion: "Habitación doble con baño privado",
       precio: null,
-      precio_doble: 197.47,
+      precio_doble: 195.7,
       nota: "Tarifa pública no reembolsable. IVA incluido.",
       booking_path: "gb/ibis-bristol-centre"
     },
@@ -1341,7 +1609,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-16"
+    consultado: "2026-12-19"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/guggenheim-museum-bilbao-and-la-salve-bridge-kdkqA1313Es
   {
@@ -1506,7 +1774,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "14:35",
       aerolinea: "Ryanair (FR573)"
     },
-    precio_vuelos: 75,
+    precio_vuelos: 61.58,
     alojamiento: {
       nombre: "Blue Hotel Oporto",
       tipo: "alojamiento",
@@ -1542,7 +1810,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-15"
+    consultado: "2026-12-19"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-large-crowd-of-people-in-a-city-square-HcW3qvCaYBc
   {
