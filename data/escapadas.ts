@@ -3,6 +3,74 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/panoramic-view-of-a-coastal-city-with-a-harbor-FfZDlmI8jgQ
+  {
+    slug: "malta-2027-01-29",
+    ciudad: "Malta",
+    emoji: "🇲🇹",
+    pais: "Malta",
+    iata: "MLA",
+    foto: {
+      url: "https://images.unsplash.com/photo-1756641157225-4a6517e48973",
+      autor: "Massimiliano Morosinotto",
+      pie: "Panorámica de La Valeta y su puerto"
+    },
+    gancho: "Los puertos de La Valeta y una mañana sin equipaje frente al mar en Sliema.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Malta",
+      salida: "21:35",
+      llegada: "00:15",
+      aerolinea: "Ryanair (FR5382)"
+    },
+    vuelta: {
+      origen: "Malta",
+      destino: "Madrid",
+      salida: "16:25",
+      llegada: "19:20",
+      aerolinea: "Ryanair (FR268)"
+    },
+    precio_vuelos: 73.445,
+    alojamiento: {
+      nombre: "Plaza Regency Hotels",
+      tipo: "hotel",
+      habitacion: "Habitación doble estándar frente al mar con baño privado",
+      precio: null,
+      precio_doble: 172,
+      nota: "Tarifa pública con desayuno, registro tardío y cancelación gratuita antes del 26 de enero. Impuestos y cargos incluidos.",
+      booking_path: "mt/plaza-plaza-regency-hotels"
+    },
+    plan: {
+      viernes: "El vuelo sale a las 21:35 y aterriza a las 00:15 del sábado. Reserva la habitación desde el viernes y avisa al hotel de que llegarás de madrugada. Tras salir de la terminal, toma un taxi hasta el hotel en Tower Road. La recepción funciona las 24 horas y la tarifa incluye el registro tardío.",
+      sabado: "A las 09:45, ve hacia el paseo de Triq Ix-Xatt para embarcar a las 10:30 en el Crucero por los puertos de La Valeta. Dura 1 hora y media y regresa al mismo muelle de Sliema. Después toma el ferry a La Valeta y come sobre las 13:15 en el mercado Is-Suq tal-Belt. A las 15:00, acércate a los Jardines Upper Barrakka y sigue por Republic Street hasta la plaza de San Jorge antes de volver a Sliema. Por libre, cruza a La Valeta a media mañana y empieza por la Fuente de los Tritones y la entrada del Parlamento.",
+      domingo: "Después de desayunar, deja la habitación y guarda el equipaje en recepción. De 08:15 a 12:55 tienes tiempo para recorrer Balluta Bay, acercarte a Spinola Bay y volver por el paseo de Sliema, con una parada para comer algo cerca de Balluta sobre las 12:00. Recoge las maletas a partir de las 12:55. Reserva un taxi para las 13:15 y calcula hasta 45 minutos para llegar a la terminal con más de dos horas de margen antes del vuelo de las 16:25."
+    },
+    actividades: [
+      {
+        nombre: "Crucero por los puertos de La Valeta",
+        precio: 20,
+        duracion: "1 hora y 30 minutos",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Salida y regreso en Triq Ix-Xatt, paseo marítimo de Sliema. Comentarios a bordo en inglés.",
+        url: "https://www.civitatis.com/es/sliema/crucero-puertos-malta/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "La ida aterriza el sábado 30 a las 00:15. El hotel se reserva desde el viernes 29.",
+      "El domingo deja 4 horas y 40 minutos en Sliema, con las maletas en recepción y el taxi reservado para las 13:15.",
+      "Tarifa aérea Basic con un artículo personal por viajero. El botón de vuelos abre una búsqueda para las fechas y aeropuertos de la ficha."
+    ],
+    pregunta: "¿Qué parte del puerto recorrerías primero?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-20"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-beach-from-a-hill-_c7u6T0G5rE
   {
     slug: "san-sebastian-2027-01-15",
@@ -1774,7 +1842,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "14:35",
       aerolinea: "Ryanair (FR573)"
     },
-    precio_vuelos: 61.58,
+    precio_vuelos: 58.495,
     alojamiento: {
       nombre: "Blue Hotel Oporto",
       tipo: "alojamiento",
@@ -1810,7 +1878,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-19"
+    consultado: "2026-12-20"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-large-crowd-of-people-in-a-city-square-HcW3qvCaYBc
   {
