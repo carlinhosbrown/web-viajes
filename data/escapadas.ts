@@ -3,6 +3,73 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/a-sandy-beach-with-buildings-in-the-background-CEpZb5INBzg
+  {
+    slug: "arrecife-2027-02-05",
+    ciudad: "Arrecife",
+    emoji: "🇮🇨",
+    pais: "España",
+    iata: "ACE",
+    foto: {
+      url: "https://images.unsplash.com/photo-1674405979203-e163d04df4ff",
+      autor: "Lothar Boris Piltz",
+      pie: "Playa urbana de Arrecife con la ciudad al fondo"
+    },
+    gancho: "La costa de Arrecife el viernes y los volcanes de Timanfaya el sábado.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Lanzarote",
+      salida: "06:20",
+      llegada: "08:05",
+      aerolinea: "Ryanair (FR2015)"
+    },
+    vuelta: {
+      origen: "Lanzarote",
+      destino: "Madrid",
+      salida: "08:35",
+      llegada: "12:10",
+      aerolinea: "Ryanair (FR2018)"
+    },
+    precio_vuelos: 66.46,
+    alojamiento: {
+      nombre: "Hostal Residencia Cardona",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble de dos camas con baño privado",
+      precio: null,
+      precio_doble: 180,
+      nota: "Tarifa pública con cancelación gratuita antes del 2 de febrero. IVA incluido.",
+      booking_path: "es/residencia-cardona"
+    },
+    plan: {
+      viernes: "Aterriza a las 08:05 y toma un taxi hasta Arrecife. Si llegas antes de que abra el registro, puedes desayunar cerca de El Reducto y consultar la consigna del hostal. Haz el registro desde las 14:00. De 14:45 a 19:45, ya sin equipaje, recorre El Reducto y el paseo marítimo hacia el Puente de las Bolas, rodea el Castillo de San Gabriel por el exterior y termina con un paseo y una cena temprana en el entorno del Charco de San Ginés.",
+      sabado: "La Excursión al Parque Nacional de Timanfaya anuncia recogida en Arrecife sobre las 08:30 y regreso a la zona sobre las 13:45. Sigue la hora y el punto que indique el operador. Al volver, come hacia las 14:30 junto al Charco de San Ginés. A media tarde, enlaza la plaza de Las Palmas con la calle León y Castillo antes de volver al hostal. Por libre, empieza a las 10:30 por la Marina Lanzarote y sigue junto al puerto hasta el exterior del Castillo de San José. Regresa hacia el Charco para comer.",
+      domingo: "Prepara el equipaje el sábado y acuerda la salida con la recepción de 24 horas. Reserva un taxi para las 06:00 y calcula llegar a la terminal hacia las 06:25 para el vuelo de las 08:35."
+    },
+    actividades: [
+      {
+        nombre: "Excursión al Parque Nacional de Timanfaya",
+        precio: 59,
+        duracion: "4 a 6 horas según recogida",
+        dia: "sabado",
+        horario: "08:30–13:45 aprox. desde Arrecife",
+        detalle: "Recogida y regreso en la zona de Arrecife. El operador confirma el punto y la hora exactos tras reservar.",
+        url: "https://www.civitatis.com/es/arrecife/excursion-expres-sur-lanzarote/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes deja cinco horas seguidas en Arrecife, de 14:45 a 19:45, con el equipaje en la habitación.",
+      "Tarifa aérea pública con una pieza pequeña por persona. El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por la costa de Arrecife o por los volcanes?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-21"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/panoramic-view-of-a-coastal-city-with-a-harbor-FfZDlmI8jgQ
   {
     slug: "malta-2027-01-29",
@@ -368,7 +435,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "09:30",
       aerolinea: "Ryanair (FR3877)"
     },
-    precio_vuelos: 46.865,
+    precio_vuelos: 45.45,
     alojamiento: {
       nombre: "Nezha Hotel",
       tipo: "hotel",
@@ -404,7 +471,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-18"
+    consultado: "2026-12-21"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/wet-street-lined-with-trees-and-shops-after-rain-ImwipaeWZcA
   {
