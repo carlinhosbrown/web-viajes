@@ -3,6 +3,277 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
+  {
+    slug: "londres-2027-01-15",
+    ciudad: "Londres",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "STN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1529850494847-05b7e590e91f",
+      autor: "Viktor Forgacs",
+      pie: "Tower Bridge sobre el Támesis al anochecer"
+    },
+    gancho: "Brick Lane el viernes y la City a pie el sábado.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Londres-Stansted",
+      salida: "12:00",
+      llegada: "13:30",
+      aerolinea: "Ryanair (FR2629)"
+    },
+    vuelta: {
+      origen: "Londres-Stansted",
+      destino: "Madrid",
+      salida: "07:45",
+      llegada: "11:15",
+      aerolinea: "Ryanair (FR2628)"
+    },
+    precio_vuelos: 56.685,
+    alojamiento: {
+      nombre: "City Lodge London",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 128.86,
+      nota: "Tarifa pública no reembolsable, con IVA incluido.",
+      booking_path: "gb/kings-arms-guest-house"
+    },
+    plan: {
+      viernes: "Aterriza a las 13:30. Deja margen para el control de entrada y toma el A9 de las 15:05 hacia Bow Church. Tras el registro y con las maletas en el hotel, toma la District line en Bow Road. Desde las 16:45, recorre Brick Lane y sus murales, sigue hacia Redchurch Street y cena en Shoreditch antes de volver sobre las 21:45.",
+      sabado: "Toma la District line hasta Tower Hill y llega sobre las 09:45 para el Free tour por La City de Londres de las 10:00. El recorrido de tres horas acaba junto a la catedral de San Pablo. Cruza el Millennium Bridge y come sobre las 13:45 en Borough Market. A las 15:30, vuelve por Bankside hasta la Tate Modern y su paseo junto al río. Por libre, empieza en el exterior de la Torre de Londres y pasa por Leadenhall Market antes de cruzar el Támesis.",
+      domingo: "Prepara el equipaje el sábado y acuerda la salida de madrugada con recepción. Ve a las 03:05 a la parada A de Bow Church para tomar el autocar A9 de las 03:20. Llega a la estación de autocares de Stansted sobre las 04:25 y pasa a la terminal con margen para el vuelo de las 07:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por La City de Londres",
+        precio: 0,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en la estación de Tower Hill. Termina junto a la catedral de San Pablo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/londres/tour-londres-antiguo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 16:45 a 21:45 en Brick Lane y Shoreditch, con el equipaje ya en el hotel.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Te quedas con los murales de Brick Lane o con el paseo junto al Támesis?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-22"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-beach-with-buildings-in-the-background-V5u38qfHZ7I
+  {
+    slug: "a-coruna-2027-01-22",
+    ciudad: "A Coruña",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "LCG",
+    foto: {
+      url: "https://images.unsplash.com/photo-1679429652348-2c8207bb8226",
+      autor: "Vladan Raznatovic",
+      pie: "La playa urbana y la fachada marítima de A Coruña"
+    },
+    gancho: "Dos noches para recorrer Riazor, la Ciudad Vieja y el paseo de la Torre de Hércules.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "A Coruña",
+      salida: "07:20",
+      llegada: "08:40",
+      aerolinea: "Iberia (IB453)"
+    },
+    vuelta: {
+      origen: "A Coruña",
+      destino: "Madrid",
+      salida: "09:20",
+      llegada: "10:40",
+      aerolinea: "Iberia (IB454)"
+    },
+    precio_vuelos: 60.075,
+    alojamiento: {
+      nombre: "Exe Coruña",
+      tipo: "hotel",
+      habitacion: "Habitación doble o con dos camas y baño privado",
+      precio: null,
+      precio_doble: 134.8,
+      nota: "Tarifa pública no reembolsable. IVA y tasa municipal incluidos.",
+      booking_path: "es/exe-coruna"
+    },
+    plan: {
+      viernes: "Aterriza a las 08:40. Toma un taxi a Cuatro Caminos y pregunta por la consigna si llegas antes del registro. Come cerca del hotel y haz el registro desde las 15:00. Ya sin equipaje, dirígete a Riazor sobre las 15:45 y sigue a pie por el Orzán. Termina la tarde entre la plaza de Pontevedra y la rúa Galera, donde puedes cenar hacia las 19:45.",
+      sabado: "A las 11:15, llega a la plaza del Obelisco para el Free tour por el centro histórico de La Coruña de las 11:30. Dura dos horas y acaba junto a la playa del Orzán. Come cerca de la plaza de España hacia las 14:00 y dedica la tarde al entorno de la Torre de Hércules y su parque escultórico. Por libre, cambia el tour por las galerías de la Marina y la plaza de María Pita antes de comer.",
+      domingo: "Deja lista la mochila la víspera y reserva un taxi sobre las 06:45 para llegar a Alvedro hacia las 07:10. El vuelo despega a las 09:20."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por el centro histórico de La Coruña",
+        precio: 0,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:30",
+        detalle: "Punto de encuentro anunciado en la plaza del Obelisco y final en el Orzán. Confirma la ubicación indicada en tu reserva. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/la-coruna/free-tour-coruna/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:45 a 20:45 entre Riazor, Orzán y la rúa Galera, tras dejar el equipaje en el hotel.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por Riazor o por la Ciudad Vieja?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-22"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
+  {
+    slug: "londres-2027-01-22",
+    ciudad: "Londres",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "STN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1529850494847-05b7e590e91f",
+      autor: "Viktor Forgacs",
+      pie: "Tower Bridge sobre el Támesis al anochecer"
+    },
+    gancho: "Una noche en Shoreditch y un sábado entre la City y el Támesis.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Londres-Stansted",
+      salida: "13:15",
+      llegada: "14:45",
+      aerolinea: "Ryanair (FR348)"
+    },
+    vuelta: {
+      origen: "Londres-Stansted",
+      destino: "Madrid",
+      salida: "07:45",
+      llegada: "11:15",
+      aerolinea: "Ryanair (FR2628)"
+    },
+    precio_vuelos: 63.32,
+    alojamiento: {
+      nombre: "City Lodge London",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 128.86,
+      nota: "Tarifa pública no reembolsable, con IVA incluido.",
+      booking_path: "gb/kings-arms-guest-house"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:45. Deja una hora y cuarenta minutos hasta el A9 de las 16:25, que tiene parada en Bow Church a las 17:20. Haz el registro y deja el equipaje en City Lodge antes de ir desde Bow Road a Aldgate East. De 18:15 a 22:55, recorre los murales de Brick Lane y Redchurch Street, cena en Dishoom Shoreditch y, si te apetece, reserva una partida hacia las 21:30 en All Star Lanes Brick Lane. Regresa al hotel en metro o taxi.",
+      sabado: "Toma la District line hasta Tower Hill y llega sobre las 09:45 para el Free tour por La City de Londres de las 10:00. El recorrido de tres horas acaba junto a la catedral de San Pablo. Cruza el Millennium Bridge y come sobre las 13:45 en Borough Market. A las 15:30, vuelve por Bankside hasta la Tate Modern y su paseo junto al río. Por libre, empieza en el exterior de la Torre de Londres y pasa por Leadenhall Market antes de cruzar el Támesis.",
+      domingo: "Prepara el equipaje el sábado y acuerda la salida de madrugada con recepción. Ve a las 03:05 a la parada A de Bow Church para tomar el autocar A9 de las 03:20. Llega a la estación de autocares de Stansted sobre las 04:25 y pasa a la terminal con margen para el vuelo de las 07:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por La City de Londres",
+        precio: 0,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en la estación de Tower Hill. Termina junto a la catedral de San Pablo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/londres/tour-londres-antiguo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 18:15 a 22:55 en Brick Lane y Shoreditch, después del A9 a Bow Church y del registro.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Te quedas con los murales de Brick Lane o con el paseo junto al Támesis?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-22"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
+  {
+    slug: "londres-2027-01-29",
+    ciudad: "Londres",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "STN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1529850494847-05b7e590e91f",
+      autor: "Viktor Forgacs",
+      pie: "Tower Bridge sobre el Támesis al anochecer"
+    },
+    gancho: "Una noche en Shoreditch y un sábado entre la City y el Támesis.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Londres-Stansted",
+      salida: "13:15",
+      llegada: "14:45",
+      aerolinea: "Ryanair (FR348)"
+    },
+    vuelta: {
+      origen: "Londres-Stansted",
+      destino: "Madrid",
+      salida: "07:45",
+      llegada: "11:15",
+      aerolinea: "Ryanair (FR2628)"
+    },
+    precio_vuelos: 63.885,
+    alojamiento: {
+      nombre: "City Lodge London",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 128.86,
+      nota: "Tarifa pública no reembolsable, con IVA incluido.",
+      booking_path: "gb/kings-arms-guest-house"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:45. Deja una hora y cuarenta minutos hasta el A9 de las 16:25, que tiene parada en Bow Church a las 17:20. Haz el registro y deja el equipaje en City Lodge antes de ir desde Bow Road a Aldgate East. De 18:15 a 22:55, recorre los murales de Brick Lane y Redchurch Street, cena en Dishoom Shoreditch y, si te apetece, reserva una partida hacia las 21:30 en All Star Lanes Brick Lane. Regresa al hotel en metro o taxi.",
+      sabado: "Toma la District line hasta Tower Hill y llega sobre las 09:45 para el Free tour por La City de Londres de las 10:00. El recorrido de tres horas acaba junto a la catedral de San Pablo. Cruza el Millennium Bridge y come sobre las 13:45 en Borough Market. A las 15:30, vuelve por Bankside hasta la Tate Modern y su paseo junto al río. Por libre, empieza en el exterior de la Torre de Londres y pasa por Leadenhall Market antes de cruzar el Támesis.",
+      domingo: "Prepara el equipaje el sábado y acuerda la salida de madrugada con recepción. Ve a las 03:05 a la parada A de Bow Church para tomar el autocar A9 de las 03:20. Llega a la estación de autocares de Stansted sobre las 04:25 y pasa a la terminal con margen para el vuelo de las 07:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por La City de Londres",
+        precio: 0,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en la estación de Tower Hill. Termina junto a la catedral de San Pablo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/londres/tour-londres-antiguo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 18:15 a 22:55 en Brick Lane y Shoreditch, después del A9 a Bow Church y del registro.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Te quedas con los murales de Brick Lane o con el paseo junto al Támesis?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-22"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/a-sandy-beach-with-buildings-in-the-background-CEpZb5INBzg
   {
     slug: "arrecife-2027-02-05",
@@ -1239,7 +1510,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "16:40",
       aerolinea: "Wizz Air Malta (W47540)"
     },
-    precio_vuelos: 71.405,
+    precio_vuelos: 66.97,
     alojamiento: {
       nombre: "Hotel RH Jerez Centro",
       tipo: "hotel",
@@ -1275,7 +1546,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-18"
+    consultado: "2026-12-22"
   },
   // Fotografía original y licencia: https://unsplash.com/es/fotos/ciudad-con-edificios-de-gran-altura-bajo-cielo-azul-con-nubes-blancas-durante-el-dia-8kswg5VOq2k
   {
@@ -1708,13 +1979,13 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:35",
       aerolinea: "Ryanair (FR155)"
     },
-    precio_vuelos: 63.5,
+    precio_vuelos: 63,
     alojamiento: {
       nombre: "ibis Bristol Centre",
       tipo: "hotel",
       habitacion: "Habitación doble con baño privado",
       precio: null,
-      precio_doble: 195.7,
+      precio_doble: 195.15,
       nota: "Tarifa pública no reembolsable. IVA incluido.",
       booking_path: "gb/ibis-bristol-centre"
     },
@@ -1744,7 +2015,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-19"
+    consultado: "2026-12-22"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/guggenheim-museum-bilbao-and-la-salve-bridge-kdkqA1313Es
   {
