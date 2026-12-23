@@ -3,6 +3,343 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/guggenheim-museum-bilbao-and-la-salve-bridge-kdkqA1313Es
+  {
+    slug: "bilbao-2027-01-01",
+    ciudad: "Bilbao",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "BIO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1793964323757-644550c56db6",
+      autor: "Ludovic Delot",
+      pie: "El Museo Guggenheim Bilbao junto al puente de La Salve"
+    },
+    gancho: "Arranca el año junto a la ría y dedica el sábado a las Siete Calles.",
+    fecha_ida: "2027-01-01",
+    fecha_vuelta: "2027-01-03",
+    ida: {
+      origen: "Madrid",
+      destino: "Bilbao",
+      salida: "07:25",
+      llegada: "08:30",
+      aerolinea: "Iberia (IB429)"
+    },
+    vuelta: {
+      origen: "Bilbao",
+      destino: "Madrid",
+      salida: "21:35",
+      llegada: "22:45",
+      aerolinea: "Iberia (IB440)"
+    },
+    precio_vuelos: 60.255,
+    alojamiento: {
+      nombre: "Pensión Arias",
+      tipo: "alojamiento",
+      habitacion: "Habitación privada con dos camas y baño compartido",
+      precio: null,
+      precio_doble: 122.4,
+      nota: "Tarifa pública con cancelación gratuita antes del 27 de diciembre. Impuestos y cargos incluidos.",
+      booking_path: "es/pension-arias"
+    },
+    plan: {
+      viernes: "Llega a las 08:30 y ve en el A3247 a Bilbao Intermodal. La estación dispone de consigna para dejar la mochila hasta el registro de las 16:00. Tras descansar y dejar las maletas en la habitación, sal hacia las 16:45 a recorrer el parque de Doña Casilda y la ribera de Abandoibarra hasta el exterior del Guggenheim. Cena hacia las 20:00 en Indautxu y reserva mesa por ser festivo.",
+      sabado: "A las 10:30, haz el Free tour por Bilbao desde la plaza del Arriaga. Dedica unas dos horas y media a las Siete Calles y lugares como Santiago y el Mercado de la Ribera. Al acabar, come en el Casco Viejo y, hacia las 15:30, sube por Mallona al parque de Etxebarria. Por libre, recorre la Ribera, la plaza Nueva y la plaza del Arriaga.",
+      domingo: "Tras la salida de la pensión, deja el equipaje en la consigna de Bilbao Intermodal. Hacia las 11:15, pasea por los jardines de Albia y sigue hacia el puente Zubizuri. Come sobre las 14:00 en el Ensanche y después recorre la Gran Vía hasta la plaza Moyúa. Vuelve a Intermodal hacia las 17:45 para recoger las maletas y tomar el A3247 con margen para llegar a la terminal hacia las 19:00."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Bilbao",
+        precio: 0,
+        duracion: "2 horas y 30 minutos",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Encuentro anunciado en la plaza del Arriaga. Recorrido por el Casco Viejo y el entorno de la Ribera. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El domingo deja de 11:15 a 17:30, con el equipaje en la consigna de Bilbao Intermodal.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Prefieres las Siete Calles o la ribera de Abandoibarra?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-23"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-large-circular-structure-with-columns-and-a-circular-arch-cl2hhh7gwyQ
+  {
+    slug: "pamplona-2027-01-01",
+    ciudad: "Pamplona",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "PNA",
+    foto: {
+      url: "https://images.unsplash.com/photo-1663843913976-17a60f949a08",
+      autor: "Hans-Jürgen Weinhardt",
+      pie: "El quiosco de música de la plaza del Castillo, en Pamplona"
+    },
+    gancho: "La Ciudadela, las murallas y los cafés de la plaza del Castillo.",
+    fecha_ida: "2027-01-01",
+    fecha_vuelta: "2027-01-03",
+    ida: {
+      origen: "Madrid",
+      destino: "Pamplona",
+      salida: "09:05",
+      llegada: "10:10",
+      aerolinea: "Iberia, operado por Air Nostrum (IB1049)"
+    },
+    vuelta: {
+      origen: "Pamplona",
+      destino: "Madrid",
+      salida: "21:55",
+      llegada: "23:00",
+      aerolinea: "Iberia, operado por Air Nostrum (IB1056)"
+    },
+    precio_vuelos: 60.485,
+    alojamiento: {
+      nombre: "Hotel Castillo de Javier",
+      tipo: "hotel",
+      habitacion: "Habitación doble o con dos camas y baño privado",
+      precio: null,
+      precio_doble: 175.78,
+      nota: "Tarifa pública no reembolsable. Impuestos incluidos.",
+      booking_path: "es/castillo-de-javier"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 10:10, toma un taxi hasta el casco antiguo. Deja el equipaje en el hotel si llegas antes del registro de las 14:00. A partir de las 15:00, ve desde la plaza del Castillo hasta la plaza Consistorial y sigue por la calle Mayor hasta el paseo de Sarasate. Reserva mesa para cenar hacia las 19:30 por ser festivo.",
+      sabado: "Llega a la Ciudadela a las 10:15 para el Free tour por Pamplona de las 10:30. El recorrido dura unas dos horas y termina junto a la plaza de Toros. Come hacia las 13:15 en el entorno de la calle Estafeta. A las 15:30, sube al Rincón del Caballo Blanco y recorre el paseo de ronda. Por libre, enlaza la plaza Consistorial con la fachada de la Catedral antes de comer.",
+      domingo: "Al hacer la salida, deja las maletas en la consigna del hotel. A las 11:00, baja por el Portal de Francia hacia el paseo del Arga y regresa para comer hacia las 14:00 en la calle San Nicolás. Pasa por el paseo de Sarasate y vuelve al hotel para recoger el equipaje sobre las 18:15. Reserva un taxi hacia las 18:45 para llegar a la terminal con margen para la salida de las 21:55."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Pamplona",
+        precio: 0,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Encuentro en la Ciudadela y final junto a la plaza de Toros. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/pamplona/free-tour-pamplona/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "El viernes deja de 15:00 a 20:00 tras el taxi y el registro en el hotel.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué visitarías primero, la Ciudadela o las murallas?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-23"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
+  {
+    slug: "londres-2027-01-08",
+    ciudad: "Londres",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "STN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1529850494847-05b7e590e91f",
+      autor: "Viktor Forgacs",
+      pie: "Tower Bridge sobre el Támesis al anochecer"
+    },
+    gancho: "Una noche en Shoreditch y un sábado entre la City y el Támesis.",
+    fecha_ida: "2027-01-08",
+    fecha_vuelta: "2027-01-10",
+    ida: {
+      origen: "Madrid",
+      destino: "Londres-Stansted",
+      salida: "13:15",
+      llegada: "14:45",
+      aerolinea: "Ryanair (FR348)"
+    },
+    vuelta: {
+      origen: "Londres-Stansted",
+      destino: "Madrid",
+      salida: "07:45",
+      llegada: "11:15",
+      aerolinea: "Ryanair (FR2628)"
+    },
+    precio_vuelos: 70.825,
+    alojamiento: {
+      nombre: "City Lodge London",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 129.09,
+      nota: "Tarifa pública no reembolsable, con IVA y cargos incluidos.",
+      booking_path: "gb/kings-arms-guest-house"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:45. Deja una hora y cuarenta minutos hasta el A9 de las 16:25, que tiene parada en Bow Church a las 17:20. Haz el registro y deja el equipaje en City Lodge antes de ir desde Bow Road a Aldgate East. De 18:15 a 22:55, recorre los murales de Brick Lane y Redchurch Street, cena en Dishoom Shoreditch y, si te apetece, reserva una partida hacia las 21:30 en All Star Lanes Brick Lane. Regresa al hotel en metro o taxi.",
+      sabado: "Toma la District line hasta Tower Hill y llega sobre las 09:45 para el Free tour por La City de Londres de las 10:00. El recorrido de tres horas acaba junto a la catedral de San Pablo. Cruza el Millennium Bridge y come sobre las 13:45 en Borough Market. A las 15:30, vuelve por Bankside hasta la Tate Modern y su paseo junto al río. Por libre, empieza en el exterior de la Torre de Londres y pasa por Leadenhall Market antes de cruzar el Támesis.",
+      domingo: "Prepara el equipaje el sábado y acuerda la salida de madrugada con recepción. Ve a las 03:05 a la parada A de Bow Church para tomar el autocar A9 de las 03:20. Llega a la estación de autocares de Stansted sobre las 04:25 y pasa a la terminal con margen para el vuelo de las 07:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por La City de Londres",
+        precio: 0,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en la estación de Tower Hill. Termina junto a la catedral de San Pablo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/londres/tour-londres-antiguo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 18:15 a 22:55 en Brick Lane y Shoreditch, después del A9 a Bow Church y del registro.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Te quedas con los murales de Brick Lane o con el paseo junto al Támesis?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-23"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-beach-from-a-hill-_c7u6T0G5rE
+  {
+    slug: "san-sebastian-2027-01-08",
+    ciudad: "San Sebastián",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "EAS",
+    foto: {
+      url: "https://images.unsplash.com/photo-1636218684783-fb80d7ef7a8e",
+      autor: "David Vives",
+      pie: "Vista de la playa de La Concha y de San Sebastián desde lo alto"
+    },
+    gancho: "La Concha, pintxos y un domingo con tiempo para Ondarreta.",
+    fecha_ida: "2027-01-08",
+    fecha_vuelta: "2027-01-10",
+    ida: {
+      origen: "Madrid",
+      destino: "San Sebastián",
+      salida: "07:30",
+      llegada: "08:40",
+      aerolinea: "Iberia (IB443)"
+    },
+    vuelta: {
+      origen: "San Sebastián",
+      destino: "Madrid",
+      salida: "21:30",
+      llegada: "22:40",
+      aerolinea: "Iberia (IB450)"
+    },
+    precio_vuelos: 59.955,
+    alojamiento: {
+      nombre: "A Room In The City",
+      tipo: "alojamiento",
+      habitacion: "Habitación privada para dos con litera y baño privado",
+      precio: null,
+      precio_doble: 149.5,
+      nota: "Tarifa pública con cancelación gratuita antes del 6 de enero. Impuestos incluidos.",
+      booking_path: "es/a-room-in-the-city"
+    },
+    plan: {
+      viernes: "Aterriza a las 08:40 en Hondarribia y toma un taxi hasta el centro de San Sebastián. Deja las maletas en la consigna del alojamiento si llegas antes del registro de las 15:00. Come cerca del mercado de San Martín. Desde las 15:45 recorre la barandilla de La Concha hasta el exterior del Palacio de Miramar y vuelve hacia el centro para cenar.",
+      sabado: "A las 11:15, llega a la plaza de Cervantes para el Free tour por San Sebastián de las 11:30. El recorrido de dos horas y media acaba en el puerto. Come después en la Parte Vieja y, a las 16:00, ve por el paseo de la Zurriola hasta el Kursaal. Por libre, visita la plaza de la Constitución y el exterior de Santa María del Coro antes de comer.",
+      domingo: "Deja el equipaje en la consigna al hacer la salida. Desde las 10:30, recorre Ondarreta hasta el Peine del Viento y come hacia las 13:30 en El Antiguo. Da una vuelta final por los jardines de Miramar. Recoge las maletas sobre las 18:00 y toma un taxi hacia las 18:20 para llegar con margen a Hondarribia antes del vuelo de las 21:30."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por San Sebastián",
+        precio: 0,
+        duracion: "2 horas y 30 minutos",
+        dia: "sabado",
+        horario: "11:30",
+        detalle: "Sale de la plaza de Cervantes y termina en el puerto. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/san-sebastian/free-tour-san-sebastian/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:45 a 20:45 entre La Concha y Miramar, tras resolver el equipaje en el alojamiento.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Por dónde empezarías el paseo alrededor de la bahía?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-23"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/people-walking-on-bridge-near-high-rise-buildings-during-daytime-l1V64DzCpGw
+  {
+    slug: "manchester-2027-01-08",
+    ciudad: "Mánchester",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "MAN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1614009257023-b56580786a04",
+      autor: "Fran Serra",
+      pie: "Un puente peatonal en el barrio de Castlefield, Mánchester"
+    },
+    gancho: "Canales en Castlefield, música y cultura en el Northern Quarter.",
+    fecha_ida: "2027-01-08",
+    fecha_vuelta: "2027-01-10",
+    ida: {
+      origen: "Madrid",
+      destino: "Mánchester",
+      salida: "06:50",
+      llegada: "08:25",
+      aerolinea: "Ryanair (FR3186)"
+    },
+    vuelta: {
+      origen: "Mánchester",
+      destino: "Madrid",
+      salida: "18:50",
+      llegada: "22:25",
+      aerolinea: "Ryanair (FR3187)"
+    },
+    precio_vuelos: 74.98,
+    alojamiento: {
+      nombre: "Britannia Hotel City Centre Manchester",
+      tipo: "hotel",
+      habitacion: "Habitación doble interior sin ventana con baño privado",
+      precio: null,
+      precio_doble: 131.95,
+      nota: "Tarifa pública con cancelación gratuita antes del 7 de enero. IVA y tasa municipal incluidos.",
+      booking_path: "gb/britannia-manchester"
+    },
+    plan: {
+      viernes: "Aterriza a las 08:25. Tras el control de entrada, toma un tren a Manchester Piccadilly y deja preparado el equipaje para el registro desde las 15:00. Si quieres pasear antes, usa la consigna de Piccadilly. A partir de las 15:45, ya sin equipaje, cruza Piccadilly Gardens y recorre Stevenson Square y Oldham Street. Cena hacia las 19:00 en el Northern Quarter.",
+      sabado: "Sobre las 10:30, recorre los canales y puentes de Castlefield, y come hacia las 12:45 cerca de St Peter’s Square. A las 14:30, empieza el Tour por el Mánchester alternativo frente a la Biblioteca Central. El tour dura unas dos horas y media y termina en el centro tras pasar por Afflecks. Quédate en el Northern Quarter para merendar o cenar. Por libre, visita los exteriores del Free Trade Hall y del Albert Hall antes de buscar los murales de Stevenson Square.",
+      domingo: "Deja el equipaje en la estación de Piccadilly al hacer la salida. A las 10:30, ve a la plaza de la Catedral de Mánchester y baja hacia el Irwell. Come temprano por Deansgate. Vuelve a Piccadilly para recoger las maletas a las 15:00 y toma el tren al aeropuerto con margen para caminar hasta tu terminal. Procura estar allí hacia las 16:15 para el vuelo de las 18:50."
+    },
+    actividades: [
+      {
+        nombre: "Tour por el Mánchester alternativo",
+        precio: 19.13,
+        duracion: "2 horas y 30 minutos",
+        dia: "sabado",
+        horario: "14:30",
+        detalle: "Encuentro junto a la Biblioteca Central. Termina en el centro tras el paso por Afflecks.",
+        url: "https://www.civitatis.com/es/manchester/tour-manchester-alternativo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:45 a 20:45 en el Northern Quarter, tras dejar las maletas en el hotel.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué prefieres, los canales o los murales del Northern Quarter?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-23"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
   {
     slug: "londres-2027-01-15",
@@ -32,13 +369,13 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:15",
       aerolinea: "Ryanair (FR2628)"
     },
-    precio_vuelos: 56.685,
+    precio_vuelos: 44.645,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
       habitacion: "Habitación doble con baño privado",
       precio: null,
-      precio_doble: 128.86,
+      precio_doble: 129.09,
       nota: "Tarifa pública no reembolsable, con IVA incluido.",
       booking_path: "gb/kings-arms-guest-house"
     },
@@ -69,7 +406,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-22"
+    consultado: "2026-12-23"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-beach-with-buildings-in-the-background-V5u38qfHZ7I
   {
@@ -235,13 +572,13 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:15",
       aerolinea: "Ryanair (FR2628)"
     },
-    precio_vuelos: 63.885,
+    precio_vuelos: 57.445,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
       habitacion: "Habitación doble con baño privado",
       precio: null,
-      precio_doble: 128.86,
+      precio_doble: 129.09,
       nota: "Tarifa pública no reembolsable, con IVA incluido.",
       booking_path: "gb/kings-arms-guest-house"
     },
@@ -272,7 +609,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-22"
+    consultado: "2026-12-23"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-sandy-beach-with-buildings-in-the-background-CEpZb5INBzg
   {
@@ -4367,7 +4704,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "09:55",
       aerolinea: "Ryanair (FR4717)"
     },
-    precio_vuelos: 68.09,
+    precio_vuelos: 59.29,
     alojamiento: {
       nombre: "Villa Alicia Guest House",
       tipo: "alojamiento",
@@ -4402,7 +4739,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-10"
+    consultado: "2026-12-23"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-obKiLN1PNy4
   {
