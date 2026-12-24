@@ -5,6 +5,208 @@ import type { Escapada } from "@/lib/types";
 export const escapadasSeed: Escapada[] = [
   // Fotografía original y licencia: https://unsplash.com/photos/guggenheim-museum-bilbao-and-la-salve-bridge-kdkqA1313Es
   {
+    slug: "bilbao-2026-12-25",
+    ciudad: "Bilbao",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "BIO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1793964323757-644550c56db6",
+      autor: "Ludovic Delot",
+      pie: "El Museo Guggenheim Bilbao junto al puente de La Salve"
+    },
+    gancho: "Navidad a orillas de la ría y un sábado entre las Siete Calles y el Guggenheim.",
+    fecha_ida: "2026-12-25",
+    fecha_vuelta: "2026-12-27",
+    ida: {
+      origen: "Madrid",
+      destino: "Bilbao",
+      salida: "07:25",
+      llegada: "08:30",
+      aerolinea: "Iberia (IB429)"
+    },
+    vuelta: {
+      origen: "Bilbao",
+      destino: "Madrid",
+      salida: "09:15",
+      llegada: "10:25",
+      aerolinea: "Iberia (IB430)"
+    },
+    precio_vuelos: 61.99,
+    alojamiento: {
+      nombre: "BYPILLOW Bilbo",
+      tipo: "alojamiento",
+      habitacion: "Habitación privada con dos camas y baño privado",
+      precio: null,
+      precio_doble: 162.3,
+      nota: "Promoción pública de Booking.com para dos, no reembolsable y con impuestos incluidos.",
+      booking_path: "es/bypillow-bilbo"
+    },
+    plan: {
+      viernes: "Aterriza a las 08:30. Toma un taxi al centro o el A3247 si su horario festivo te encaja. Si llegas antes del registro de las 14:00, deja el equipaje en la consigna de Intermodal. A las 15:00, ya instalado, cruza el Zubizuri, recorre Abandoibarra hasta el exterior del Guggenheim y vuelve por el Arenal. Reserva la cena cerca de la plaza Nueva por ser Navidad.",
+      sabado: "A las 10:30, empieza el Free tour por Bilbao desde la plaza del Arriaga. Dedica hasta dos horas y media al Casco Viejo y al entorno de la Ribera. Al acabar, come en las Siete Calles. Sobre las 15:30, visita el Guggenheim o recorre por libre su entorno y el parque de Doña Casilda. Si el tour no encaja, enlaza Arriaga, la catedral de Santiago y el exterior del Mercado de la Ribera.",
+      domingo: "Acuerda la salida temprana con el alojamiento la víspera. Sal en taxi hacia las 06:35 para estar en la terminal hacia las 07:10. El vuelo sale a las 09:15."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Bilbao",
+        precio: 0,
+        duracion: "2 horas a 2 horas y 30 minutos",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Encuentro anunciado en la plaza del Arriaga. El paseo discurre por el Casco Viejo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:00 a 20:00 con el equipaje ya en la habitación, tras el registro desde las 14:00.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por la ría o por las Siete Calles?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-24"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/cathedral-of-santa-maria-in-palma-JbgVvN7fiUI
+  {
+    slug: "palma-de-mallorca-2026-12-25",
+    ciudad: "Palma de Mallorca",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "PMI",
+    foto: {
+      url: "https://images.unsplash.com/photo-1793013776525-dc2679c3cb34",
+      autor: "Jeffrey Eisen",
+      pie: "La catedral gótica de Santa María de Palma"
+    },
+    gancho: "La Seu, los patios del casco antiguo y el paseo marítimo en Navidad.",
+    fecha_ida: "2026-12-25",
+    fecha_vuelta: "2026-12-27",
+    ida: {
+      origen: "Madrid",
+      destino: "Palma de Mallorca",
+      salida: "06:00",
+      llegada: "07:25",
+      aerolinea: "Iberia, operado por Iberia Express (IB1653)"
+    },
+    vuelta: {
+      origen: "Palma de Mallorca",
+      destino: "Madrid",
+      salida: "06:25",
+      llegada: "07:50",
+      aerolinea: "Iberia, operado por Iberia Express (IB1680)"
+    },
+    precio_vuelos: 70.09,
+    alojamiento: {
+      nombre: "Residencia Mayol – Adults Only",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble clásica con cama doble y baño privado",
+      precio: null,
+      precio_doble: 139.11,
+      nota: "Promoción pública no reembolsable de Booking.com. Incluye IVA y tasa turística. El registro es de 14:00 a 22:30.",
+      booking_path: "es/residencia-mayol"
+    },
+    plan: {
+      viernes: "Aterriza a las 07:25. Toma el A1 a plaza de España y, si vas a hacer tiempo hasta el registro de las 14:00, usa una consigna confirmada o conserva la mochila. A las 15:00, ya sin equipaje, baja hacia la plaza Mayor, la fachada de la Seu y el Parc de la Mar. Vuelve por la Lonja y reserva con antelación la cena de Navidad.",
+      sabado: "A las 11:00, haz el Free tour por Palma de Mallorca desde la plaza de España. Dedica unas dos horas al casco histórico. Tras el recorrido, come hacia las 13:30 cerca de la plaza de Cort. A las 15:30, sigue desde la Almudaina hasta el Baluard de Sant Pere y baja al paseo marítimo. Por libre, empieza en la plaza de Cort, recorre los patios de la calle de Sant Feliu y sigue hasta la Lonja.",
+      domingo: "Deja acordada la salida y reserva un taxi la víspera. Sal hacia las 03:40 para llegar a la terminal hacia las 04:10 y tomar el vuelo de las 06:25."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Palma de Mallorca",
+        precio: 0,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro anunciado en la plaza de España. Recorrido a pie por el casco histórico. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/palma-mallorca/free-tour-palma-mallorca/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:00 a 20:00 con las maletas ya en la habitación, tras el registro desde las 14:00.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué visitarías primero, la Seu o la Lonja?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-24"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
+  {
+    slug: "londres-luton-2027-01-15",
+    ciudad: "Londres",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "LTN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1529850494847-05b7e590e91f",
+      autor: "Viktor Forgacs",
+      pie: "Tower Bridge sobre el Támesis al anochecer"
+    },
+    gancho: "Un viernes en King’s Cross y Bloomsbury y un sábado entre la City y el Támesis.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Londres-Luton",
+      salida: "12:40",
+      llegada: "14:15",
+      aerolinea: "Wizz Air UK (W95372)"
+    },
+    vuelta: {
+      origen: "Londres-Luton",
+      destino: "Madrid",
+      salida: "07:45",
+      llegada: "11:25",
+      aerolinea: "Wizz Air UK (W95371)"
+    },
+    precio_vuelos: 60.32,
+    alojamiento: {
+      nombre: "City Lodge London",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 128.93,
+      nota: "Tarifa pública no reembolsable. Incluye IVA y cargos obligatorios.",
+      booking_path: "gb/kings-arms-guest-house"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:15. Tras el control de entrada, toma el DART y un tren desde Luton Airport Parkway hacia St Pancras. Ve en metro a Bow Road y deja el equipaje en el hotel hacia las 17:30. Reserva hasta las 18:20 para regresar a King’s Cross por la Hammersmith & City. Recorre Granary Square y Coal Drops Yard, cena hacia las 20:00 en The Lighterman y quédate en la zona hasta las 22:55 antes de regresar al hotel.",
+      sabado: "Toma la District line hasta Tower Hill y llega hacia las 09:45 para el Free tour por La City de Londres de las 10:00. El recorrido de tres horas acaba junto a San Pablo. Cruza el Millennium Bridge y come a las 13:45 en Borough Market. A las 15:30, recorre Bankside hasta la Tate Modern. Por libre, enlaza el exterior de la Torre de Londres, Leadenhall Market y la pasarela del Támesis.",
+      domingo: "Acuerda el registro de salida con recepción el sábado y reserva un taxi directo a Luton para las 03:20. Cuenta con hasta una hora y cuarto de traslado para estar en la terminal hacia las 04:35. El vuelo sale a las 07:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por La City de Londres",
+        precio: 0,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en la estación de Tower Hill. Termina junto a la catedral de San Pablo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/londres/tour-londres-antiguo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 18:20 a 22:55 en King’s Cross, tras el tren del aeropuerto, el registro en Bow y el regreso en metro.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Te quedas con los canales de King’s Cross o con la orilla del Támesis?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-24"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/guggenheim-museum-bilbao-and-la-salve-bridge-kdkqA1313Es
+  {
     slug: "bilbao-2027-01-01",
     ciudad: "Bilbao",
     emoji: "🇪🇸",
@@ -166,13 +368,13 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:15",
       aerolinea: "Ryanair (FR2628)"
     },
-    precio_vuelos: 70.825,
+    precio_vuelos: 68.72,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
       habitacion: "Habitación doble con baño privado",
       precio: null,
-      precio_doble: 129.09,
+      precio_doble: 128.93,
       nota: "Tarifa pública no reembolsable, con IVA y cargos incluidos.",
       booking_path: "gb/kings-arms-guest-house"
     },
@@ -203,7 +405,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-23"
+    consultado: "2026-12-24"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-beach-from-a-hill-_c7u6T0G5rE
   {
@@ -369,13 +571,13 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:15",
       aerolinea: "Ryanair (FR2628)"
     },
-    precio_vuelos: 44.645,
+    precio_vuelos: 44.235,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
       habitacion: "Habitación doble con baño privado",
       precio: null,
-      precio_doble: 129.09,
+      precio_doble: 128.93,
       nota: "Tarifa pública no reembolsable, con IVA incluido.",
       booking_path: "gb/kings-arms-guest-house"
     },
@@ -406,7 +608,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-23"
+    consultado: "2026-12-24"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-beach-with-buildings-in-the-background-V5u38qfHZ7I
   {
@@ -504,13 +706,13 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:15",
       aerolinea: "Ryanair (FR2628)"
     },
-    precio_vuelos: 63.32,
+    precio_vuelos: 53.54,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
       habitacion: "Habitación doble con baño privado",
       precio: null,
-      precio_doble: 128.86,
+      precio_doble: 128.93,
       nota: "Tarifa pública no reembolsable, con IVA incluido.",
       booking_path: "gb/kings-arms-guest-house"
     },
@@ -541,7 +743,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-22"
+    consultado: "2026-12-24"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
   {
@@ -3711,13 +3913,13 @@ export const escapadasSeed: Escapada[] = [
       llegada: "20:50",
       aerolinea: "Ryanair (FR3429)"
     },
-    precio_vuelos: 58.61,
+    precio_vuelos: 53.36,
     alojamiento: {
       nombre: "Résidence Hotelière Fleurie",
       tipo: "alojamiento",
       habitacion: "Estudio estándar privado con baño y desayuno",
       precio: null,
-      precio_doble: 143.56,
+      precio_doble: 134.54,
       nota: "Estudio con desayuno. Tarifa no reembolsable. El importe incluye la tasa turística, que el alojamiento indica en dírhams.",
       booking_path: "ma/residence-fleurie-agadir"
     },
@@ -3747,7 +3949,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-15"
+    consultado: "2026-12-24"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-obKiLN1PNy4
   {
