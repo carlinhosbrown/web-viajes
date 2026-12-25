@@ -3,6 +3,1284 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/photos/silhouettes-of-two-people-on-a-sunlit-curved-wall-BgcXi2RwjDA
+  {
+    slug: "vigo-2027-01-15",
+    ciudad: "Vigo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "VGO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1785619147184-5ef7770b0be8",
+      autor: "Clara García",
+      pie: "Luces y sombras en el Halo de Vigo"
+    },
+    gancho: "Del Halo al Casco Vello, con tiempo para ver la ría desde O Castro.",
+    fecha_ida: "2027-01-15",
+    fecha_vuelta: "2027-01-17",
+    ida: {
+      origen: "Madrid",
+      destino: "Vigo",
+      salida: "07:10",
+      llegada: "08:30",
+      aerolinea: "Iberia (IB465)"
+    },
+    vuelta: {
+      origen: "Vigo",
+      destino: "Madrid",
+      salida: "13:30",
+      llegada: "14:45",
+      aerolinea: "Iberia (IB468)"
+    },
+    precio_vuelos: 60.18,
+    alojamiento: {
+      nombre: "Hotel Celta",
+      tipo: "hotel",
+      habitacion: "Habitación doble estándar con baño privado",
+      precio: null,
+      precio_doble: 86.59,
+      nota: "Promoción pública de Booking.com. Tarifa no reembolsable con IVA incluido.",
+      booking_path: "es/celta-vigo"
+    },
+    plan: {
+      viernes: "Desde el aeropuerto, toma la línea A o un taxi hacia Urzáiz. El hotel anuncia consigna y registro desde las 14:00. A partir de las 15:00, ya sin maletas, baja por el Halo, recorre la rúa do Príncipe y asómate a la ría desde el Náutico. Cena sobre las 19:30 en el entorno de la Praza da Constitución.",
+      sabado: "A las 11:00, empieza el Free tour por Vigo bajo El Sireno, en Porta do Sol. El paseo recorre el Casco Vello y el Náutico en unas dos horas. Come hacia las 13:30 en O Berbés y sube a media tarde al mirador de O Castro. Por libre, recorre la Praza da Constitución, la Concatedral y la Estación Marítima.",
+      domingo: "Desayuna cerca de Urzáiz hacia las 09:00 y haz la salida. Toma un taxi sobre las 10:40 para llegar a la terminal hacia las 11:10, con margen para el vuelo de las 13:30."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Vigo",
+        precio: 0,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro bajo El Sireno, en la plaza Porta do Sol. Paseo a pie por el Casco Vello y el Náutico. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/vigo/free-tour-vigo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:00 a 20:00. El hotel guarda el equipaje antes del registro y puedes dejarlo en la habitación al instalarte.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué vista de la ría prefieres, la del Náutico o la de O Castro?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/people-walking-on-bridge-near-high-rise-buildings-during-daytime-l1V64DzCpGw
+  {
+    slug: "manchester-2027-01-22",
+    ciudad: "Mánchester",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "MAN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1614009257023-b56580786a04",
+      autor: "Fran Serra",
+      pie: "Un puente peatonal en el barrio de Castlefield, Mánchester"
+    },
+    gancho: "Whitworth, Castlefield y una tarde de cultura y música en el centro.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Mánchester",
+      salida: "06:50",
+      llegada: "08:25",
+      aerolinea: "Ryanair (FR3186)"
+    },
+    vuelta: {
+      origen: "Mánchester",
+      destino: "Madrid",
+      salida: "12:40",
+      llegada: "16:15",
+      aerolinea: "Ryanair (FR6814)"
+    },
+    precio_vuelos: 55.24,
+    alojamiento: {
+      nombre: "Verdene",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 155.4,
+      nota: "Tarifa pública no reembolsable. Incluye los impuestos y cargos de la estancia.",
+      booking_path: "gb/verdene"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 08:25, toma el tren a Manchester Piccadilly. Si quieres aprovechar la mañana, utiliza la consigna de la estación. Haz el registro en Verdene desde las 15:00. A las 15:45, ya sin maletas, recorre Whitworth Park y su entorno. Sigue por Wilmslow Road y reserva la cena en Curry Mile hacia las 19:00.",
+      sabado: "Pasea junto al canal de Castlefield hacia las 10:30 y come cerca de St Peter’s Square a las 12:45. A las 14:30, empieza el Tour por el Mánchester alternativo junto a la Biblioteca Central. El paseo dura unas dos horas y media y pasa por Afflecks. Quédate en el Northern Quarter para merendar. Por libre, recorre St Peter’s Square, el exterior del Free Trade Hall y los murales de Stevenson Square.",
+      domingo: "Desayuna cerca de Oxford Road hacia las 08:30 y deja lista la salida. Toma un taxi sobre las 09:40 para llegar a la terminal hacia las 10:15 y tomar el vuelo de las 12:40."
+    },
+    actividades: [
+      {
+        nombre: "Tour por el Mánchester alternativo",
+        precio: 19.13,
+        duracion: "2 horas y 30 minutos",
+        dia: "sabado",
+        horario: "14:30",
+        detalle: "Encuentro junto a la Biblioteca Central. Termina en el centro tras el paso por Afflecks.",
+        url: "https://www.civitatis.com/es/manchester/tour-manchester-alternativo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:45 a 20:45 entre Whitworth Park y Curry Mile, con el equipaje en la habitación tras el registro de las 15:00.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Te quedas con los canales de Castlefield o los murales del Northern Quarter?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-city-street-lined-with-palm-trees-and-buildings--wFSmzjkEBA
+  {
+    slug: "las-palmas-de-gran-canaria-2027-01-22",
+    ciudad: "Las Palmas de Gran Canaria",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "LPA",
+    foto: {
+      url: "https://images.unsplash.com/photo-1677174629923-a8d03c038b9b",
+      autor: "Liga Brolisa",
+      pie: "Una calle de Las Palmas de Gran Canaria flanqueada por palmeras"
+    },
+    gancho: "Las Canteras el viernes y los patios de Vegueta el sábado.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Gran Canaria",
+      salida: "08:45",
+      llegada: "10:40",
+      aerolinea: "Iberia, operado por Iberia Express (IB1605)"
+    },
+    vuelta: {
+      origen: "Gran Canaria",
+      destino: "Madrid",
+      salida: "20:10",
+      llegada: "23:55",
+      aerolinea: "Iberia, operado por Iberia Express (IB1622)"
+    },
+    precio_vuelos: 72.48,
+    alojamiento: {
+      nombre: "Hotel Valencia",
+      tipo: "hotel",
+      habitacion: "Habitación privada con dos camas y baño privado",
+      precio: null,
+      precio_doble: 146.56,
+      nota: "Promoción pública de Booking.com no reembolsable, con impuestos incluidos.",
+      booking_path: "es/valencia-las-palmas-de-gran-canaria"
+    },
+    plan: {
+      viernes: "Aterriza a las 10:40 y toma la guagua 60 hacia Las Palmas. Come cerca del Mercado Central y haz el registro desde las 14:00. A partir de las 15:00, con las maletas en el hotel, pasea por Las Canteras desde Playa Chica hasta La Puntilla y cena junto al paseo.",
+      sabado: "A las 10:30, recorre la calle Mayor de Triana. A las 12:30, haz la Visita guiada por el barrio de Vegueta desde la Tasca La Picadita. Tras hora y media, termina en Santa Ana. Come en Vegueta y dedica la tarde al entorno de la Casa de Colón y la plaza del Espíritu Santo. Por libre, une el Gabinete Literario, Santa Ana y los patios de Vegueta.",
+      domingo: "Tras la salida, deja el equipaje en una consigna confirmada cerca de Santa Catalina. A media mañana, recorre el entorno del Castillo de la Luz y vuelve al paseo de Las Canteras para comer. Recupera las maletas hacia las 16:15 y toma la guagua 60 o un taxi para estar en la terminal hacia las 17:45."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el barrio de Vegueta",
+        precio: 9,
+        duracion: "1 hora y 30 minutos",
+        dia: "sabado",
+        horario: "12:30",
+        detalle: "Salida junto a la entrada de la Tasca La Picadita. La visita a pie termina en la plaza de Santa Ana.",
+        url: "https://www.civitatis.com/es/las-palmas-de-gran-canaria/visita-guiada-barrio-vegueta/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:00 a 20:15 junto a Las Canteras. El registro del hotel está disponible desde las 14:00.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Prefieres Vegueta o el paseo de Las Canteras?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/wet-street-lined-with-trees-and-shops-after-rain-ImwipaeWZcA
+  {
+    slug: "oviedo-2027-02-19",
+    ciudad: "Oviedo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "OVD",
+    foto: {
+      url: "https://images.unsplash.com/photo-1765100214419-5cf92d9bb647",
+      autor: "Vitalii Kyktov",
+      pie: "Una calle peatonal arbolada de Oviedo tras la lluvia"
+    },
+    gancho: "El Campo de San Francisco, el Fontán y una comida en Gascona.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Asturias",
+      salida: "09:55",
+      llegada: "11:10",
+      aerolinea: "Wizz Air Malta (W47472)"
+    },
+    vuelta: {
+      origen: "Asturias",
+      destino: "Madrid",
+      salida: "11:50",
+      llegada: "13:00",
+      aerolinea: "Wizz Air Malta (W47471)"
+    },
+    precio_vuelos: 38.825,
+    alojamiento: {
+      nombre: "Uría 25 rooms",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 80,
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado. Impuestos incluidos.",
+      booking_path: "es/habitaciones-con-bano-incorporado-uria-25"
+    },
+    plan: {
+      viernes: "Aterriza a las 11:10 y toma el autobús de ALSA hacia Oviedo. La calle Uría queda a mano desde la estación. Come por la zona y haz el registro desde las 16:00. De 16:40 a 21:40, ya sin maletas, recorre el Campo de San Francisco, cruza la Escandalera y cena cerca de Trascorrales.",
+      sabado: "Desayuna hacia las 10:00 cerca del Fontán. A las 11:30, haz la Visita guiada por Oviedo desde la plaza de Alfonso II el Casto. Tras unas dos horas, vuelve al entorno de la catedral y come en Gascona. Por la tarde, visita la plaza del Paraguas y el entorno de San Isidoro. Por libre, enlaza el Fontán, la plaza del Ayuntamiento y la catedral.",
+      domingo: "Desayuna hacia las 08:15 y deja el alojamiento hacia las 09:00. Reserva un taxi o comprueba el autobús de ALSA para estar en Asturias hacia las 09:40, con margen para el vuelo de las 11:50."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por Oviedo",
+        precio: 12,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:30",
+        detalle: "El paseo empieza y termina en la plaza de Alfonso II el Casto, frente a la catedral.",
+        url: "https://www.civitatis.com/es/oviedo/visita-guiada-oviedo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 16:40 a 21:40 en el centro después del registro de las 16:00 y con las maletas en el alojamiento.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Por dónde empezarías, el Fontán o el Campo de San Francisco?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
+  {
+    slug: "santander-2027-02-19",
+    ciudad: "Santander",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "SDR",
+    foto: {
+      url: "https://images.unsplash.com/photo-1520455468264-5a9704f4e993",
+      autor: "Willian Justen de Vasconcellos",
+      pie: "Vista aérea nocturna del estadio de El Sardinero, en Santander"
+    },
+    gancho: "Un sábado en la Magdalena y un domingo entero hasta media tarde junto a la bahía.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Santander",
+      salida: "17:45",
+      llegada: "18:55",
+      aerolinea: "Volotea (V73205)"
+    },
+    vuelta: {
+      origen: "Santander",
+      destino: "Madrid",
+      salida: "20:15",
+      llegada: "21:25",
+      aerolinea: "Volotea (V73204)"
+    },
+    precio_vuelos: 45.185,
+    alojamiento: {
+      nombre: "Hotel San Glorio",
+      tipo: "hotel",
+      habitacion: "Habitación privada con dos camas y baño privado",
+      precio: null,
+      precio_doble: 88.09,
+      nota: "Promoción pública con pago en línea, no reembolsable e impuestos incluidos.",
+      booking_path: "es/san-glorio"
+    },
+    plan: {
+      viernes: "Aterriza a las 18:55. Toma el S4 o un taxi hacia la zona de la estación. Haz el registro y deja el equipaje antes de salir hacia las 20:30 a cenar por la calle Castilla o la calle Burgos.",
+      sabado: "A las 09:45, ve hacia la península de la Magdalena en autobús urbano o taxi. A las 11:00, haz la Visita guiada por el Parque y el Palacio de la Magdalena. El itinerario de dos horas acaba junto al monumento a Félix Rodríguez de la Fuente. Come en El Sardinero hacia las 13:45 y sigue hasta los jardines de Piquío hacia las 15:30. Por libre, recorre la península y el mirador de la playa de la Magdalena.",
+      domingo: "Deja las maletas en la consigna del hotel al hacer la salida. Empieza hacia las 10:00 en los Jardines de Pereda, sigue por el paseo a Puertochico y come hacia las 13:45. Vuelve por la plaza Porticada y recoge el equipaje a las 16:30. Toma el S4 o un taxi para llegar al aeropuerto hacia las 18:00."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Parque y el Palacio de la Magdalena",
+        precio: 18,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en el Palacio de la Magdalena. Termina junto al monumento a Félix Rodríguez de la Fuente.",
+        url: "https://www.civitatis.com/es/santander/visita-guiada-palacio-magdalena/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Domingo de 10:00 a 16:15 en el centro, con la maleta en la consigna del hotel. Recogida a las 16:30.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿La Magdalena o un paseo largo por la bahía?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/cathedral-of-santa-maria-in-palma-JbgVvN7fiUI
+  {
+    slug: "palma-de-mallorca-2027-02-19",
+    ciudad: "Palma de Mallorca",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "PMI",
+    foto: {
+      url: "https://images.unsplash.com/photo-1793013776525-dc2679c3cb34",
+      autor: "Jeffrey Eisen",
+      pie: "La catedral gótica de Santa María de Palma"
+    },
+    gancho: "Playa de Palma, la Seu y los patios del casco antiguo.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Palma de Mallorca",
+      salida: "05:25",
+      llegada: "06:55",
+      aerolinea: "Wizz Air Malta (W47401)"
+    },
+    vuelta: {
+      origen: "Palma de Mallorca",
+      destino: "Madrid",
+      salida: "16:10",
+      llegada: "17:40",
+      aerolinea: "Wizz Air Malta (W47404)"
+    },
+    precio_vuelos: 41.38,
+    alojamiento: {
+      nombre: "Mallorca Suites Playa De Palma",
+      tipo: "alojamiento",
+      habitacion: "Estudio privado con cocina y baño",
+      precio: null,
+      precio_doble: 139.32,
+      nota: "Promoción pública no reembolsable de Booking.com. El precio incluye impuestos y cargos.",
+      booking_path: "es/mallorca-suites-playa-de-palma"
+    },
+    plan: {
+      viernes: "Aterriza a las 06:55. Desayuna tras salir de la terminal y ve a Playa de Palma. El registro abre a las 15:00, así que si llevas maleta, resuelve antes dónde dejarla o conserva la mochila hasta instalarte. A las 15:45, ya sin equipaje, recorre el paseo hacia s’Arenal y cena cerca del mar hacia las 20:00.",
+      sabado: "Ve al centro y llega a plaza de España para el Free tour por Palma de Mallorca de las 11:00. La caminata de dos horas acaba junto a la catedral. Come en el entorno de la plaza de Cort y a las 15:30 recorre los patios de Sant Feliu y baja a la Lonja. Por libre, enlaza plaza Mayor, la fachada de la Seu y el Parc de la Mar.",
+      domingo: "Desayuna y pasea por Playa de Palma antes de hacer la salida. Come temprano cerca del alojamiento y deja la recogida de equipaje resuelta antes de las 13:15. Reserva un taxi para llegar a la terminal hacia las 14:00, con margen para el vuelo de las 16:10."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Palma de Mallorca",
+        precio: 0,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en plaza de España y final junto a la catedral de Palma. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/palma-mallorca/free-tour-palma-mallorca/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:45 a 20:45 en Playa de Palma, con el equipaje en el estudio tras el registro desde las 15:00.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por la Seu o por la bahía?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-beautiful-cityscape-of-lisbon-portugal-under-a-blue-sky-M0ywxxUOIkE
+  {
+    slug: "lisboa-2027-02-19",
+    ciudad: "Lisboa",
+    emoji: "🇵🇹",
+    pais: "Portugal",
+    iata: "LIS",
+    foto: {
+      url: "https://images.unsplash.com/photo-1744580162134-b9b64645f7c8",
+      autor: "Get Golden Visa",
+      pie: "Tejados de Alfama y el Panteón Nacional de Lisboa"
+    },
+    gancho: "Chiado, miradores de Alfama y un domingo junto al Tajo.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Lisboa",
+      salida: "19:25",
+      llegada: "19:50",
+      aerolinea: "Ryanair (FR9440)"
+    },
+    vuelta: {
+      origen: "Lisboa",
+      destino: "Madrid",
+      salida: "21:00",
+      llegada: "23:30",
+      aerolinea: "TAP Air Portugal (TP1022)"
+    },
+    precio_vuelos: 72.275,
+    alojamiento: {
+      nombre: "Anjo Azul",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble estándar con baño privado",
+      precio: null,
+      precio_doble: 136,
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado. IVA y tasa municipal incluidos.",
+      booking_path: "pt/anjo-azul"
+    },
+    plan: {
+      viernes: "Aterriza a las 19:50 y toma el metro o un taxi hasta Bairro Alto. Deja las maletas en el alojamiento y cena cerca de la Praça Luís de Camões hacia las 21:45.",
+      sabado: "A las 10:00, empieza el Free tour por Lisboa junto al obelisco de Restauradores. La visita de hasta tres horas termina en Praça do Comércio. Come en Baixa hacia las 13:30 y sube a media tarde a los miradores de Santa Luzia y Portas do Sol. Por libre, recorre Rossio, los soportales de Praça do Comércio y el paseo junto al Tajo.",
+      domingo: "Al hacer la salida, deja las maletas en las taquillas del metro de Rossio. A las 10:30, sube hacia el mirador de São Pedro de Alcântara y sigue por Chiado. Come cerca de Cais do Sodré hacia las 13:30 y recorre la Ribeira das Naus. Recoge el equipaje hacia las 17:30 y toma el metro con tiempo para llegar al aeropuerto hacia las 18:30."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Lisboa",
+        precio: 0,
+        duracion: "2 horas y 30 minutos a 3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Salida desde el obelisco de la Praça dos Restauradores y final en Praça do Comércio. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/lisboa/free-tour-lisboa/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Domingo de 10:30 a 17:15 con el equipaje en las taquillas del metro de Rossio. Recogida hacia las 17:30.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué prefieres, los miradores o el paseo junto al Tajo?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/guggenheim-museum-bilbao-and-la-salve-bridge-kdkqA1313Es
+  {
+    slug: "bilbao-2027-02-19",
+    ciudad: "Bilbao",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "BIO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1793964323757-644550c56db6",
+      autor: "Ludovic Delot",
+      pie: "El Museo Guggenheim Bilbao junto al puente de La Salve"
+    },
+    gancho: "La ría, las Siete Calles y un domingo con tiempo para el Ensanche.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Bilbao",
+      salida: "07:25",
+      llegada: "08:30",
+      aerolinea: "Iberia (IB429)"
+    },
+    vuelta: {
+      origen: "Bilbao",
+      destino: "Madrid",
+      salida: "21:35",
+      llegada: "22:45",
+      aerolinea: "Iberia (IB440)"
+    },
+    precio_vuelos: 67.035,
+    alojamiento: {
+      nombre: "Pensión Arias",
+      tipo: "alojamiento",
+      habitacion: "Habitación privada con dos camas y baño compartido",
+      precio: null,
+      precio_doble: 108.49,
+      nota: "Promoción pública no reembolsable de Booking.com. IVA incluido.",
+      booking_path: "es/pension-arias"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 08:30, toma el A3247 a Bilbao Intermodal. Si quieres salir antes del registro, guarda allí el equipaje. Tras instalarte desde las 16:00, recorre el parque de Doña Casilda y la ribera de Abandoibarra, y cena hacia las 20:30 por Indautxu.",
+      sabado: "A las 10:30, empieza el Free tour por Bilbao desde la plaza del Arriaga. Dedica hasta dos horas y media al Casco Viejo y el entorno de la Ribera. Come en las Siete Calles y, a partir de las 15:30, cruza hacia el parque de Etxebarria. Por libre, recorre la catedral de Santiago, la plaza Nueva y el paseo de la Ribera.",
+      domingo: "Al hacer la salida, deja el equipaje en Bilbao Intermodal. A las 11:15, enlaza los jardines de Albia con el Zubizuri. Come sobre las 14:00 en el Ensanche y recorre la Gran Vía hacia Moyúa. Vuelve a Intermodal a las 17:45 para recoger las maletas y tomar el A3247, con margen para llegar a la terminal hacia las 19:00."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Bilbao",
+        precio: 0,
+        duracion: "2 horas a 2 horas y 30 minutos",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Encuentro anunciado en la plaza del Arriaga. El paseo discurre por el Casco Viejo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/bilbao/free-tour-bilbao/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Domingo de 11:15 a 17:30 con el equipaje en la consigna de Bilbao Intermodal. Recogida a las 17:45.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué verías primero, el Guggenheim o las Siete Calles?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
+  {
+    slug: "londres-2027-02-19",
+    ciudad: "Londres",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "STN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1529850494847-05b7e590e91f",
+      autor: "Viktor Forgacs",
+      pie: "Tower Bridge sobre el Támesis al anochecer"
+    },
+    gancho: "Shoreditch el viernes y un sábado a pie entre la City y Bankside.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Londres-Stansted",
+      salida: "13:15",
+      llegada: "14:45",
+      aerolinea: "Ryanair (FR348)"
+    },
+    vuelta: {
+      origen: "Londres-Stansted",
+      destino: "Madrid",
+      salida: "07:45",
+      llegada: "11:15",
+      aerolinea: "Ryanair (FR2628)"
+    },
+    precio_vuelos: 54.39,
+    alojamiento: {
+      nombre: "City Lodge London",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 188.87,
+      nota: "Tarifa pública no reembolsable. Incluye IVA y cargos obligatorios.",
+      booking_path: "gb/kings-arms-guest-house"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:45. Deja una hora y cuarenta minutos hasta el A9 de las 16:25, que tiene parada en Bow Church a las 17:20. Haz el registro y guarda las maletas en el hotel antes de tomar la District line hasta Aldgate East. A partir de las 18:15, enlaza Brick Lane con Redchurch Street, cena en Dishoom Shoreditch y deja tiempo para All Star Lanes antes de las 22:55.",
+      sabado: "A las 10:00, empieza el Free tour por La City de Londres desde la estación de Tower Hill. Acaba tras unas tres horas junto a San Pablo. Cruza el Millennium Bridge y come a las 13:45 en Borough Market. A media tarde, regresa por Bankside hasta la Tate Modern. Por libre, enlaza la Torre de Londres, Leadenhall Market y la pasarela del Támesis.",
+      domingo: "Deja pactada la salida y el equipaje listo la víspera. Ve a las 03:05 a la parada A de Bow Church para tomar el A9 de las 03:20. La llegada prevista a Stansted es hacia las 04:25, con margen para el vuelo de las 07:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por La City de Londres",
+        precio: 0,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en la estación de Tower Hill. Termina junto a la catedral de San Pablo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/londres/tour-londres-antiguo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 18:15 a 22:55 tras el autocar del aeropuerto y el registro en Bow.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Callejearías primero por Shoreditch o junto al Támesis?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-sandy-beach-with-buildings-in-the-background-CEpZb5INBzg
+  {
+    slug: "arrecife-2027-02-19",
+    ciudad: "Arrecife",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "ACE",
+    foto: {
+      url: "https://images.unsplash.com/photo-1674405979203-e163d04df4ff",
+      autor: "Lothar Boris Piltz",
+      pie: "Playa urbana de Arrecife con la ciudad al fondo"
+    },
+    gancho: "Arrecife a pie y una mañana entre los paisajes volcánicos de Timanfaya.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Lanzarote",
+      salida: "06:20",
+      llegada: "08:05",
+      aerolinea: "Ryanair (FR2015)"
+    },
+    vuelta: {
+      origen: "Lanzarote",
+      destino: "Madrid",
+      salida: "08:35",
+      llegada: "12:10",
+      aerolinea: "Ryanair (FR2018)"
+    },
+    precio_vuelos: 64.46,
+    alojamiento: {
+      nombre: "Hostal Residencia Cardona",
+      tipo: "alojamiento",
+      habitacion: "Habitación privada con dos camas y baño privado",
+      precio: null,
+      precio_doble: 180,
+      nota: "Tarifa pública flexible, con impuestos incluidos. Consulta la fecha límite de cancelación en la reserva.",
+      booking_path: "es/residencia-cardona"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 08:05, toma un taxi a Arrecife. Haz el registro en el hostal desde las 14:00. A partir de las 15:00, con el equipaje en la habitación, sigue desde El Reducto hasta el Puente de las Bolas, rodea el Castillo de San Gabriel y cena cerca del Charco de San Ginés.",
+      sabado: "Haz la Excursión al Parque Nacional de Timanfaya. Para Arrecife, el operador publica recogida hacia las 08:30 y vuelta orientativa a las 13:45. Sigue el punto y la hora confirmados en el bono. Después del regreso, come junto al Charco de San Ginés y recorre la plaza de Las Palmas a media tarde. Por libre, enlaza Marina Lanzarote con el exterior del Castillo de San José y regresa al Charco para comer.",
+      domingo: "Deja la salida acordada la víspera. Reserva un taxi hacia las 06:00 para llegar a la terminal sobre las 06:25 y tomar el vuelo de las 08:35."
+    },
+    actividades: [
+      {
+        nombre: "Excursión al Parque Nacional de Timanfaya",
+        precio: 59,
+        duracion: "4 a 6 horas",
+        dia: "sabado",
+        horario: "08:30 desde Arrecife, aprox.",
+        detalle: "La ficha del operador publica recogida en Arrecife hacia las 08:30 y regreso orientativo a las 13:45. El bono confirma el punto y la hora de recogida.",
+        url: "https://www.civitatis.com/es/arrecife/excursion-expres-sur-lanzarote/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:00 a 20:00 entre El Reducto y el Charco de San Ginés. El registro desde las 14:00 deja el equipaje resuelto.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué te apetece más, Timanfaya o el paseo junto al Charco?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-obKiLN1PNy4
+  {
+    slug: "malaga-2027-02-19",
+    ciudad: "Málaga",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "AGP",
+    foto: {
+      url: "https://images.unsplash.com/photo-1615839130954-b17c99090b17",
+      autor: "Fernando Távora",
+      pie: "Vista de Málaga y su puerto desde la Alcazaba"
+    },
+    gancho: "La Alcazaba, el litoral de La Malagueta y un paseo por el puerto.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Málaga",
+      salida: "05:45",
+      llegada: "06:50",
+      aerolinea: "Wizz Air Malta (W47851)"
+    },
+    vuelta: {
+      origen: "Málaga",
+      destino: "Madrid",
+      salida: "20:15",
+      llegada: "21:25",
+      aerolinea: "Wizz Air Malta (W47548)"
+    },
+    precio_vuelos: 72.985,
+    alojamiento: {
+      nombre: "Apartamentos Océanos",
+      tipo: "alojamiento",
+      habitacion: "Apartamento de un dormitorio con ventana, cocina y baño privado",
+      precio: null,
+      precio_doble: 136.59,
+      nota: "Promoción pública de Booking.com, no reembolsable y con impuestos incluidos.",
+      booking_path: "es/apartamento-pacifico-malaga"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 06:50, toma el Cercanías C1 a Málaga Centro-Alameda. Si llevas maleta, localiza una consigna para la mañana o conserva la mochila hasta el registro de las 15:00. A las 15:45, ya instalado, cruza el Guadalmedina y recorre la Alameda, el Palmeral de las Sorpresas y Muelle Uno. Cena hacia las 20:00 por La Malagueta.",
+      sabado: "A las 10:30, haz la Visita guiada por la Alcazaba y el teatro romano desde la Pirámide de Cristal, en calle Alcazabilla. Acaba de nuevo en el centro entre una hora y media y una hora y 45 minutos después. Come hacia las 13:15 por la plaza de la Merced y dedica la tarde al paseo de La Malagueta. Por libre, enlaza la calle Alcazabilla, la plaza del Obispo y la avenida de Cervantes.",
+      domingo: "Al hacer la salida, guarda el equipaje en una consigna confirmada cerca de Centro-Alameda. A las 10:30 empieza en el Parque de Málaga y sube hacia el entorno del mirador de Gibralfaro. Vuelve a comer por el centro y recupera las maletas hacia las 16:30. Toma el C1 con margen para estar en la terminal hacia las 18:00."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por la Alcazaba y el teatro romano",
+        precio: 20,
+        duracion: "1 hora y 30 minutos a 1 hora y 45 minutos",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Encuentro en la Pirámide de Cristal, en calle Alcazabilla. El recorrido vuelve al centro de Málaga.",
+        url: "https://www.civitatis.com/es/malaga/visita-alcazaba-teatro-romano/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:45 a 20:45 en el centro y el puerto, con el equipaje ya en el apartamento.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué prefieres, la Alcazaba o el paseo de La Malagueta?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
+  {
+    slug: "londres-luton-2027-01-29",
+    ciudad: "Londres",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "LTN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1529850494847-05b7e590e91f",
+      autor: "Viktor Forgacs",
+      pie: "Tower Bridge sobre el Támesis al anochecer"
+    },
+    gancho: "King’s Cross el viernes, con un sábado a pie entre la City y el Támesis.",
+    fecha_ida: "2027-01-29",
+    fecha_vuelta: "2027-01-31",
+    ida: {
+      origen: "Madrid",
+      destino: "Londres-Luton",
+      salida: "12:40",
+      llegada: "14:15",
+      aerolinea: "Wizz Air UK (W95372)"
+    },
+    vuelta: {
+      origen: "Londres-Luton",
+      destino: "Madrid",
+      salida: "07:45",
+      llegada: "11:25",
+      aerolinea: "Wizz Air UK (W95371)"
+    },
+    precio_vuelos: 60.315,
+    alojamiento: {
+      nombre: "City Lodge London",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 129.1,
+      nota: "Tarifa pública no reembolsable con IVA y cargos incluidos.",
+      booking_path: "gb/kings-arms-guest-house"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:15. Tras el control de entrada, toma el DART y un tren desde Luton Airport Parkway hacia St Pancras. Ve en metro a Bow Road y deja el equipaje en el hotel hacia las 17:30. Reserva hasta las 18:20 para regresar a King’s Cross por la Hammersmith & City. Recorre Granary Square y Coal Drops Yard, cena hacia las 20:00 en The Lighterman y quédate en la zona hasta las 22:55 antes de regresar al hotel.",
+      sabado: "Toma la District line hasta Tower Hill y llega hacia las 09:45 para el Free tour por La City de Londres de las 10:00. El recorrido de tres horas acaba junto a San Pablo. Cruza el Millennium Bridge y come a las 13:45 en Borough Market. A las 15:30, recorre Bankside hasta la Tate Modern. Por libre, enlaza el exterior de la Torre de Londres, Leadenhall Market y la pasarela del Támesis.",
+      domingo: "Acuerda el registro de salida con recepción el sábado y reserva un taxi directo a Luton para las 03:20. Cuenta con hasta una hora y cuarto de traslado para estar en la terminal hacia las 04:35. El vuelo sale a las 07:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por La City de Londres",
+        precio: 0,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en la estación de Tower Hill. Termina junto a la catedral de San Pablo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/londres/tour-londres-antiguo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 18:20 a 22:55 en King’s Cross, tras el tren del aeropuerto, el registro en Bow y el regreso en metro.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por Granary Square o por la orilla del Támesis?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
+  {
+    slug: "londres-luton-2027-02-19",
+    ciudad: "Londres",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "LTN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1529850494847-05b7e590e91f",
+      autor: "Viktor Forgacs",
+      pie: "Tower Bridge sobre el Támesis al anochecer"
+    },
+    gancho: "King’s Cross el viernes, con un sábado a pie entre la City y el Támesis.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Londres-Luton",
+      salida: "12:40",
+      llegada: "14:15",
+      aerolinea: "Wizz Air UK (W95372)"
+    },
+    vuelta: {
+      origen: "Londres-Luton",
+      destino: "Madrid",
+      salida: "07:45",
+      llegada: "11:25",
+      aerolinea: "Wizz Air UK (W95371)"
+    },
+    precio_vuelos: 65.19,
+    alojamiento: {
+      nombre: "City Lodge London",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 188.87,
+      nota: "Tarifa pública no reembolsable con IVA y cargos incluidos.",
+      booking_path: "gb/kings-arms-guest-house"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:15. Tras el control de entrada, toma el DART y un tren desde Luton Airport Parkway hacia St Pancras. Ve en metro a Bow Road y deja el equipaje en el hotel hacia las 17:30. Reserva hasta las 18:20 para regresar a King’s Cross por la Hammersmith & City. Recorre Granary Square y Coal Drops Yard, cena hacia las 20:00 en The Lighterman y quédate en la zona hasta las 22:55 antes de regresar al hotel.",
+      sabado: "Toma la District line hasta Tower Hill y llega hacia las 09:45 para el Free tour por La City de Londres de las 10:00. El recorrido de tres horas acaba junto a San Pablo. Cruza el Millennium Bridge y come a las 13:45 en Borough Market. A las 15:30, recorre Bankside hasta la Tate Modern. Por libre, enlaza el exterior de la Torre de Londres, Leadenhall Market y la pasarela del Támesis.",
+      domingo: "Acuerda el registro de salida con recepción el sábado y reserva un taxi directo a Luton para las 03:20. Cuenta con hasta una hora y cuarto de traslado para estar en la terminal hacia las 04:35. El vuelo sale a las 07:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por La City de Londres",
+        precio: 0,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en la estación de Tower Hill. Termina junto a la catedral de San Pablo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/londres/tour-londres-antiguo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 18:20 a 22:55 en King’s Cross, tras el tren del aeropuerto, el registro en Bow y el regreso en metro.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por Granary Square o por la orilla del Támesis?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
+  {
+    slug: "londres-2027-02-05",
+    ciudad: "Londres",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "STN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1529850494847-05b7e590e91f",
+      autor: "Viktor Forgacs",
+      pie: "Tower Bridge sobre el Támesis al anochecer"
+    },
+    gancho: "Murales de Shoreditch y un sábado entre San Pablo y Borough Market.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Londres-Stansted",
+      salida: "13:15",
+      llegada: "14:45",
+      aerolinea: "Ryanair (FR348)"
+    },
+    vuelta: {
+      origen: "Londres-Stansted",
+      destino: "Madrid",
+      salida: "07:45",
+      llegada: "11:15",
+      aerolinea: "Ryanair (FR2628)"
+    },
+    precio_vuelos: 56.22,
+    alojamiento: {
+      nombre: "City Lodge London",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 155.4,
+      nota: "Tarifa pública no reembolsable con IVA y cargos incluidos.",
+      booking_path: "gb/kings-arms-guest-house"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:45. Deja una hora y cuarenta minutos hasta el A9 de las 16:25, que tiene parada en Bow Church a las 17:20. Haz el registro y guarda las maletas en el hotel antes de tomar la District line hasta Aldgate East. A partir de las 18:15, enlaza Brick Lane con Redchurch Street, cena en Dishoom Shoreditch y deja tiempo para All Star Lanes antes de las 22:55.",
+      sabado: "A las 10:00, empieza el Free tour por La City de Londres desde la estación de Tower Hill. Acaba tras unas tres horas junto a San Pablo. Cruza el Millennium Bridge y come a las 13:45 en Borough Market. A media tarde, regresa por Bankside hasta la Tate Modern. Por libre, enlaza la Torre de Londres, Leadenhall Market y la pasarela del Támesis.",
+      domingo: "Deja pactada la salida y el equipaje listo la víspera. Ve a las 03:05 a la parada A de Bow Church para tomar el A9 de las 03:20. La llegada prevista a Stansted es hacia las 04:25, con margen para el vuelo de las 07:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por La City de Londres",
+        precio: 0,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en la estación de Tower Hill. Termina junto a la catedral de San Pablo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/londres/tour-londres-antiguo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 18:15 a 22:55 tras el autocar del aeropuerto y el registro en Bow.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué barrio te apetece más, Shoreditch o Bankside?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-with-a-body-of-water-in-the-background-5tq-orrVVuI
+  {
+    slug: "ibiza-2027-02-19",
+    ciudad: "Ibiza",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "IBZ",
+    foto: {
+      url: "https://images.unsplash.com/photo-1718999038645-9b18e3da6956",
+      autor: "Mihai Dragomirescu",
+      pie: "Vista de Sa Penya y del puerto de Ibiza"
+    },
+    gancho: "Paseo por ses Figueretes y un sábado por las murallas de Dalt Vila.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Ibiza",
+      salida: "07:10",
+      llegada: "08:25",
+      aerolinea: "Iberia, operado por Iberia Express (IB1691)"
+    },
+    vuelta: {
+      origen: "Ibiza",
+      destino: "Madrid",
+      salida: "16:00",
+      llegada: "17:15",
+      aerolinea: "Iberia, operado por Iberia Express (IB1700)"
+    },
+    precio_vuelos: 60.36,
+    alojamiento: {
+      nombre: "Apartamentos Green Line Bon Sol – AB Group",
+      tipo: "alojamiento",
+      habitacion: "Estudio con cocina, baño y balcón",
+      precio: null,
+      precio_doble: 128.2,
+      nota: "Tarifa pública flexible. Incluye IVA y tasa turística. El registro es desde las 15:00.",
+      booking_path: "es/apartamentos-bon-sol"
+    },
+    plan: {
+      viernes: "Tras aterrizar, ve a Platja d’en Bossa. Desayuna en la zona y deja el equipaje en una consigna confirmada si quieres salir antes del registro de las 15:00. A partir de las 15:45, ya instalado, camina hacia ses Figueretes y sigue hasta el paseo de Vara de Rey. Cena hacia las 19:45 cerca de la Marina.",
+      sabado: "Llega a Vara de Rey antes del Free tour por Ibiza Ciudad de las 10:07. La caminata de dos horas y media sube a Dalt Vila. Al bajar, come hacia las 13:15 en el entorno de la Marina y, a media tarde, regresa por el paseo de ses Figueretes. Por libre, entra por el Portal de ses Taules y recorre los baluartes y la plaza de la Catedral.",
+      domingo: "Desayuna sobre las 09:00 y haz la salida. Recorre el tramo de playa cercano al alojamiento. Recoge el equipaje hacia las 13:10 y toma un taxi para estar en la terminal hacia las 13:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Ibiza Ciudad",
+        precio: 0,
+        duracion: "Hasta 2 h 30 min",
+        dia: "sabado",
+        horario: "10:07",
+        detalle: "Encuentro en Vara de Rey. El recorrido a pie sube a Dalt Vila. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/ibiza-ciudad/free-tour-ibiza/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:45 a 20:45 entre Platja d’en Bossa, ses Figueretes y la Marina, después del registro de las 15:00.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué empezarías viendo, el puerto o las murallas de Dalt Vila?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/pier-during-daytime-FObL2dxx9dg
+  {
+    slug: "alicante-2027-02-19",
+    ciudad: "Alicante",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "ALC",
+    foto: {
+      url: "https://images.unsplash.com/photo-1502919963290-40096b6983ab",
+      autor: "Faisal",
+      pie: "La costa de Alicante vista desde el castillo de Santa Bárbara"
+    },
+    gancho: "Cabo de las Huertas y una tarde entre el castillo y el puerto.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Alicante",
+      salida: "07:20",
+      llegada: "08:35",
+      aerolinea: "Iberia, operado por Air Nostrum (IB1009)"
+    },
+    vuelta: {
+      origen: "Alicante",
+      destino: "Madrid",
+      salida: "21:30",
+      llegada: "22:45",
+      aerolinea: "Iberia, operado por Air Nostrum (IB1016)"
+    },
+    precio_vuelos: 51.655,
+    alojamiento: {
+      nombre: "Hostal Mont Royal",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble o con dos camas y baño privado",
+      precio: null,
+      precio_doble: 129,
+      nota: "Promoción pública de Booking.com, no reembolsable, con impuestos incluidos.",
+      booking_path: "es/hostal-mont-royal"
+    },
+    plan: {
+      viernes: "Aterriza a las 08:35. Desde el centro, sigue en TRAM o en taxi al Cabo de las Huertas. Organiza el equipaje hasta el registro de las 15:00. A las 15:45, ya con las maletas guardadas, recorre las calas de la Almadraba y la Albufereta. Cena hacia las 19:45 por el Cabo.",
+      sabado: "A las 10:30, sube hacia el castillo de Santa Bárbara. A las 12:00, haz la Cata de cervezas en el castillo de Santa Bárbara en la torre de Santa Catalina. Al terminar, baja a comer por el barrio de Santa Cruz y recorre la Explanada hacia las 15:30. Por libre, sustituye la cata por los miradores del castillo.",
+      domingo: "Tras hacer la salida, deja las maletas en una consigna confirmada cerca de Luceros. A las 11:00, recorre el paseo del Postiguet y come hacia las 14:00 en el entorno del Ayuntamiento. Recoge el equipaje hacia las 17:45 y toma el C6 o un taxi para llegar al aeropuerto hacia las 19:00."
+    },
+    actividades: [
+      {
+        nombre: "Cata de cervezas en el castillo de Santa Bárbara",
+        precio: 18,
+        duracion: "50 minutos a 1 hora",
+        dia: "sabado",
+        horario: "12:00",
+        detalle: "Empieza y termina en la torre de Santa Catalina.",
+        url: "https://www.civitatis.com/es/alicante/cata-cervezas-castillo-santa-barbara/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:45 a 20:45 desde el Cabo de las Huertas, tras el registro de las 15:00.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Prefieres las calas del Cabo o las vistas desde el castillo?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-and-a-harbor-Ts4LdVLNrrQ
+  {
+    slug: "oporto-2027-02-19",
+    ciudad: "Oporto",
+    emoji: "🇵🇹",
+    pais: "Portugal",
+    iata: "OPO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1709314711411-d547682cc93f",
+      autor: "Dmitry Romanoff",
+      pie: "Oporto y el río Duero vistos desde lo alto"
+    },
+    gancho: "Dos orillas del Duero y una tarde entre Bolhão y la Ribeira.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Oporto",
+      salida: "09:05",
+      llegada: "09:25",
+      aerolinea: "Ryanair (FR5482)"
+    },
+    vuelta: {
+      origen: "Oporto",
+      destino: "Madrid",
+      salida: "07:35",
+      llegada: "09:45",
+      aerolinea: "Air Europa (UX1144)"
+    },
+    precio_vuelos: 71.485,
+    alojamiento: {
+      nombre: "Blue Hotel Oporto",
+      tipo: "alojamiento",
+      habitacion: "Apartamento superior privado de un dormitorio con cocina y baño",
+      precio: null,
+      precio_doble: 145.65,
+      nota: "Promoción pública de Booking.com. Tarifa no reembolsable con IVA y tasa municipal incluidos.",
+      booking_path: "pt/blue-oporto-porto"
+    },
+    plan: {
+      viernes: "Aterriza a las 09:25 y toma la línea E del metro. El apartamento está en Paranhos y el registro abre a las 15:00. Tras dejar las maletas, ve al entorno de Bolhão hacia las 16:15. Sigue por la Rua de Santa Catarina y São Bento hasta la Ribeira y cena junto al río antes de las 21:15.",
+      sabado: "A las 10:00, recorre la Ribeira. A las 11:30, haz el Crucero de los seis puentes, que dura unos 50 minutos y vuelve al mismo muelle. Cruza a Gaia para comer hacia las 13:15 y sube al Jardim do Morro a media tarde. Por libre, sustituye el crucero por el paseo hasta el Parque das Virtudes.",
+      domingo: "Acordad la entrega de llaves el sábado. Reserva un taxi hacia las 04:45 para llegar al aeropuerto hacia las 05:15 y tomar el vuelo de las 07:35."
+    },
+    actividades: [
+      {
+        nombre: "Crucero de los seis puentes",
+        precio: 20,
+        duracion: "50 minutos",
+        dia: "sabado",
+        horario: "11:30",
+        detalle: "Sale del muelle de la Ribeira y vuelve al mismo muelle. Consulta el punto exacto en la confirmación.",
+        url: "https://www.civitatis.com/es/oporto/crucero-seis-puentes/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 16:15 a 21:15 desde Bolhão a la Ribeira. El equipaje queda en el apartamento después del registro de las 15:00.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Prefieres ver el Duero desde el barco o desde el Jardim do Morro?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/milan-cathedral-and-piazza-del-duomo-with-people-v_nRFtoUWdk
+  {
+    slug: "milan-2027-02-19",
+    ciudad: "Milán",
+    emoji: "🇮🇹",
+    pais: "Italia",
+    iata: "MXP",
+    foto: {
+      url: "https://images.unsplash.com/photo-1766475341256-689f4f6ef4cf",
+      autor: "Paulo De Jesus",
+      pie: "La catedral de Milán y la Piazza del Duomo"
+    },
+    gancho: "Una tarde junto a los Navigli y un sábado entre Brera y el Duomo.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Milán-Malpensa",
+      salida: "09:55",
+      llegada: "12:10",
+      aerolinea: "Wizz Air Malta (W46312)"
+    },
+    vuelta: {
+      origen: "Milán-Malpensa",
+      destino: "Madrid",
+      salida: "16:00",
+      llegada: "18:30",
+      aerolinea: "Wizz Air Malta (W46459)"
+    },
+    precio_vuelos: 53.425,
+    alojamiento: {
+      nombre: "Hotel Gambara",
+      tipo: "hotel",
+      habitacion: "Habitación doble económica con baño compartido",
+      precio: null,
+      precio_doble: 142,
+      nota: "Tarifa pública flexible. El precio incluye IVA y tasa municipal.",
+      booking_path: "it/gambara"
+    },
+    plan: {
+      viernes: "Aterriza a las 12:10. Toma el Malpensa Express a Cadorna y sigue en la línea M1 hacia Gambara. Haz el registro desde las 15:00. Tras guardar las maletas y desplazarte a la Darsena, empieza hacia las 16:45 por el Naviglio Grande. Pasa por el Vicolo dei Lavandai y cena en el entorno del canal desde las 20:00 hasta las 21:45.",
+      sabado: "Empieza a las 10:30 por las calles de Brera y come hacia las 13:15 cerca de Cordusio. A las 15:15, haz el Tour por la Catedral de Milán + Terrazas, con encuentro anunciado en Mondadori Duomo. Al acabar, vuelve por la Piazza del Duomo hacia la Galería Vittorio Emanuele II. Por libre, recorre el exterior del Duomo, la Galería y la Piazza della Scala.",
+      domingo: "Desayuna hacia las 09:00 cerca de Gambara y haz la salida. Toma el metro hacia Cadorna con margen para abordar el Malpensa Express y llegar a la terminal hacia las 13:30, antes del vuelo de las 16:00."
+    },
+    actividades: [
+      {
+        nombre: "Tour por la Catedral de Milán + Terrazas",
+        precio: 77,
+        duracion: "1 a 2 horas",
+        dia: "sabado",
+        horario: "15:15",
+        detalle: "Encuentro anunciado en la tienda Mondadori Duomo. El tiempo del recorrido y el acompañamiento en la terraza dependen de la modalidad elegida.",
+        url: "https://www.civitatis.com/es/milan/tour-catedral-milan-terrazas/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 16:45 a 21:45 en la Darsena y los Navigli tras el tren, el metro y el registro.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Te quedas con los Navigli o con la plaza del Duomo?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/venice-grand-canal-KDXVBpPkRxA
+  {
+    slug: "venecia-2027-02-19",
+    ciudad: "Venecia",
+    emoji: "🇮🇹",
+    pais: "Italia",
+    iata: "VCE",
+    foto: {
+      url: "https://images.unsplash.com/photo-1537211269814-6b059ef72fbb",
+      autor: "Kym Ellis",
+      pie: "Edificios junto al Gran Canal de Venecia"
+    },
+    gancho: "Dorsoduro, el Gran Canal y una mañana en San Marcos.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Venecia-Marco Polo",
+      salida: "09:25",
+      llegada: "11:55",
+      aerolinea: "Wizz Air Malta (W46730)"
+    },
+    vuelta: {
+      origen: "Venecia-Marco Polo",
+      destino: "Madrid",
+      salida: "06:00",
+      llegada: "08:40",
+      aerolinea: "Wizz Air Malta (W46729)"
+    },
+    precio_vuelos: 60.79,
+    alojamiento: {
+      nombre: "Hotel dalla Mora",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño compartido y desayuno",
+      precio: null,
+      precio_doble: 164,
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado. Incluye desayuno, IVA y tasa municipal.",
+      booking_path: "it/dalla-mora"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 11:55, toma un autobús a Piazzale Roma. El hotel está a unos diez minutos a pie y admite el registro desde las 13:00. Tras dejar las maletas, empieza a las 15:00 por Campo Santa Margherita y continúa hasta el puente de la Accademia y el paseo de las Zattere. Cena hacia las 19:30 por Dorsoduro.",
+      sabado: "A las 11:00, empieza la Visita guiada por Venecia desde Calle Larga Ascensione, junto a Correos. Al acabar sobre las 12:30 en San Marcos, come hacia las 13:15 cerca de Campo Santa Maria Formosa y cruza a Rialto por la tarde. Por libre, enlaza San Marcos, Campo Santa Maria Formosa y el puente de Rialto.",
+      domingo: "Acuerda la salida la víspera y reserva un taxi de carretera desde Piazzale Roma. Sal del hotel hacia las 02:45 para tomarlo sobre las 03:00 y llegar a Marco Polo hacia las 03:30 para el vuelo de las 06:00."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por Venecia",
+        precio: 28,
+        duracion: "1 h 30 min",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en Calle Larga Ascensione, junto a la oficina de correos. Finaliza en la Plaza de San Marcos.",
+        url: "https://www.civitatis.com/es/venecia/visita-guiada-venecia/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:00 a 20:00 en Dorsoduro después del autobús y el registro desde las 13:00.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué prefieres, las Zattere o la primera vista del Gran Canal desde la Accademia?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-25"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/guggenheim-museum-bilbao-and-la-salve-bridge-kdkqA1313Es
   {
     slug: "bilbao-2026-12-25",
@@ -166,7 +1444,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:25",
       aerolinea: "Wizz Air UK (W95371)"
     },
-    precio_vuelos: 60.32,
+    precio_vuelos: 58.535,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
@@ -203,7 +1481,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-24"
+    consultado: "2026-12-25"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/guggenheim-museum-bilbao-and-la-salve-bridge-kdkqA1313Es
   {
@@ -571,7 +1849,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:15",
       aerolinea: "Ryanair (FR2628)"
     },
-    precio_vuelos: 44.235,
+    precio_vuelos: 33.97,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
@@ -608,7 +1886,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-24"
+    consultado: "2026-12-25"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-beach-with-buildings-in-the-background-V5u38qfHZ7I
   {
@@ -706,7 +1984,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:15",
       aerolinea: "Ryanair (FR2628)"
     },
-    precio_vuelos: 53.54,
+    precio_vuelos: 42.905,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
@@ -743,7 +2021,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-24"
+    consultado: "2026-12-25"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
   {
@@ -3109,7 +4387,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "20:15",
       aerolinea: "Volotea (V73204)"
     },
-    precio_vuelos: 72.5,
+    precio_vuelos: 56.825,
     alojamiento: {
       nombre: "Hospedaje Magallanes",
       tipo: "alojamiento",
@@ -3145,7 +4423,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-14"
+    consultado: "2026-12-25"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/birds-eye-view-photography-of-soccer-arena-wnmtuxbOuAs
   {
