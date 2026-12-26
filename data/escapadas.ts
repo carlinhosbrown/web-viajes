@@ -3,6 +3,545 @@ import type { Escapada } from "@/lib/types";
 // Contenido inicial. Se usa cuando Supabase no está configurado
 // y también lo carga `npm run seed` en la tabla `escapadas`.
 export const escapadasSeed: Escapada[] = [
+  // Fotografía original y licencia: https://unsplash.com/es/fotos/ciudad-con-edificios-de-gran-altura-bajo-cielo-azul-con-nubes-blancas-durante-el-dia-8kswg5VOq2k
+  {
+    slug: "jerez-2027-02-19",
+    ciudad: "Jerez de la Frontera",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "XRY",
+    foto: {
+      url: "https://images.unsplash.com/photo-1608580962147-dc17c01d987c",
+      autor: "inma santiago",
+      pie: "Arcoíris sobre los tejados de Jerez de la Frontera"
+    },
+    gancho: "Tabancos, plazas del casco histórico y una mañana entre el Alcázar y la catedral.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Jerez",
+      salida: "12:15",
+      llegada: "13:35",
+      aerolinea: "Wizz Air Malta (W47539)"
+    },
+    vuelta: {
+      origen: "Jerez",
+      destino: "Madrid",
+      salida: "15:30",
+      llegada: "16:40",
+      aerolinea: "Wizz Air Malta (W47540)"
+    },
+    precio_vuelos: 63.005,
+    alojamiento: {
+      nombre: "Hotel El Coloso",
+      tipo: "hotel",
+      habitacion: "Habitación doble o con dos camas y baño privado",
+      precio: null,
+      precio_doble: 130,
+      nota: "Tarifa pública con cancelación gratuita en el plazo indicado. IVA incluido.",
+      booking_path: "es/el-coloso"
+    },
+    plan: {
+      viernes: "Tras aterrizar a las 13:35, toma un taxi al centro. El hotel admite el registro desde las 12:00. Guarda las maletas y empieza a las 15:45 por la plaza del Arenal. Sigue a la plaza de la Asunción y a San Miguel. Hacia las 19:30, reserva una mesa en un tabanco del centro.",
+      sabado: "A las 11:00, haz la Visita guiada por el Alcázar y Catedral de Jerez desde plaza del Arenal. El recorrido de dos horas termina en la plaza de la Encarnación. Come hacia las 13:30 cerca de la plaza de la Yerba y recorre a media tarde el barrio de Santiago. Por libre, enlaza el exterior del Alcázar, el entorno de la catedral y la plaza de la Asunción.",
+      domingo: "Desayuna hacia las 09:30 y recorre la plaza de Las Angustias y San Miguel antes de hacer la salida. Deja el equipaje listo y reserva un taxi sobre las 12:45 para estar en la terminal hacia las 13:10."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por el Alcázar y Catedral de Jerez",
+        precio: 34,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en la plaza del Arenal y final en la plaza de la Encarnación. Incluye la entrada al Alcázar y a la catedral.",
+        url: "https://www.civitatis.com/es/jerez/visita-guiada-alcazar-catedral/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:45 a 20:45 en el casco histórico. Tras el taxi y el registro, el paseo empieza con el equipaje resuelto.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por San Miguel o por la plaza de la Asunción?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-26"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/silhouettes-of-two-people-on-a-sunlit-curved-wall-BgcXi2RwjDA
+  {
+    slug: "vigo-2027-02-19",
+    ciudad: "Vigo",
+    emoji: "🇪🇸",
+    pais: "España",
+    iata: "VGO",
+    foto: {
+      url: "https://images.unsplash.com/photo-1785619147184-5ef7770b0be8",
+      autor: "Clara García",
+      pie: "Luces y sombras en el Halo de Vigo"
+    },
+    gancho: "Un fin de semana para recorrer el Casco Vello y ver la ría desde O Castro.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Vigo",
+      salida: "07:10",
+      llegada: "08:30",
+      aerolinea: "Iberia (IB465)"
+    },
+    vuelta: {
+      origen: "Vigo",
+      destino: "Madrid",
+      salida: "17:45",
+      llegada: "19:00",
+      aerolinea: "Iberia (IB1132)"
+    },
+    precio_vuelos: 70.935,
+    alojamiento: {
+      nombre: "Hotel Celta",
+      tipo: "hotel",
+      habitacion: "Habitación doble estándar con baño privado",
+      precio: null,
+      precio_doble: 86.59,
+      nota: "Promoción pública de Booking.com con pago en línea, no reembolsable. Incluye impuestos y cargos.",
+      booking_path: "es/celta-vigo"
+    },
+    plan: {
+      viernes: "Tras aterrizar, toma la línea A o un taxi hacia Urzáiz. El hotel tiene consigna y admite el registro desde las 14:00. A partir de las 15:00, con las maletas guardadas, recorre el Halo y la rúa do Príncipe. Baja por la Praza da Constitución hasta el Náutico y quédate a cenar en el Casco Vello.",
+      sabado: "A las 11:00, empieza el Free tour por Vigo bajo El Sireno, en Porta do Sol. Tras unas dos horas por el Casco Vello y el Náutico, come hacia las 13:30 en O Berbés y sube por la tarde al mirador de O Castro. Por libre, recorre la Concatedral, la Praza da Constitución y la Estación Marítima antes de comer.",
+      domingo: "Tras desayunar, haz la salida antes de las 12:00 y deja las maletas en la consigna. Pasea por la Alameda y vuelve a comer cerca de Urzáiz. Recoge el equipaje hacia las 14:30 y toma un taxi para estar en la terminal hacia las 15:15."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Vigo",
+        precio: 0,
+        duracion: "2 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro bajo El Sireno, en la plaza Porta do Sol. Paseo a pie por el Casco Vello y el Náutico. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/vigo/free-tour-vigo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:00 a 20:00 con el equipaje en la habitación, tras el registro desde las 14:00.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Qué vista de la ría prefieres, la del Náutico o la de O Castro?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-26"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/white-boat-on-dock-near-buildings-during-daytime-CKSpHJNR93U
+  {
+    slug: "agadir-2027-02-19",
+    ciudad: "Agadir",
+    emoji: "🇲🇦",
+    pais: "Marruecos",
+    iata: "AGA",
+    foto: {
+      url: "https://images.unsplash.com/photo-1630172006681-a0b1d335c9e3",
+      autor: "Hamza Yasri",
+      pie: "Embarcaciones amarradas en la Marina de Agadir"
+    },
+    gancho: "La Corniche y la Marina, con una mañana entre la kasbah y el mercado.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Agadir",
+      salida: "09:55",
+      llegada: "11:15",
+      aerolinea: "Ryanair (FR3430)"
+    },
+    vuelta: {
+      origen: "Agadir",
+      destino: "Madrid",
+      salida: "17:35",
+      llegada: "20:50",
+      aerolinea: "Ryanair (FR3429)"
+    },
+    precio_vuelos: 70.135,
+    alojamiento: {
+      nombre: "Résidence Hotelière Fleurie",
+      tipo: "alojamiento",
+      habitacion: "Estudio estándar privado con baño y desayuno",
+      precio: null,
+      precio_doble: 134.35,
+      nota: "Promoción pública con pago en línea, no reembolsable. Impuestos y cargos incluidos.",
+      booking_path: "ma/residence-fleurie-agadir"
+    },
+    plan: {
+      viernes: "Aterriza a las 11:15. Reserva margen para pasaportes y un taxi al alojamiento, que admite el registro desde las 15:00. A las 15:45, ya sin equipaje, ve por la plaza Al Amal hacia la Corniche. Recorre el paseo hasta la Marina y cena después de ver atardecer junto al puerto.",
+      sabado: "A las 10:00, haz el Tour por Agadir con recogida y regreso en el alojamiento. La visita de unas tres horas pasa por la zona de la kasbah y el Souk El Had. Tras el regreso, come en Talborjt y baja hacia la playa sobre las 15:30. Por libre, toma un taxi a Agadir Oufella por la mañana y vuelve a Talborjt para comer antes de pasear por la Corniche.",
+      domingo: "Desayuna y haz la salida antes de las 11:00. Deja las maletas en la consigna y da un paseo entre la plaza Al Amal y la playa. Regresa hacia las 13:00 a por el equipaje y toma un taxi sobre las 13:20 para llegar a la terminal hacia las 14:30."
+    },
+    actividades: [
+      {
+        nombre: "Tour por Agadir",
+        precio: 12,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Recogida y regreso en el alojamiento de Agadir. Confirma la hora de recogida indicada para tu hotel.",
+        url: "https://www.civitatis.com/es/agadir/visita-guiada-agadir/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:45 a 21:00, después del control de entrada, el taxi y el registro en el alojamiento desde las 15:00.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por la playa o por la Marina?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-26"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/black-and-white-cityscape-with-cloudy-sky-NzL_69EXMTg
+  {
+    slug: "tanger-2027-02-19",
+    ciudad: "Tánger",
+    emoji: "🇲🇦",
+    pais: "Marruecos",
+    iata: "TNG",
+    foto: {
+      url: "https://images.unsplash.com/photo-1757946710793-5c1b2356e2da",
+      autor: "Richard Vanlerberghe",
+      pie: "Tejados de la medina de Tánger y el mar, en blanco y negro"
+    },
+    gancho: "Una tarde en la medina y un sábado entre la kasbah y el paseo marítimo.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Tánger",
+      salida: "13:15",
+      llegada: "13:45",
+      aerolinea: "Ryanair (FR3876)"
+    },
+    vuelta: {
+      origen: "Tánger",
+      destino: "Madrid",
+      salida: "07:05",
+      llegada: "09:30",
+      aerolinea: "Ryanair (FR3877)"
+    },
+    precio_vuelos: 35.75,
+    alojamiento: {
+      nombre: "Dar Rif Kebdani",
+      tipo: "alojamiento",
+      habitacion: "Habitación doble Rif con baño privado y desayuno",
+      precio: null,
+      precio_doble: 124.76,
+      nota: "Promoción pública de Booking.com con pago en línea, no reembolsable. Impuestos y cargos incluidos.",
+      booking_path: "ma/dar-rif"
+    },
+    plan: {
+      viernes: "Tras aterrizar, pasa el control de entrada y toma un taxi a la medina. El registro del alojamiento abre a las 14:00. A las 16:15, ya sin maletas, pasa por el Zoco Chico, cruza el Gran Zoco y vuelve por la plaza de la Kasbah. Cena en la medina hacia las 19:00 y termina la tarde junto al paseo del puerto.",
+      sabado: "A las 10:30, empieza la Visita guiada por Tánger junto a la Gran Mezquita. Tras unas tres horas, quédate en el entorno de la kasbah para comer. Hacia las 15:30, baja al paseo de la Marina. Por libre, recorre Bab Al Bahr, la plaza de la Kasbah y las calles de la medina antes de bajar al puerto.",
+      domingo: "Acuerda la salida anticipada y la entrega de las llaves con la recepción el sábado. Reserva un taxi y sal hacia las 03:15 para estar en la terminal alrededor de las 04:00. El vuelo despega a las 07:05."
+    },
+    actividades: [
+      {
+        nombre: "Visita guiada por Tánger",
+        precio: 19,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:30",
+        detalle: "Encuentro junto a la Gran Mezquita de Tánger. Termina en la terraza Borj al-Hajouir.",
+        url: "https://www.civitatis.com/es/tanger/visita-guiada-tanger/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 16:15 a 21:15 por la medina y el puerto, después del taxi y el registro. La recepción indica atención las 24 horas.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por el Zoco Chico o por la kasbah?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-26"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/a-large-crowd-of-people-in-a-city-square-HcW3qvCaYBc
+  {
+    slug: "marrakech-2027-02-19",
+    ciudad: "Marrakech",
+    emoji: "🇲🇦",
+    pais: "Marruecos",
+    iata: "RAK",
+    foto: {
+      url: "https://images.unsplash.com/photo-1664346288114-ee72907d2c52",
+      autor: "Polina Kocheva",
+      pie: "La plaza Jemaa el-Fna, en la medina de Marrakech"
+    },
+    gancho: "Los zocos y Jemaa el-Fna, con una mañana para descubrir la medina a pie.",
+    fecha_ida: "2027-02-19",
+    fecha_vuelta: "2027-02-21",
+    ida: {
+      origen: "Madrid",
+      destino: "Marrakech",
+      salida: "09:25",
+      llegada: "10:30",
+      aerolinea: "Ryanair (FR6791)"
+    },
+    vuelta: {
+      origen: "Marrakech",
+      destino: "Madrid",
+      salida: "05:55",
+      llegada: "09:00",
+      aerolinea: "Ryanair (FR6722)"
+    },
+    precio_vuelos: 71.915,
+    alojamiento: {
+      nombre: "Hotel Atlas",
+      tipo: "hotel",
+      habitacion: "Habitación doble Deluxe con cama doble y baño privado",
+      precio: null,
+      precio_doble: 104.5,
+      nota: "Tarifa pública no reembolsable. Incluye impuestos y cargos.",
+      booking_path: "ma/hotel-atlas"
+    },
+    plan: {
+      viernes: "Tras pasar pasaportes, toma un taxi al acceso más próximo al hotel en la medina. El registro abre a las 14:30. Hacia las 15:30, deja la habitación lista y empieza por los jardines exteriores de la Kutubía. Continúa por el zoco Semmarine y vuelve a Jemaa el-Fna a media tarde. Cena en el entorno de la plaza hacia las 19:00.",
+      sabado: "A las 10:00, haz el Free tour por Marrakech desde el Hotel Alí. La ruta de unas cuatro horas regresa a Jemaa el-Fna, donde puedes buscar un sitio para comer hacia las 14:15. Por la tarde, acércate a la plaza Rahba Kedima. Por libre, enlaza el exterior de la Kutubía, los zocos y la plaza antes de comer.",
+      domingo: "Acordad la entrega de llaves el sábado. Reserva un taxi de madrugada y sal a un punto accesible para el coche hacia las 02:10. Calcula la llegada a Menara hacia las 02:55 para el vuelo de las 05:55."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por Marrakech",
+        precio: 0,
+        duracion: "4 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en el Hotel Alí y final en Jemaa el-Fna. Propina voluntaria. Las entradas a monumentos se pagan aparte.",
+        url: "https://www.civitatis.com/es/marrakech/free-tour-marrakech/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 15:30 a 20:30, después del control de entrada, el taxi y el registro a partir de las 14:30.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por la Kutubía o por los zocos?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-26"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
+  {
+    slug: "londres-luton-2027-01-08",
+    ciudad: "Londres (Luton)",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "LTN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1529850494847-05b7e590e91f",
+      autor: "Viktor Forgacs",
+      pie: "Tower Bridge sobre el Támesis al anochecer"
+    },
+    gancho: "Una noche junto a los canales de King’s Cross y un sábado a pie por la City.",
+    fecha_ida: "2027-01-08",
+    fecha_vuelta: "2027-01-10",
+    ida: {
+      origen: "Madrid",
+      destino: "Londres-Luton",
+      salida: "12:40",
+      llegada: "14:15",
+      aerolinea: "Wizz Air UK (W95372)"
+    },
+    vuelta: {
+      origen: "Londres-Luton",
+      destino: "Madrid",
+      salida: "07:45",
+      llegada: "11:25",
+      aerolinea: "Wizz Air UK (W95371)"
+    },
+    precio_vuelos: 71.305,
+    alojamiento: {
+      nombre: "City Lodge London",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 129.1,
+      nota: "Tarifa pública no reembolsable con IVA y cargos incluidos.",
+      booking_path: "gb/kings-arms-guest-house"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:15. Después de pasaportes, toma el DART y el tren desde Luton Airport Parkway hacia St Pancras. Ve en metro a Bow Road y registra el equipaje en el hotel hacia las 17:30. De vuelta en King’s Cross, empieza a las 18:20 por Granary Square, sigue por el canal y Coal Drops Yard y cena hacia las 20:00 en The Lighterman. Toma el metro de vuelta después de las 22:55.",
+      sabado: "Llega a Tower Hill un cuarto de hora antes del Free tour por La City de Londres de las 10:00. La visita de unas tres horas termina cerca de San Pablo. Cruza el Millennium Bridge y come a las 13:45 en Borough Market. Hacia las 16:00, recorre Bankside hasta el exterior de la Tate Modern. Por libre, une el exterior de la Torre de Londres, Leadenhall Market y la pasarela del Támesis.",
+      domingo: "Acuerda la salida nocturna con recepción el sábado. Reserva un taxi directo a Luton para las 03:15 y deja hasta una hora y cuarto para llegar hacia las 04:30. El vuelo sale a las 07:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por La City de Londres",
+        precio: 0,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en la estación de Tower Hill. Termina junto a la catedral de San Pablo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/londres/tour-londres-antiguo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 18:20 a 22:55 en King’s Cross, después del tren, el registro en Bow y la vuelta al centro sin las maletas.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por los canales o por el Támesis?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-26"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
+  {
+    slug: "londres-luton-2027-01-22",
+    ciudad: "Londres (Luton)",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "LTN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1529850494847-05b7e590e91f",
+      autor: "Viktor Forgacs",
+      pie: "Tower Bridge sobre el Támesis al anochecer"
+    },
+    gancho: "Una noche junto a los canales de King’s Cross y un sábado a pie por la City.",
+    fecha_ida: "2027-01-22",
+    fecha_vuelta: "2027-01-24",
+    ida: {
+      origen: "Madrid",
+      destino: "Londres-Luton",
+      salida: "12:40",
+      llegada: "14:15",
+      aerolinea: "Wizz Air UK (W95372)"
+    },
+    vuelta: {
+      origen: "Londres-Luton",
+      destino: "Madrid",
+      salida: "07:45",
+      llegada: "11:25",
+      aerolinea: "Wizz Air UK (W95371)"
+    },
+    precio_vuelos: 65.42,
+    alojamiento: {
+      nombre: "City Lodge London",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 129.1,
+      nota: "Tarifa pública no reembolsable con IVA y cargos incluidos.",
+      booking_path: "gb/kings-arms-guest-house"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:15. Después de pasaportes, toma el DART y el tren desde Luton Airport Parkway hacia St Pancras. Ve en metro a Bow Road y registra el equipaje en el hotel hacia las 17:30. De vuelta en King’s Cross, empieza a las 18:20 por Granary Square, sigue por el canal y Coal Drops Yard y cena hacia las 20:00 en The Lighterman. Toma el metro de vuelta después de las 22:55.",
+      sabado: "Llega a Tower Hill un cuarto de hora antes del Free tour por La City de Londres de las 10:00. La visita de unas tres horas termina cerca de San Pablo. Cruza el Millennium Bridge y come a las 13:45 en Borough Market. Hacia las 16:00, recorre Bankside hasta el exterior de la Tate Modern. Por libre, une el exterior de la Torre de Londres, Leadenhall Market y la pasarela del Támesis.",
+      domingo: "Acuerda la salida nocturna con recepción el sábado. Reserva un taxi directo a Luton para las 03:15 y deja hasta una hora y cuarto para llegar hacia las 04:30. El vuelo sale a las 07:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por La City de Londres",
+        precio: 0,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "10:00",
+        detalle: "Encuentro en la estación de Tower Hill. Termina junto a la catedral de San Pablo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/londres/tour-londres-antiguo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 18:20 a 22:55 en King’s Cross, después del tren, el registro en Bow y la vuelta al centro sin las maletas.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por los canales o por el Támesis?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-26"
+  },
+  // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
+  {
+    slug: "londres-luton-2027-02-05",
+    ciudad: "Londres (Luton)",
+    emoji: "🇬🇧",
+    pais: "Reino Unido",
+    iata: "LTN",
+    foto: {
+      url: "https://images.unsplash.com/photo-1529850494847-05b7e590e91f",
+      autor: "Viktor Forgacs",
+      pie: "Tower Bridge sobre el Támesis al anochecer"
+    },
+    gancho: "Una noche junto a los canales de King’s Cross y un sábado a pie por la City.",
+    fecha_ida: "2027-02-05",
+    fecha_vuelta: "2027-02-07",
+    ida: {
+      origen: "Madrid",
+      destino: "Londres-Luton",
+      salida: "12:40",
+      llegada: "14:15",
+      aerolinea: "Wizz Air UK (W95372)"
+    },
+    vuelta: {
+      origen: "Londres-Luton",
+      destino: "Madrid",
+      salida: "07:45",
+      llegada: "11:25",
+      aerolinea: "Wizz Air UK (W95371)"
+    },
+    precio_vuelos: 55.425,
+    alojamiento: {
+      nombre: "City Lodge London",
+      tipo: "hotel",
+      habitacion: "Habitación doble con baño privado",
+      precio: null,
+      precio_doble: 155.4,
+      nota: "Tarifa pública no reembolsable con IVA y cargos incluidos.",
+      booking_path: "gb/kings-arms-guest-house"
+    },
+    plan: {
+      viernes: "Aterriza a las 14:15. Después de pasaportes, toma el DART y el tren desde Luton Airport Parkway hacia St Pancras. Ve en metro a Bow Road y registra el equipaje en el hotel hacia las 17:30. De vuelta en King’s Cross, empieza a las 18:20 por Granary Square, sigue por el canal y Coal Drops Yard y cena hacia las 20:00 en The Lighterman. Toma el metro de vuelta después de las 22:55.",
+      sabado: "Llega a Tower Hill un cuarto de hora antes del Free tour por La City de Londres de las 11:00. La visita de unas tres horas termina cerca de San Pablo. Cruza el Millennium Bridge y come a las 14:30 en Borough Market. Hacia las 16:00, recorre Bankside hasta el exterior de la Tate Modern. Por libre, une el exterior de la Torre de Londres, Leadenhall Market y la pasarela del Támesis.",
+      domingo: "Acuerda la salida nocturna con recepción el sábado. Reserva un taxi directo a Luton para las 03:15 y deja hasta una hora y cuarto para llegar hacia las 04:30. El vuelo sale a las 07:45."
+    },
+    actividades: [
+      {
+        nombre: "Free tour por La City de Londres",
+        precio: 0,
+        duracion: "3 horas",
+        dia: "sabado",
+        horario: "11:00",
+        detalle: "Encuentro en la estación de Tower Hill. Termina junto a la catedral de San Pablo. Propina voluntaria.",
+        url: "https://www.civitatis.com/es/londres/tour-londres-antiguo/",
+        incluida: false
+      }
+    ],
+    notas: [
+      "Viernes de 18:20 a 22:55 en King’s Cross, después del tren, el registro en Bow y la vuelta al centro sin las maletas.",
+      "Consulta en GOV.UK los requisitos aplicables de pasaporte y autorización electrónica ETA antes de reservar.",
+      "El botón de vuelos abre una búsqueda para las fechas y aeropuertos de esta ficha."
+    ],
+    pregunta: "¿Empezarías por los canales o por el Támesis?",
+    hashtags: [
+      "Findeando",
+      "EscapadasDesdeMadrid"
+    ],
+    consultado: "2026-12-26"
+  },
   // Fotografía original y licencia: https://unsplash.com/photos/silhouettes-of-two-people-on-a-sunlit-curved-wall-BgcXi2RwjDA
   {
     slug: "vigo-2027-01-15",
@@ -99,7 +638,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "16:15",
       aerolinea: "Ryanair (FR6814)"
     },
-    precio_vuelos: 55.24,
+    precio_vuelos: 54.06,
     alojamiento: {
       nombre: "Verdene",
       tipo: "alojamiento",
@@ -136,7 +675,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-25"
+    consultado: "2026-12-26"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-city-street-lined-with-palm-trees-and-buildings--wFSmzjkEBA
   {
@@ -771,7 +1310,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:25",
       aerolinea: "Wizz Air UK (W95371)"
     },
-    precio_vuelos: 60.315,
+    precio_vuelos: 58.555,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
@@ -808,7 +1347,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-25"
+    consultado: "2026-12-26"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
   {
@@ -839,7 +1378,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:25",
       aerolinea: "Wizz Air UK (W95371)"
     },
-    precio_vuelos: 65.19,
+    precio_vuelos: 50.77,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
@@ -876,7 +1415,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-25"
+    consultado: "2026-12-26"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/tower-bridge-london-Yn9LiXt53jQ
   {
@@ -907,7 +1446,7 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:15",
       aerolinea: "Ryanair (FR2628)"
     },
-    precio_vuelos: 56.22,
+    precio_vuelos: 51.165,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
@@ -944,7 +1483,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-25"
+    consultado: "2026-12-26"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-view-of-a-city-with-a-body-of-water-in-the-background-5tq-orrVVuI
   {
@@ -1444,13 +1983,13 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:25",
       aerolinea: "Wizz Air UK (W95371)"
     },
-    precio_vuelos: 58.535,
+    precio_vuelos: 50.695,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
       habitacion: "Habitación doble con baño privado",
       precio: null,
-      precio_doble: 128.93,
+      precio_doble: 129.1,
       nota: "Tarifa pública no reembolsable. Incluye IVA y cargos obligatorios.",
       booking_path: "gb/kings-arms-guest-house"
     },
@@ -1481,7 +2020,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-25"
+    consultado: "2026-12-26"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/guggenheim-museum-bilbao-and-la-salve-bridge-kdkqA1313Es
   {
@@ -2052,13 +2591,13 @@ export const escapadasSeed: Escapada[] = [
       llegada: "11:15",
       aerolinea: "Ryanair (FR2628)"
     },
-    precio_vuelos: 57.445,
+    precio_vuelos: 55.485,
     alojamiento: {
       nombre: "City Lodge London",
       tipo: "hotel",
       habitacion: "Habitación doble con baño privado",
       precio: null,
-      precio_doble: 129.09,
+      precio_doble: 129.1,
       nota: "Tarifa pública no reembolsable, con IVA incluido.",
       booking_path: "gb/kings-arms-guest-house"
     },
@@ -2089,7 +2628,7 @@ export const escapadasSeed: Escapada[] = [
       "Findeando",
       "EscapadasDesdeMadrid"
     ],
-    consultado: "2026-12-23"
+    consultado: "2026-12-26"
   },
   // Fotografía original y licencia: https://unsplash.com/photos/a-sandy-beach-with-buildings-in-the-background-CEpZb5INBzg
   {
